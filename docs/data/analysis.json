@@ -321,12 +321,14 @@
   "short": 22
  },
  "cutoff": "2026-12-06",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "verified": 77,
  "candidates": 318,
  "history": 197,
  "naver": 2700,
  "recent": 580,
- "published": 375,
- "status": "PROVISIONAL"
+ "published": 391,
+ "status": "PROVISIONAL",
+ "shared_ip": 49,
+ "archive_total": 126
 }

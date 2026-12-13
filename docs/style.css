@@ -414,6 +414,16 @@ details p {
 .row small {
   display: block;
 }
+.row .origin {
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 620;
+  margin: 2px 0;
+  line-height: 1.45;
+}
+.row > span {
+  min-width: 0;
+}
 .row b {
   font-size: 19px;
   letter-spacing: -0.03em;

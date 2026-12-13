@@ -34,10 +34,12 @@
   "date": "2026-11-27",
   "event": "release",
   "sources": [
+   "https://ridibooks.com/books/2404039260",
+   "https://oakcompany.co.kr/DRAMA",
    "https://en.wikipedia.org/wiki/Wintertime_(TV_series)",
    "https://enews.imbc.com/News/RetrieveNewsInfo/524983"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "D6d5365807c78",
@@ -121,11 +123,14 @@
   "date": "2026-11-11",
   "event": "release",
   "sources": [
+   "https://m.comic.naver.com/webtoon/list?titleId=780409",
+   "https://series.naver.com/novel/detail.series?productNo=1751097",
+   "https://www.yna.co.kr/amp/view/AKR20261026160100005",
    "https://en.wikipedia.org/wiki/What_a_Boss_Wants",
    "https://ko.wikipedia.org/wiki/2026년_대한민국의_텔레비전_드라마_목록",
    "https://www.starnewskorea.com/broadcast-drama/2026/09/16/2026091608162516968"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "D632788db14e5",
@@ -143,10 +148,13 @@
   "date": "2026-11-03",
   "event": "release",
   "sources": [
+   "https://m.comic.naver.com/webtoon/list?titleId=735661&week=dailyPlus",
+   "https://www.navercorp.com/media/pressReleasesDetail?seq=10034799",
+   "https://sports.donga.com/ent/article/all/20261103/134956266/1",
    "https://en.wikipedia.org/wiki/The_Remarried_Empress",
    "https://studioncorp.com/ko/work"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "D080ffe0d112a",
@@ -192,11 +200,15 @@
   "date": "2026-10-19",
   "event": "release",
   "sources": [
+   "https://kakaoent.com/pr/detail/611",
+   "https://www.webtoonguide.com/en/db/content-info/1004501",
+   "https://moabom.kr/contents/contents-c-388226",
+   "https://tvn.cjenm.com/ko/Love-in-Disguise/",
    "https://en.wikipedia.org/wiki/Love_in_Disguise_(TV_series)",
    "https://ko.wikipedia.org/wiki/2026년_대한민국의_텔레비전_드라마_목록",
    "https://sports.donga.com/ent/article/all/20251218/132991560/1"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "De3b5ee6b964c",
@@ -319,13 +331,17 @@
  },
  {
   "id": "Dc08b4479d7aa",
-  "date": "2026-09-14",
+  "date": "2026-09-10",
   "event": "release",
   "sources": [
+   "https://comic.naver.com/webtoon/list?titleId=824698",
+   "https://www.webtoonguide.com/ko/db/content-info/2136539",
+   "https://cjnews.cj.net/?p=79364",
+   "https://www.tvingads.com/news/news-lotto",
    "https://en.wikipedia.org/wiki/The_Ordinary_Jackpot",
    "https://ko.wikipedia.org/wiki/2026년_대한민국의_텔레비전_드라마_목록"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "Dfd4fbad66f32",
@@ -615,10 +631,14 @@
   "date": "2026-05-30",
   "event": "release",
   "sources": [
+   "https://m.comic.naver.com/webtoon/list?page=1&sortOrder=ASC&titleId=814766&week=sat",
+   "https://series.naver.com/novel/detail.series?productNo=6320479",
+   "https://tv.jtbc.co.kr/plan/pr10011936",
+   "https://enews.imbc.com/News/RetrieveNewsInfo/506424",
    "https://en.wikipedia.org/wiki/Reborn_Rookie",
    "https://ko.wikipedia.org/wiki/2026년_대한민국의_텔레비전_드라마_목록"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "Dd5e38d5f7025",
@@ -657,9 +677,11 @@
   "date": "2026-05-11",
   "event": "release",
   "sources": [
+   "https://comic.naver.com/webtoon/list?titleId=727188",
+   "https://m.series.naver.com/novel/detail.series?productNo=3961200",
+   "https://tvn.cjenm.com/ko/THE-LEGEND-OF-KITCHEN-SOLDIER/",
    "https://studioncorp.com/ko/work",
    "https://comic.naver.com/api/webtoon/titlelist/finished?page=8",
-   "https://comic.naver.com/webtoon/list?titleId=727188",
    "https://comic.naver.com/api/article/list?titleId=727188&page=1&sort=ASC",
    "https://comic.naver.com/api/article/list?titleId=727188&page=1&sort=DESC",
    "https://en.wikipedia.org/wiki/The_Legend_of_Kitchen_Soldier",
@@ -1045,11 +1067,13 @@
   "date": "2026-01-17",
   "event": "release",
   "sources": [
+   "https://ridibooks.com/books/1746013635",
+   "https://v.daum.net/v/20260108104703529",
    "https://en.wikipedia.org/wiki/Positively_Yours",
    "https://ko.wikipedia.org/wiki/2026년_대한민국의_텔레비전_드라마_목록",
    "https://assets.ctfassets.net/4cd45et68cgf/40WGcHJa9vRua31kU6Gbz5/43b15c7fbd6924392fc80e885839e39f/Netflix-s_What_We_Watched_Report_2026Jan-Jun__1_.xlsx"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "De8e658d89661",
@@ -1092,34 +1116,44 @@
   "date": "2026-01-05",
   "event": "release",
   "sources": [
+   "https://comic.naver.com/webtoon/list?titleId=839871",
+   "https://www.webtoonguide.com/ko/db/content-info/2997570",
+   "https://www.yna.co.kr/view/AKR20260218024100005",
+   "https://www.chosun.com/entertainments/broadcast/2026/01/06/GE3TIMTFGAZGKYRTGE2DEY3BGI/",
    "https://en.wikipedia.org/wiki/Spring_Fever_(TV_series)",
    "https://ko.wikipedia.org/wiki/2026년_대한민국의_텔레비전_드라마_목록",
    "https://sports.donga.com/ent/article/all/20250903/132308374/1"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "D3bbc52c9efe8",
   "date": "2026-01-03",
   "event": "release",
   "sources": [
+   "https://m.comic.naver.com/webtoon/list?titleId=846074",
+   "https://www.webtoonguide.com/en/db/content-info/4247860",
+   "https://www.womaneconomy.co.kr/news/articleView.html?idxno=246904",
    "https://en.wikipedia.org/wiki/To_My_Beloved_Thief",
    "https://www.data.go.kr/data/15160898/fileData.do",
    "https://ko.wikipedia.org/wiki/2026년_대한민국의_텔레비전_드라마_목록",
    "https://assets.ctfassets.net/4cd45et68cgf/40WGcHJa9vRua31kU6Gbz5/43b15c7fbd6924392fc80e885839e39f/Netflix-s_What_We_Watched_Report_2026Jan-Jun__1_.xlsx"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "D74ab65419efb",
   "date": "2026-01-02",
   "event": "release",
   "sources": [
+   "https://comic.naver.com/webtoon/list?titleId=759567",
+   "https://moabom.kr/contents/contents-c-149969",
+   "https://m.imbc.com/vod/vodview?broadcastID=1006862100011100000&progCode=1006862100000100000&type=Prevod",
    "https://en.wikipedia.org/wiki/The_Judge_Returns",
    "https://ko.wikipedia.org/wiki/2026년_대한민국의_텔레비전_드라마_목록",
    "https://program.imbc.com/TheJudgeReturns"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "6",
@@ -1392,12 +1426,17 @@
   "date": "2025-10-25",
   "event": "release",
   "sources": [
+   "https://comic.naver.com/webtoon/list?tab=dailyPlus&titleId=819929",
+   "https://www.kmas.or.kr/archive/bundle/2400000062",
+   "https://enews.imbc.com/M/Detail/481210",
+   "https://www.joongang.co.kr/article/25382430",
+   "https://www.newsis.com/view/NISX20251026_0003376927",
    "https://en.wikipedia.org/wiki/The_Dream_Life_of_Mr._Kim",
    "https://ko.wikipedia.org/wiki/2025년_대한민국의_텔레비전_드라마_목록",
    "https://assets.ctfassets.net/4cd45et68cgf/2vdDPGLKA0XX2cjF2APJFn/7f1c367b39ed73a6a588751d3c5d0252/What_We_Watched_A_Netflix_Engagement_Report_2025Jul-Dec__6_.xlsx",
    "https://assets.ctfassets.net/4cd45et68cgf/40WGcHJa9vRua31kU6Gbz5/43b15c7fbd6924392fc80e885839e39f/Netflix-s_What_We_Watched_Report_2026Jan-Jun__1_.xlsx"
   ],
-  "status": "UNVERIFIED"
+  "status": "VERIFIED"
  },
  {
   "id": "Dda44c6a0b315",
@@ -1600,13 +1639,16 @@
   "date": "2025-08-23",
   "event": "release",
   "sources": [
+   "https://m.comic.naver.com/webtoon/list?titleId=842674",
+   "https://v.daum.net/v/20251003070148907",
+   "https://kmas.or.kr/archive/comics/2025024276",
    "https://en.wikipedia.org/wiki/Bon_Appétit,_Your_Majesty",
    "https://ko.wikipedia.org/wiki/2025년_대한민국의_텔레비전_드라마_목록",
    "https://assets.ctfassets.net/4cd45et68cgf/2vdDPGLKA0XX2cjF2APJFn/7f1c367b39ed73a6a588751d3c5d0252/What_We_Watched_A_Netflix_Engagement_Report_2025Jul-Dec__6_.xlsx",
    "https://assets.ctfassets.net/4cd45et68cgf/40WGcHJa9vRua31kU6Gbz5/43b15c7fbd6924392fc80e885839e39f/Netflix-s_What_We_Watched_Report_2026Jan-Jun__1_.xlsx",
    "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "Da49cd64fe23c",
@@ -1877,12 +1919,16 @@
   "date": "2025-06-11",
   "event": "release",
   "sources": [
+   "https://www.webtoonguide.com/ko/db/content-info/14937",
+   "https://m.series.naver.com/comic/detail.series?productNo=5188165",
+   "https://novel.naver.com/webnovel/list?OSType=pc&novelId=789670",
+   "https://www.youtube.com/watch?v=fCVU2dBpl58",
    "https://en.wikipedia.org/wiki/The_First_Night_with_the_Duke",
    "https://ko.wikipedia.org/wiki/2025년_대한민국의_텔레비전_드라마_목록",
    "https://www.joynews24.com/view/1788040",
    "https://studioncorp.com/ko/work"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "De1e74f97efc5",
@@ -1921,9 +1967,11 @@
   "date": "2025-06-05",
   "event": "release",
   "sources": [
+   "https://ridibooks.com/books/2404010852",
+   "https://oakcompany.co.kr/DRAMA",
    "https://en.wikipedia.org/wiki/Ball_Boy_Tactics"
   ],
-  "status": "UNVERIFIED"
+  "status": "VERIFIED"
  },
  {
   "id": "D729774e62c91",
@@ -2241,6 +2289,10 @@
   "date": "2025-03-24",
   "event": "release",
   "sources": [
+   "https://www.webtoonguide.com/ko/db/content-info/160693",
+   "https://page.kakao.com/content/50330437?tab_type=about",
+   "https://www.yna.co.kr/view/AKR20240129122600005",
+   "https://www.mk.co.kr/news/broadcasting-service/11271525",
    "https://en.wikipedia.org/wiki/Heo's_Diner",
    "https://assets.ctfassets.net/4cd45et68cgf/mplcXj5ulHDfbCPCr0f0I/5dbb6ec09f03df89706476e380e9b8bd/What_We_Watched_A_Netflix_Engagement_Report_2025Jan-Jun.xlsx",
    "https://news.tf.co.kr/read/entertain/2179839.htm"
@@ -2470,9 +2522,10 @@
   "date": "2025-01-24",
   "event": "release",
   "sources": [
+   "https://comic.naver.com/webtoon/list?titleId=738174",
+   "https://zdnet.co.kr/view/?no=20191217165726",
    "https://studioncorp.com/ko/work",
    "https://comic.naver.com/api/webtoon/titlelist/finished?page=8",
-   "https://comic.naver.com/webtoon/list?titleId=738174",
    "https://comic.naver.com/api/article/list?titleId=738174&page=1&sort=ASC",
    "https://comic.naver.com/api/article/list?titleId=738174&page=1&sort=DESC",
    "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv",
@@ -2521,12 +2574,14 @@
   "date": "2025-01-10",
   "event": "release",
   "sources": [
+   "https://www.yna.co.kr/view/AKR20241220043100005",
+   "https://www.newspim.com/news/view/20241220000413",
    "https://en.wikipedia.org/wiki/Motel_California_(TV_series)",
    "https://www.data.go.kr/data/15160898/fileData.do",
    "https://ko.wikipedia.org/wiki/2025년_대한민국의_텔레비전_드라마_목록",
    "https://program.imbc.com/MotelCalifornia"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "Db2b4e9ab999e",
@@ -2692,6 +2747,8 @@
   "date": "2024-11-22",
   "event": "release",
   "sources": [
+   "https://kakaoent.com/pr/detail/125",
+   "https://www.yna.co.kr/view/AKR20241018052400005",
    "https://en.wikipedia.org/wiki/When_the_Phone_Rings",
    "https://ko.wikipedia.org/wiki/2024년_대한민국의_텔레비전_드라마_목록",
    "https://program.imbc.com/WhenThePhoneRings",
@@ -2701,7 +2758,7 @@
    "https://assets.ctfassets.net/4cd45et68cgf/40WGcHJa9vRua31kU6Gbz5/43b15c7fbd6924392fc80e885839e39f/Netflix-s_What_We_Watched_Report_2026Jan-Jun__1_.xlsx",
    "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "D12b59ca81b32",
@@ -3030,10 +3087,13 @@
   "date": "2024-08-24",
   "event": "release",
   "sources": [
+   "https://m.comic.naver.com/webtoon/list?titleId=752533",
+   "https://page.kakao.com/content/46889478?tab_type=about",
+   "https://news.coupang.com/archives/44493/",
    "https://en.wikipedia.org/wiki/Cinderella_at_2_AM",
    "https://ko.wikipedia.org/wiki/2024년_대한민국의_텔레비전_드라마_목록"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "2",
@@ -3299,11 +3359,15 @@
   "date": "2024-06-12",
   "event": "release",
   "sources": [
+   "https://comic.naver.com/webtoon/list?titleId=820795",
+   "https://m.comic.naver.com/webtoon/list?titleId=820795",
+   "https://www.tving.com/contents/P001756817",
+   "https://tv.jtbc.co.kr/replay/pr10011702/pm10069093/ep20237302/view",
    "https://en.wikipedia.org/wiki/My_Sweet_Mobster",
    "https://ko.wikipedia.org/wiki/2024년_대한민국의_텔레비전_드라마_목록",
    "https://assets.ctfassets.net/4cd45et68cgf/6XSmoEjBjVMPRtYybT9d1E/8c0b0b2645b8712d5597b0bdbe0d64e2/What_We_Watched_A_Netflix_Engagement_Report_2024Jul-Dec.xlsx"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "9",
@@ -3355,10 +3419,12 @@
   "date": "2024-05-29",
   "event": "release",
   "sources": [
+   "https://ridibooks.com/books/845057964",
+   "https://enews.imbc.com/News/RetrieveNewsInfo/419993",
    "https://en.wikipedia.org/wiki/High_School_Return_of_a_Gangster",
    "https://www.donga.com/news/Culture/article/all/20240702/125717680/2"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "Daa53c07ec79b",
@@ -3557,12 +3623,16 @@
   "date": "2024-04-08",
   "event": "release",
   "sources": [
+   "https://kakaoent.com/pr/detail/47",
+   "https://www.webtoonguide.com/ko/db/content-info/177105",
+   "https://page.kakao.com/content/57880829/viewer/57942548",
+   "https://tvn.cjenm.com/ko/Lovely-Runner/",
    "https://en.wikipedia.org/wiki/Lovely_Runner",
    "https://www.data.go.kr/data/15160898/fileData.do",
    "https://ko.wikipedia.org/wiki/2024년_대한민국의_텔레비전_드라마_목록",
    "https://assets.ctfassets.net/4cd45et68cgf/6XSmoEjBjVMPRtYybT9d1E/8c0b0b2645b8712d5597b0bdbe0d64e2/What_We_Watched_A_Netflix_Engagement_Report_2024Jul-Dec.xlsx"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "D7c4201b56da0",
@@ -3638,11 +3708,14 @@
   "date": "2024-03-18",
   "event": "release",
   "sources": [
+   "https://m.comic.naver.com/webtoon/list?titleId=821981",
+   "https://m.etnews.com/20240315000091",
+   "https://vod.kbs.co.kr/index.html?broadcast_complete_yn=&local_station_code=00&program_code=T2023-0292&program_id=PS-2023144418-01-000&section_code=03&sname=vod&source=episode&stype=vod",
    "https://en.wikipedia.org/wiki/Nothing_Uncovered",
    "https://ko.wikipedia.org/wiki/2024년_대한민국의_텔레비전_드라마_목록",
    "https://assets.ctfassets.net/4cd45et68cgf/2vdDPGLKA0XX2cjF2APJFn/7f1c367b39ed73a6a588751d3c5d0252/What_We_Watched_A_Netflix_Engagement_Report_2025Jul-Dec__6_.xlsx"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "855",
@@ -3730,11 +3803,15 @@
   "date": "2024-02-26",
   "event": "release",
   "sources": [
+   "https://page.kakao.com/content/50886943?tab_type=product",
+   "https://jakga.app/authors/260108-1547",
+   "https://ridibooks.com/books/4443000304",
+   "https://tvn.cjenm.com/ko/WeddingImpossible/",
    "https://en.wikipedia.org/wiki/Wedding_Impossible",
    "https://ko.wikipedia.org/wiki/2024년_대한민국의_텔레비전_드라마_목록",
    "https://assets.ctfassets.net/4cd45et68cgf/40WGcHJa9vRua31kU6Gbz5/43b15c7fbd6924392fc80e885839e39f/Netflix-s_What_We_Watched_Report_2026Jan-Jun__1_.xlsx"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "1",
@@ -3816,12 +3893,14 @@
  },
  {
   "id": "D025622a0b31c",
-  "date": "2024-01-24",
+  "date": "2024-01-23",
   "event": "release",
   "sources": [
+   "https://ridibooks.com/books/297055354",
+   "https://sisatoday.co.kr/article/179573027745048",
    "https://en.wikipedia.org/wiki/Love_for_Love's_Sake"
   ],
-  "status": "UNVERIFIED"
+  "status": "VERIFIED"
  },
  {
   "id": "Dc97c698f4821",
@@ -3890,12 +3969,15 @@
   "date": "2024-01-12",
   "event": "release",
   "sources": [
+   "https://enews.imbc.com/M/Detail/392355",
+   "https://www.newsen.com/news_view.php?uid=202308251411566310",
+   "https://m.imbc.com/VOD/VodView?broadcastID=1006311100003100000&progCode=1006311100000100000&type=Prevod",
    "https://en.wikipedia.org/wiki/Knight_Flower",
    "https://ko.wikipedia.org/wiki/2024년_대한민국의_텔레비전_드라마_목록",
    "https://program.imbc.com/KnightFlower",
    "https://assets.ctfassets.net/4cd45et68cgf/6XSmoEjBjVMPRtYybT9d1E/8c0b0b2645b8712d5597b0bdbe0d64e2/What_We_Watched_A_Netflix_Engagement_Report_2024Jul-Dec.xlsx"
   ],
-  "status": "UNVERIFIED"
+  "status": "VERIFIED"
  },
  {
   "id": "Daefdf388d0a0",
@@ -3913,11 +3995,15 @@
   "date": "2024-01-01",
   "event": "release",
   "sources": [
+   "https://m.comic.naver.com/webtoon/list?titleId=783769",
+   "https://series.naver.com/comic/detail.series?productNo=6728079",
+   "https://novel.naver.com/webnovel/list.nhn?OSType=pc&novelId=846925",
+   "https://tvn.cjenm.com/ko/Marrymyhusband/",
    "https://en.wikipedia.org/wiki/Marry_My_Husband",
    "https://www.data.go.kr/data/15160898/fileData.do",
    "https://ko.wikipedia.org/wiki/2024년_대한민국의_텔레비전_드라마_목록"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "Df15bf1ceb01c",
@@ -4110,11 +4196,13 @@
   "date": "2023-11-24",
   "event": "release",
   "sources": [
+   "https://m.comic.naver.com/webtoon/list?titleId=761601",
+   "https://program.imbc.com/Enews/Detail/ThestoryofParksmarriagecontract?idx=399495",
    "https://en.wikipedia.org/wiki/The_Story_of_Park's_Marriage_Contract",
    "https://ko.wikipedia.org/wiki/2023년_대한민국의_텔레비전_드라마_목록",
    "https://program.imbc.com/ThestoryofParksmarriagecontract"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "849",
@@ -4241,11 +4329,15 @@
   "date": "2023-10-28",
   "event": "release",
   "sources": [
+   "https://m.comic.naver.com/webtoon/list?titleId=775631",
+   "https://novel.naver.com/webnovel/list?novelId=840822",
+   "https://www.webtoonguide.com/ko/db/content-info/59047",
+   "https://m.mbn.co.kr/tv/952/6088/1055246",
    "https://en.wikipedia.org/wiki/Perfect_Marriage_Revenge",
    "https://ko.wikipedia.org/wiki/2023년_대한민국의_텔레비전_드라마_목록",
    "https://assets.ctfassets.net/4cd45et68cgf/inuAnzotdsAEgbInGLzH5/1be323ba419b2af3a96bffa29acc31a3/What_We_Watched_A_Netflix_Engagement_Report_2023Jul-Dec.xlsx"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "Df38ccb7b132b",
@@ -4760,6 +4852,8 @@
   "date": "2023-06-17",
   "event": "release",
   "sources": [
+   "https://bipa.kr/media/press/view?seq=6537",
+   "https://www.yna.co.kr/view/AKR20230612053400005",
    "https://en.wikipedia.org/wiki/King_the_Land",
    "https://www.data.go.kr/data/15160898/fileData.do",
    "https://ko.wikipedia.org/wiki/2023년_대한민국의_텔레비전_드라마_목록",
@@ -4772,7 +4866,7 @@
    "https://assets.ctfassets.net/4cd45et68cgf/40WGcHJa9vRua31kU6Gbz5/43b15c7fbd6924392fc80e885839e39f/Netflix-s_What_We_Watched_Report_2026Jan-Jun__1_.xlsx",
    "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
   ],
-  "status": "UNVERIFIED"
+  "status": "VERIFIED"
  },
  {
   "id": "841",
@@ -5072,11 +5166,14 @@
   "date": "2023-03-20",
   "event": "release",
   "sources": [
+   "https://www.kmas.or.kr/archive/comics/2023161058",
+   "https://jakga.app/media/76374da0-7f93-45f0-9286-424ef2f9d949",
+   "https://programs.sbs.co.kr/programTemplate/amp/vod/romanticguesthouse/22000494447",
    "https://en.wikipedia.org/wiki/The_Secret_Romantic_Guesthouse",
    "https://ko.wikipedia.org/wiki/2023년_대한민국의_텔레비전_드라마_목록",
    "https://assets.ctfassets.net/4cd45et68cgf/mplcXj5ulHDfbCPCr0f0I/5dbb6ec09f03df89706476e380e9b8bd/What_We_Watched_A_Netflix_Engagement_Report_2025Jan-Jun.xlsx"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "D5c6087d5d08d",
@@ -5181,10 +5278,12 @@
   "date": "2023-02-15",
   "event": "release",
   "sources": [
+   "https://m.comic.naver.com/webtoon/list?titleId=762781",
+   "https://cjnews.cj.net/?p=36360",
    "https://en.wikipedia.org/wiki/The_Heavenly_Idol",
    "https://ko.wikipedia.org/wiki/2023년_대한민국의_텔레비전_드라마_목록"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "D9ff51bf056cd",
@@ -5314,10 +5413,13 @@
   "date": "2022-12-30",
   "event": "release",
   "sources": [
+   "https://www.kmas.or.kr/archive/comics/2017027167",
+   "https://www.yna.co.kr/view/AKR20221109027400005",
+   "https://cjnews.cj.net/?p=35475",
    "https://en.wikipedia.org/wiki/Island_(South_Korean_TV_series)",
    "https://www.tving.com/contents/P001665114"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "D710e0fbc557b",
@@ -5451,11 +5553,15 @@
   "date": "2022-12-09",
   "event": "release",
   "sources": [
+   "https://www.kmas.or.kr/archive/comics/2025016660",
+   "https://m.series.naver.com/comic/detail.series?productNo=4247472",
+   "https://www.kmas.or.kr/archive/comics/2023002914",
+   "https://m.imbc.com/vod/vodview?broadcastID=1005806100011100000&progCode=1005806100000100000&type=Prevod",
    "https://en.wikipedia.org/wiki/The_Forbidden_Marriage",
    "https://ko.wikipedia.org/wiki/2022년_대한민국의_텔레비전_드라마_목록",
    "https://program.imbc.com/TheForbiddenMarriage"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "D23f90696cf49",
@@ -5546,12 +5652,15 @@
   "date": "2022-11-18",
   "event": "release",
   "sources": [
+   "https://www.navercorp.com/media/pressReleasesDetail?seq=30975",
+   "https://www.jkfr.co.kr/xml/37969/37969.pdf#page=6",
+   "https://comic.naver.com/webtoon/list?tab=thu&titleId=800770",
    "https://en.wikipedia.org/wiki/Reborn_Rich",
    "https://ko.wikipedia.org/wiki/2022년_대한민국의_텔레비전_드라마_목록",
    "https://assets.ctfassets.net/4cd45et68cgf/inuAnzotdsAEgbInGLzH5/1be323ba419b2af3a96bffa29acc31a3/What_We_Watched_A_Netflix_Engagement_Report_2023Jul-Dec.xlsx",
    "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "Dc371972b91ab",
@@ -5897,16 +6006,21 @@
   "date": "2022-09-05",
   "event": "release",
   "sources": [
+   "https://m.comic.naver.com/webtoon/list?titleId=734011",
+   "https://www.dailian.co.kr/news/view/1140375/%EB%B2%95%EB%8C%80%EB%A1%9C-%EC%82%AC%EB%9E%91%ED%95%98%EB%9D%BC-9%EC%9B%94-5%EC%9D%BC-%EC%B2%AB-%EB%B0%A9%EC%86%A1%EC%9B%90-2022",
    "https://en.wikipedia.org/wiki/The_Law_Cafe",
    "https://www.joynews24.com/view/1490731"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "De1ff00345af1",
   "date": "2022-09-05",
   "event": "release",
   "sources": [
+   "https://ridibooks.com/books/5875000001",
+   "https://ridicorp.com/2022/04/country_diary/",
+   "https://ridicorp.com/2022/09/drama-webtoon-event/",
    "https://en.wikipedia.org/wiki/Once_Upon_a_Small_Town",
    "https://assets.ctfassets.net/4cd45et68cgf/1HyknFM84ISQpeua6TjM7A/97a0a393098937a8f29c9d29c48dbfa8/What_We_Watched_A_Netflix_Engagement_Report_2023Jan-Jun.xlsx",
    "https://assets.ctfassets.net/4cd45et68cgf/inuAnzotdsAEgbInGLzH5/1be323ba419b2af3a96bffa29acc31a3/What_We_Watched_A_Netflix_Engagement_Report_2023Jul-Dec.xlsx",
@@ -5917,7 +6031,7 @@
    "https://assets.ctfassets.net/4cd45et68cgf/40WGcHJa9vRua31kU6Gbz5/43b15c7fbd6924392fc80e885839e39f/Netflix-s_What_We_Watched_Report_2026Jan-Jun__1_.xlsx",
    "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "Dd0f145693d01",
@@ -6067,6 +6181,8 @@
   "date": "2022-06-29",
   "event": "release",
   "sources": [
+   "https://m.comic.naver.com/webtoon/list?titleId=798173",
+   "https://www.ytn.co.kr/_ln/0117_202209200917581913",
    "https://en.wikipedia.org/wiki/Extraordinary_Attorney_Woo",
    "https://www.data.go.kr/data/15160898/fileData.do",
    "https://ko.wikipedia.org/wiki/2022년_대한민국의_텔레비전_드라마_목록",
@@ -6079,7 +6195,7 @@
    "https://assets.ctfassets.net/4cd45et68cgf/40WGcHJa9vRua31kU6Gbz5/43b15c7fbd6924392fc80e885839e39f/Netflix-s_What_We_Watched_Report_2026Jan-Jun__1_.xlsx",
    "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
   ],
-  "status": "UNVERIFIED"
+  "status": "VERIFIED"
  },
  {
   "id": "Da090afeb57c5",
@@ -6272,9 +6388,12 @@
   "date": "2022-05-25",
   "event": "release",
   "sources": [
+   "https://m.comic.naver.com/webtoon/list?titleId=770964",
+   "https://comic.naver.com/webtoon/list?titleId=770964&weekday=sat",
+   "https://www.youtube.com/watch?v=aqfVJekcczU",
    "https://en.wikipedia.org/wiki/Kiss_Sixth_Sense"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "D7b8cf0fc6d55",
@@ -6389,10 +6508,13 @@
   "date": "2022-04-27",
   "event": "release",
   "sources": [
+   "https://m.comic.naver.com/webtoon/list?titleId=793383",
+   "https://kanma.app/webtoon/nc0hhq91hi",
+   "https://tvn.cjenm.com/ko/thekillersshoppinglist/",
    "https://en.wikipedia.org/wiki/The_Killer's_Shopping_List",
    "https://ko.wikipedia.org/wiki/2022년_대한민국의_텔레비전_드라마_목록"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "Dc3037cedd12e",
@@ -6489,11 +6611,14 @@
   "date": "2022-04-08",
   "event": "release",
   "sources": [
+   "https://www.webtoonguide.com/ko/db/content-info/16428",
+   "https://moabom.kr/contents/contents-c-55171",
+   "https://programs.sbs.co.kr/programTemplate/amp/vod/againmylife/22000444500",
    "https://en.wikipedia.org/wiki/Again_My_Life",
    "https://ko.wikipedia.org/wiki/2022년_대한민국의_텔레비전_드라마_목록",
    "https://assets.ctfassets.net/4cd45et68cgf/2PoZlfdc46dH2gQvI8eUzI/9db5840720c47acfcf7b89ffe2402860/What_We_Watched_A_Netflix_Engagement_Report_2024Jan-Jun.xlsx"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "D22cb01d0cd3e",
@@ -6628,6 +6753,10 @@
   "date": "2022-02-28",
   "event": "release",
   "sources": [
+   "https://kakaoent.com/pr/detail/25",
+   "https://www.webtoonguide.com/ko/db/content-info/16557",
+   "https://www.yna.co.kr/view/AKR20220320027100005",
+   "https://m.sbs.co.kr/search/allSearchList.do?query=%EC%82%AC%EB%82%B4%EB%A7%9E%EC%84%A0",
    "https://en.wikipedia.org/wiki/Business_Proposal",
    "https://www.data.go.kr/data/15160898/fileData.do",
    "https://ko.wikipedia.org/wiki/2022년_대한민국의_텔레비전_드라마_목록",
@@ -6640,7 +6769,7 @@
    "https://assets.ctfassets.net/4cd45et68cgf/40WGcHJa9vRua31kU6Gbz5/43b15c7fbd6924392fc80e885839e39f/Netflix-s_What_We_Watched_Report_2026Jan-Jun__1_.xlsx",
    "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
   ],
-  "status": "PROVISIONAL"
+  "status": "VERIFIED"
  },
  {
   "id": "D808eec5d797a",
@@ -6704,6 +6833,8 @@
   "date": "2022-02-16",
   "event": "release",
   "sources": [
+   "https://ridibooks.com/books/3392000020",
+   "https://www.webtoonguide.com/ko/db/content-info/59425",
    "https://en.wikipedia.org/wiki/Semantic_Error_(TV_series)",
    "https://www.data.go.kr/data/15160898/fileData.do",
    "https://sports.donga.com/article/all/20220112/111206997/1"
@@ -7329,6 +7460,8 @@
   "date": "2019-01-25",
   "event": "release",
   "sources": [
+   "https://www.newswire.co.kr/newsRead.php?no=882079",
+   "https://www.koreana.or.kr/koreana/na/ntt/selectNttInfo.do?bbsId=1114&mi=1545&nttSn=21",
    "https://en.wikipedia.org/wiki/Kingdom_(South_Korean_TV_series)",
    "https://www.data.go.kr/data/15160898/fileData.do",
    "https://assets.ctfassets.net/4cd45et68cgf/1HyknFM84ISQpeua6TjM7A/97a0a393098937a8f29c9d29c48dbfa8/What_We_Watched_A_Netflix_Engagement_Report_2023Jan-Jun.xlsx",
@@ -7339,7 +7472,7 @@
    "https://assets.ctfassets.net/4cd45et68cgf/2vdDPGLKA0XX2cjF2APJFn/7f1c367b39ed73a6a588751d3c5d0252/What_We_Watched_A_Netflix_Engagement_Report_2025Jul-Dec__6_.xlsx",
    "https://assets.ctfassets.net/4cd45et68cgf/40WGcHJa9vRua31kU6Gbz5/43b15c7fbd6924392fc80e885839e39f/Netflix-s_What_We_Watched_Report_2026Jan-Jun__1_.xlsx"
   ],
-  "status": "UNVERIFIED"
+  "status": "VERIFIED"
  },
  {
   "id": "D03a2a5ab9dfe",
@@ -7669,5 +7802,91 @@
    "https://en.wikipedia.org/wiki/Dasepo_Naughty_Girls"
   ],
   "status": "PROVISIONAL"
+ },
+ {
+  "id": "ip-8a8558aa235d",
+  "date": "2018-06-06",
+  "event": "release",
+  "sources": [
+   "https://www.kmas.or.kr/webzine/cover/2022020024",
+   "https://moabom.kr/contents/contents-c-34602",
+   "https://tvn.cjenm.com/ko/secretarykim/",
+   "https://tvn.cjenm.com/ko/secretarykim/episodes/",
+   "https://ani.honam.ac.kr/PDS/download/48/361104#page=172"
+  ],
+  "status": "VERIFIED"
+ },
+ {
+  "id": "ip-397358a08593",
+  "date": "2019-02-06",
+  "event": "release",
+  "sources": [
+   "https://www.kakaocorp.com/page/detail/8647",
+   "https://www.webtoonguide.com/ko/db/content-info/17491",
+   "https://page.kakao.com/content/52311048?tab_type=comment",
+   "https://tvn.cjenm.com/ko/touchyourheart/episodes/"
+  ],
+  "status": "VERIFIED"
+ },
+ {
+  "id": "ip-2b516c24256c",
+  "date": "2019-04-10",
+  "event": "release",
+  "sources": [
+   "https://www.webtoonguide.com/en/db/content-info/19075",
+   "https://www.yna.co.kr/amp/view/AKR20190403128500005",
+   "https://page.kakao.com/content/52346452",
+   "https://tvn.cjenm.com/ko/herprivatelife/"
+  ],
+  "status": "VERIFIED"
+ },
+ {
+  "id": "ip-ba7e898cd91d",
+  "date": "2021-01-18",
+  "event": "release",
+  "sources": [
+   "https://series.naver.com/comic/review.series?OSType=pc&prime=true&productNo=5788971&writeArea=on",
+   "https://www.webtoonguide.com/ko/db/content-info/283",
+   "https://www.osen.co.kr/article/G1111501013",
+   "https://series.naver.com/novel/detail.series?productNo=3074110",
+   "https://tv.jtbc.co.kr/trailer/pr10011267/pm10061222/ep20113226/view"
+  ],
+  "status": "VERIFIED"
+ },
+ {
+  "id": "ip-f00509b5f0a7",
+  "date": "2021-04-30",
+  "event": "release",
+  "sources": [
+   "https://m.comic.naver.com/webtoon/list?titleId=721457",
+   "https://www.yes24.com/product/goods/4148001",
+   "https://www.yna.co.kr/view/AKR20210421046900005",
+   "https://en.wikipedia.org/wiki/So_I_Married_the_Anti-fan"
+  ],
+  "status": "VERIFIED"
+ },
+ {
+  "id": "ip-c1caa314a7e2",
+  "date": "2021-08-30",
+  "event": "release",
+  "sources": [
+   "https://www.webtoonguide.com/ko/db/content-info/136861",
+   "https://series.naver.com/comic/detail.series?productNo=6489933",
+   "https://ent.sbs.co.kr/news/article.do?article_id=E10010235493",
+   "https://programs.sbs.co.kr/programTemplate/amp/vod/redsky/OC456696955"
+  ],
+  "status": "VERIFIED"
+ },
+ {
+  "id": "ip-2a8075e18a86",
+  "date": "2021-11-12",
+  "event": "release",
+  "sources": [
+   "https://www.kmas.or.kr/archive/comics/2021008511",
+   "https://server.haksanpub.co.kr/bbs/board.php?bo_table=m03_03&wr_id=4993",
+   "https://program.imbc.com/Concept/1005299100000100000",
+   "https://m.imbc.com/program/1005299100000100000"
+  ],
+  "status": "VERIFIED"
  }
 ]

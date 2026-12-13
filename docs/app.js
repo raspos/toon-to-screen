@@ -5,6 +5,24 @@ const main = $("main"),
   W = "웹툰",
   orange = "var(--orange)";
 const verified = all.filter((r) => r.status === "VERIFIED" && r.type === W);
+// A shared story does not by itself establish a direct webtoon adaptation.
+const shared = all.filter((r) => r.ip_relation === "SAME_IP");
+const archiveRows = all.filter((r) => verified.includes(r) || r.ip_relation === "SAME_IP");
+const archiveScopes = {
+  "웹툰 전체": archiveRows,
+  "웹툰 원작": verified,
+  "같은 IP": shared,
+  "비교군 포함": all,
+};
+const searchKey = (s) => String(s ?? "").normalize("NFC").toLowerCase().replace(/[\s\p{P}]+/gu, "");
+const platformOf = (r) => r.webtoon_platform || r.platform;
+function originLabel(r) {
+  const type = r.source_type;
+  if (!type) return "";
+  if (type === "동시 기획") return "웹툰·드라마 동시 기획";
+  const label = type === "창작 극본" ? "드라마 극본" : type + " 원작";
+  return [label, r.source_author].filter(Boolean).join(" · ");
+}
 const uniq = (xs) => [...new Set(xs.filter(Boolean))];
 const mean = (a) => a.reduce((x, y) => x + y, 0) / a.length;
 function quant(a, q) {
@@ -117,15 +135,23 @@ function evidence() {
 }
 function home() {
   main.innerHTML = `<div class="hero"><div><div class="eyebrow">Toon to Screen</div><h1>드라마가 되는 <br>웹툰의 성공 방정식<span class="accent">.</span></h1><p>드라마로 제작돼 공개된 웹툰의 공통점을 찾기 위해 네이버웹툰 ${research.pairs.all.n}쌍의 작가 이력과 연재 분량을 대조했습니다.</p><div class="actions">${link("archive", "아카이브 탐색")}</div></div><img src="cover.png" alt="웹툰 선화에서 실사로 이어지는 가상 인물의 얼굴. 프로젝트용 AI 일러스트"></div>
-<div class="kpis">${kpi("영상화 웹툰", uniq(verified.flatMap((r) => r.ips)).length, "작품", "확인된 원작 IP 기준")}${kpi("웹툰 원작 드라마", verified.length, "편", "후속 시즌 포함")}${kpi("최근 3년 공개작", verified.filter((x) => x.day >= "2024").length, "편", "2024년부터 조사일까지")}${kpi("평균 영상화 기간", num(average), "년", "네이버 등록일 기준 · " + velocity.length + "편")}</div>
+<div class="kpis">${kpi("웹툰이 있는 드라마", archiveRows.length, "편", "원작과 같은 IP 포함 · 시즌별")}${kpi("웹툰 원작", verified.length, "편", uniq(verified.flatMap((r) => r.ips)).length + "개 원작 · 후속 시즌 포함")}${kpi("같은 IP의 웹툰", shared.length, "편", "드라마 첫 공개일까지 연재 시작")}${kpi("평균 영상화 기간", num(average), "년", "웹툰 원작 · 네이버 등록일 기준 " + velocity.length + "편")}</div>
 <div class="line meta"><span>${report.updated.replaceAll("-", ".")} 업데이트　·　전체 조사 ${all.length}편 · 2022년 이후 공개 확인 ${report.published}편</span><a href="#method">데이터 기준 및 출처 ↗</a></div>
-${formula()}<div class="line"><h2>최근 공개된 드라마</h2><a href="#archive">전체 보기 →</a></div>${rows(verified.slice(0, 4))}`;
+${formula()}<div class="line"><h2>최근 공개된 드라마</h2><a href="#archive">전체 보기 →</a></div>${rows(archiveRows.slice(0, 4))}`;
 }
 function rows(data) {
   return data
     .map(
-      (r) =>
-        `<button class="row" data-id="${r.id}"><em>${r.release.slice(5).replace("-", ".")}</em><span><b>${esc(r.original || r.type)}</b><small>${esc(r.author || r.platform || mark(r))}</small></span><span class="accent">→</span><span><b>${label(r)}</b><small>${esc(r.english)}</small></span><span>${esc(r.channel)}<small>${esc(r.genre)} · ${r.format} · ${mark(r)}</small></span><span>↗</span></button>`,
+      (r) => {
+        const same = r.ip_relation === "SAME_IP";
+        const origin = same ? `<small class="origin">${esc(originLabel(r))}</small>` : "";
+        return `<button class="row" data-id="${r.id}">
+          <em>${r.release.slice(5).replace("-", ".")}</em>
+          <span><b>${esc(same ? r.webtoon_title : r.original || r.type)}</b><small>${esc(same ? r.webtoon_platform : r.author || r.platform || mark(r))}</small></span>
+          <span class="accent" aria-label="${same ? "같은 IP" : "드라마"}">${same ? "↔" : "→"}</span>
+          <span><b>${label(r)}</b>${origin}<small>${esc(r.english)}</small></span>
+          <span>${esc(r.channel)}<small>${[r.genre, r.format, same ? "같은 IP" : mark(r)].filter(Boolean).map(esc).join(" · ")}</small></span><span>↗</span></button>`;
+      },
     )
     .join("");
 }
@@ -148,20 +174,33 @@ ${table(
 <a class="link" href="${effects[0].source}" target="_blank" rel="noopener">네이버웹툰 발표 원문 ↗</a>`;
 }
 function detail(r) {
+  const related = Boolean(r.ip_relation);
   const items = {
-    "원작 유형": r.type + " · " + mark({status:r.origin_status}),
-    원작: r.original,
-    작가: r.author,
-    "원작 플랫폼": r.platform,
+    ...(related ? {
+      "원작 구분": originLabel(r),
+      "같은 IP 웹툰": r.webtoon_title,
+      "웹툰 플랫폼": r.webtoon_platform,
+      "웹툰 공개": r.webtoon_by,
+      "드라마 첫 공개": r.release + (r.release_date_status === "VERIFIED" ? "" : " · " + mark({status:r.release_date_status})),
+      "공개 순서": r.ip_relation === "SAME_IP"
+        ? (r.webtoon_by === r.release ? "같은 날 공개" : "웹툰 먼저 공개")
+        : "드라마 공개 후 웹툰 연재 · 기본 목록 제외",
+      "작품 관계": r.ip_note,
+    } : {
+      "원작 유형": r.type + " · " + mark({status:r.origin_status}),
+      원작: r.original,
+      작가: r.author,
+      "원작 플랫폼": r.platform,
+    }),
     "등록 회차": r.count,
     "연재 기간": r.serialPeriod,
     "공개 지역": r.territories,
     "드라마 회차": r.episodes,
-    "첫 회 등록": r.start,
+    "첫 회 등록": !related && r.start,
     "마지막 등록": r.end,
     "제작 발표": r.announcement,
-    공개일: r.release + " · " + mark({status:r.release_date_status}),
-    "실제 공개": mark({status:r.release_status}),
+    공개일: !related && r.release + " · " + mark({status:r.release_date_status}),
+    "실제 공개": !related && mark({status:r.release_status}),
     "전국 회차표": r.ratings_count ? r.ratings_count + "개 회차 · 가구 기준 확인 전" : "",
     "첫 회 시청률 (잠정)": r.first_pct && r.first_pct + "% · 전국",
     "최종회 시청률 (잠정)": r.last_pct && r.last_pct + "% · 전국",
@@ -173,16 +212,16 @@ function detail(r) {
     연출: r.director,
     극본: r.writer,
     출연: r.cast,
-    "검토 기록": r.note,
+    "검토 기록": !related && r.note,
     확인일: r.updated,
   };
-  popup(`<div class="eyebrow">Season 0${r.season} · ${r.status}</div><h2>${label(r)}</h2><small>${esc(r.english)}</small><dl>${Object.entries(
+  popup(`<div class="eyebrow">Season 0${r.season} · ${related ? "같은 IP" : r.status}</div><h2>${label(r)}</h2><small>${esc(r.english)}</small><dl>${Object.entries(
     items,
   )
     .filter(([, v]) => v)
     .map(([k, v]) => "<dt>" + k + "</dt><dd>" + esc(v) + "</dd>")
     .join("")}</dl>
-${r.start ? "<small>네이버에 현재 표시되는 날짜입니다. 최초 연재 이력과 다를 수 있습니다.</small>" : ""}
+${!related && r.start ? "<small>네이버에 현재 표시되는 날짜입니다. 최초 연재 이력과 다를 수 있습니다.</small>" : ""}
 ${
   r.weekly
     ? `<h3>글로벌 비영어 TV TOP 10 · 작품 연결 잠정</h3><p>최고 ${r.peak}위 · 총 ${r.weekly.length}주 진입</p>${table(
@@ -191,7 +230,7 @@ ${
       )}<small>진입한 주만 표시합니다. — 표시는 시청수 미제공입니다.</small>`
     : "<p>글로벌 주간 TOP 10 연결 자료 없음</p>"
 }
-${r.id === "17" ? boost() : ""}<h3>근거 자료</h3>${r.sources.map((url, i) => `<a target="_blank" rel="noopener" href="${esc(url)}">${i + 1}. ${new URL(url).hostname} · ${url.includes("sort=") ? url.split("sort=")[1] : url.split("?")[0].split("/").pop()} ↗</a><br>`).join("")}`);
+${r.id === "17" ? boost() : ""}<h3>근거 자료</h3>${r.sources.map((url, i) => `<a target="_blank" rel="noopener" href="${esc(url)}">${i + 1}. ${esc(new URL(url).hostname)} · ${esc(url.includes("sort=") ? url.split("sort=")[1] : url.split("?")[0].split("/").pop().slice(0,48))} ↗</a><br>`).join("")}`);
 }
 let page, params;
 const val = (k) => params.get(k) || "";
@@ -214,18 +253,19 @@ function bind(fn) {
 }
 const empty = (msg) => `<p class="empty">${msg}</p>`;
 function archive() {
+  if (val("scope") === "확인 웹툰") params.set("scope", "웹툰 원작");
   main.innerHTML =
     intro(
       "Archive",
       "드라마 아카이브",
-      `웹툰 원작 확인 ${verified.length}편 · 비교군 포함 전체 조사 ${all.length}편 (검증 대기 포함)`,
+      `웹툰 원작 ${verified.length}편(→)과 같은 IP의 웹툰이 먼저 나온 드라마 ${shared.length}편(↔)을 모았습니다.`,
     ) +
     filters(
       `<label>제목 · 작가<input type="search" name="q" placeholder="작품 검색" value="${esc(val("q"))}"></label>` +
-        select("scope", "조사 범위", ["확인 웹툰", "비교군 포함"]) +
+        select("scope", "조사 범위", Object.keys(archiveScopes)) +
         [
           ["day", "연도"],
-          ["platform", "원작 플랫폼"],
+          ["platform", "웹툰 플랫폼"],
           ["channel", "방송사 · OTT"],
           ["genre", "장르"],
           ["format", "유형"],
@@ -234,7 +274,7 @@ function archive() {
             select(k, t, [
               "",
               ...uniq(
-                all.flatMap((x) => (k === "channel" ? x[k].split(", ") : x[k])),
+                all.flatMap((x) => k === "channel" ? x[k].split(", ") : k === "platform" ? platformOf(x) : x[k]),
               ),
             ]),
           )
@@ -243,20 +283,21 @@ function archive() {
     ) +
     '<div id="results"></div>';
   bind(() => {
-    const data = (val("scope") === "비교군 포함" ? all : verified).filter(
+    const scope = Object.hasOwn(archiveScopes, val("scope")) ? val("scope") : "웹툰 전체";
+    const q = searchKey(val("q"));
+    const data = archiveScopes[scope].filter(
       (r) =>
-        [r.title, r.author, r.original, r.english, r.cast]
-          .join(" ")
-          .toLowerCase()
-          .includes(val("q").toLowerCase()) &&
-        ["day", "genre", "platform", "format"].every(
+        (!q || [r.title, r.author, r.original, r.english, r.cast, r.webtoon_title, r.source_author, r.search_alias]
+          .some((value) => searchKey(value).includes(q))) &&
+        (!val("platform") || platformOf(r) === val("platform")) &&
+        ["day", "genre", "format"].every(
           (k) => !val(k) || r[k] === val(k),
         ) &&
         (!val("channel") || r.channel.split(", ").includes(val("channel"))) &&
         (!val("seq") || r.season > 1 === (val("seq") === "후속 시즌")),
     );
     $("#results").innerHTML =
-      `<div class="meta">${val("scope") === "비교군 포함" ? "조사 대상" : "확인 웹툰 원작"} ${data.length}편 · 최신순　<a href="#next">제작 소식 ↗</a></div>` +
+      `<div class="meta">${scope} ${data.length}편 · 최신순　<a href="#next">제작 소식 ↗</a></div>` +
       (data.length
         ? uniq(data.map((x) => x.day))
             .map(
@@ -313,8 +354,8 @@ function explore() {
       dna ? "Webtoon DNA" : "IP ranking",
       tabs[page],
       dna
-        ? "어떤 웹툰이 국내 실사 드라마로 제작돼 공개됐는지 작가 이력과 원작 분량으로 살펴봤습니다."
-        : "후속 시즌을 제외한 원작별 첫 드라마 기준입니다.",
+        ? "웹툰이 원작으로 확인된 드라마만 대상으로 작가 이력과 연재 분량을 살펴봤습니다."
+        : "웹툰 원작으로 확인된 첫 시즌 기준입니다. 같은 IP의 웹툰이 있는 작품은 아카이브에서 따로 볼 수 있습니다.",
     ) +
     tab +
     (dna
@@ -374,8 +415,12 @@ ${sorted(velocity, "days")
 }
 function method() {
   main.innerHTML = `<article>${intro("Methodology", "조사 방법과 출처", report.updated + " 기준 · 조사본")}
-<p>조사 목표는 2006년 이후 국내 웹툰 원작 실사 드라마입니다. 한국영상자료원 시리즈 정보 33,203행, 방송 편성표, 제작사·플랫폼 자료와 보도를 대조했습니다. 확인된 ${verified.length}개 시즌은 전체 시장 규모를 뜻하지 않습니다.</p>
-<h2>검증과 결측</h2><p>공개 여부와 원작 관계가 모두 VERIFIED인 웹툰을 집계합니다. 원작 태그와 작품별 원작 표기, 실제 회차표와 별도 보도 또는 공식 자료를 대조한 경우도 포함합니다. 최초 공개일의 검증 상태는 별도입니다. 장르는 편집 분류입니다. 영문명은 검색용 병기이며 모든 지역의 공식 명칭을 보장하지 않습니다. PROVISIONAL은 추가 확인이 필요한 자료, UNVERIFIED는 조사 후보입니다. 원작이 명시되지 않은 작가 크레디트만으로 창작을 확정하지 않습니다. 웹소설 선행 복합 IP, 영화와 애니메이션은 웹툰 통계에서 제외합니다.</p>
+<p>2006년 이후 국내 실사 드라마와 웹툰의 관계를 조사합니다. 한국영상자료원 시리즈 정보 33,203행, 방송 편성표, 제작사·플랫폼 자료와 보도를 대조했습니다. 조사 편수는 전체 시장 규모를 뜻하지 않습니다.</p>
+<h2>아카이브에 포함한 작품</h2>
+<p><a class="link" href="#archive?scope=웹툰%20원작">웹툰 원작 ${verified.length}편 →</a> 웹툰이 원작으로 확인된 드라마입니다. 작가 이력과 연재 분량, 평균 영상화 기간, IP 순위는 이 범위에서 분석합니다.</p>
+<p><a class="link" href="#archive?scope=같은%20IP">같은 IP ${shared.length}편 ↔</a> 소설·만화·극본 등 같은 원작이나 이야기에서 출발한 웹툰이 드라마의 첫 공개일까지 나온 경우입니다. 드라마 기획에서 파생된 웹툰과 동시 기획작도 포함합니다. 작은 글씨로 원작 유형과 원작자를 표시합니다.</p>
+<p>제작 발표일 대신 드라마의 첫 방송일 또는 최초 서비스일을 기준으로 삼았습니다. 이후에 나온 웹툰이나 같은 제목만으로 관계를 판단하기 어려운 작품은 기본 목록에서 뺐습니다. 연재 연도나 월만 알 때는 그 기간 안에 웹툰이 이미 공개됐다고 판단할 수 있는 경우만 포함합니다. 작품을 누르면 두 공개 시점과 출처를 볼 수 있습니다.</p>
+<h2>검증과 결측</h2><p>웹툰 원작 집계에는 공개 여부와 원작 관계가 모두 VERIFIED인 작품을 사용합니다. 같은 IP 작품은 웹툰 공개 시점과 작품 관계를 별도로 대조해 집계합니다. 작품·시즌 파일의 ip_relation 값이 SAME_IP이면 기본 목록에 포함하며, LATER_WEBTOON은 드라마보다 늦게 연재된 작품입니다. 최초 공개일의 검증 상태는 별도입니다. 장르는 편집 분류입니다. 영문명은 검색용 병기입니다. PROVISIONAL은 추가 확인이 필요한 자료, UNVERIFIED는 조사 후보입니다. 영화와 애니메이션은 제외합니다.</p>
 <p>역사 아카이브 후보 ${report.history}건을 검토했습니다. 2022년 이후 조사 ${report.recent}편 중 ${report.published}편의 공개를 확인했습니다. 미확인작은 창작으로 간주하지 않습니다. 네이버 표본 ${num(report.naver)}건은 기존 완결 목록 1~60페이지 기준입니다. 별점과 관심 수는 수집 시점 값입니다.</p>
 <h2>작가 이력 조사</h2><p>2026년 12월 12일 네이버웹툰 완결 목록 1~60페이지 ${num(report.naver)}편에서 웹소설 원작자 표기가 있는 ${num(report.naver-research.catalog.n)}편을 제외했습니다. 나머지 ${num(research.catalog.n)}편과 실제 공개가 확인된 웹툰을 작품 ID로 연결했습니다. 여러 시즌은 원작 한 편으로, 서로 다른 원작은 각각 셉니다. 연결되지 않은 작품은 영상화 미확인으로 남겼습니다.</p><p>글·그림 작가 ID가 겹치는 별도 작품을 찾고, 확인작에는 네이버의 첫 등록일과 드라마 공개일을 대조했습니다. 앞선 기록을 하나 찾으면 추가 검색을 멈췄으므로 1년 이상 앞선 건수도 하한입니다. 목록의 노출 순서, 원작 표기 누락, 활동 기간, 같은 작가의 반복 등장에 따른 편향이 있습니다.</p>
 <h2>비교 작품 선정</h2><p>확인작 중 현재 첫 회 등록일이 드라마 공개일보다 365일 이상 앞선 원작만 골랐습니다. 작가 수가 같고 작가 ID가 겹치지 않는 미확인작 중 작품 번호 차이가 작은 순으로 최대 네 편을 확인했습니다. 첫 회 등록일 차이가 365일 이내인 첫 작품을 한 번씩만 사용했습니다. 작품 번호는 조회 순서를 정할 때만 썼습니다. 연재 기간과 장르는 일치 조건에 포함하지 않았습니다.</p><p>두 그룹 모두 해당 원작이 등록되기 전 다른 등록작이 있는지 확인했습니다. 날짜 누락으로 판단이 어려운 쌍은 이력 집계에서만 제외했습니다. 기록이 없다는 것은 이 목록에서 더 이른 등록작을 찾지 못했다는 뜻입니다. 첫 회는 현재 공개 목록의 1번 회차 기준이며 실제 데뷔일과 다를 수 있습니다. 드라마화 미확인작에도 영상화 사례가 섞일 수 있습니다.</p>
@@ -384,6 +429,7 @@ function method() {
 <p>닐슨 전국 가구 회차별 자료, 타 OTT 성과, 영상화 이전 인기도와 수익 자료는 미확보입니다. 시청 성과로 손익을 판정하지 않습니다. 표지는 재배포하지 않으며 메인 이미지는 가상 인물을 그린 AI 일러스트입니다.</p>
 <h2>데이터 내려받기</h2>${Object.entries({
     drama_seasons: "작품·시즌",
+    shared_ip: "같은 IP 웹툰 · 공개 순서와 원작 근거",
     matched_webtoons: "등록 시기와 작가 수를 맞춘 웹툰",
     release_timing: "드라마 공개 시점별 근거와 제외 사유",
     screening_evidence: "작가 ID와 드라마 공개 전 등록 근거",
