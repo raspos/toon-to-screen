@@ -1,0 +1,30 @@
+name: Check data and collect leads
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '15 0 * * *'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          node --check docs/app.js
+          node --check docs/data/snapshot.js
+          python check.py
+      - if: github.event_name != 'push'
+        run: python collect.py
+      - uses: actions/upload-artifact@v4
+        if: always() && github.event_name != 'push'
+        with:
+          name: review-${{ github.run_id }}
+          path: pending/
+          retention-days: 14
