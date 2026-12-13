@@ -1,0 +1,4164 @@
+[
+ {
+  "id": "b746ae4a1d21de",
+  "scope": "catweb",
+  "title": "1 Second",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "1초 · EBS 애니메이션"
+ },
+ {
+  "id": "c66d236ce0ba89",
+  "scope": "catweb",
+  "title": "The 8 Show",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "더 에이트 쇼 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "b47904907f1bf1",
+  "scope": "catweb",
+  "title": "Agent Kim Reactivated",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "김부장 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "8283c409415dcb",
+  "scope": "catweb",
+  "title": "All of Us Are Dead",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "지금 우리 학교는 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "cca57d20ee9a61",
+  "scope": "catweb",
+  "title": "Amanza",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "아만자 · 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "42cafe6504c052",
+  "scope": "catweb",
+  "title": "Avengers Social Club",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "부암동 복수자들 · 웹툰 원작 관계 교차 확인 필요 | 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "d861a1ac755971",
+  "scope": "catweb",
+  "title": "Backstreet Rookie",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "편의점 샛별이 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "d3b1eed084649f",
+  "scope": "catweb",
+  "title": "Beauty Newbie",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "34d02af2ae524e",
+  "scope": "catweb",
+  "title": "Between Him and Her",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "남과여 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "92be9c7ceb3c04",
+  "scope": "catweb",
+  "title": "Black Knight (South Korean TV series)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "택배기사 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "5c29a04b078585",
+  "scope": "catweb",
+  "title": "Bloodhounds (TV series)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "사냥개들 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "d8b558dc0e5669",
+  "scope": "catweb",
+  "title": "A Bloody Lucky Day",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "운수 오진 날 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "8027a790064b95",
+  "scope": "catweb",
+  "title": "A Bona Fide Killer",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "유부녀 킬러 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "9962ede9cd7db8",
+  "scope": "catweb",
+  "title": "Bring It On, Ghost",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "싸우자 귀신아 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "dbe3b7e3bcac5d",
+  "scope": "catweb",
+  "title": "Cashero",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "캐셔로 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "e0ffbd9fef8062",
+  "scope": "catweb",
+  "title": "Cheese in the Trap (TV series)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "치즈인더트랩 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "30603b9bd4713a",
+  "scope": "catweb",
+  "title": "Chicken Nugget (TV series)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "닭강정 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "8e9ada4c64a53e",
+  "scope": "catweb",
+  "title": "Clean with Passion for Now",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "일단 뜨겁게 청소하라!! · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "236bb69e701af4",
+  "scope": "catweb",
+  "title": "Connect (TV series)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "커넥트 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "f83eb95f7f6c91",
+  "scope": "catweb",
+  "title": "Crushology 101",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "바니와 오빠들 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "52da6bf4f6b226",
+  "scope": "catweb",
+  "title": "D.P. (TV series)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "디피 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "f687a9fd378f4b",
+  "scope": "catweb",
+  "title": "Daily Dose of Sunshine",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "정신병동에도 아침이 와요 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "5299033b66cf1a",
+  "scope": "catweb",
+  "title": "The Deal (TV series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "거래 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "6d79541d3a6f7b",
+  "scope": "catweb",
+  "title": "Dear X (TV series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "친애하는 X · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "6f60b2e2b661c5",
+  "scope": "catweb",
+  "title": "Death's Game",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "이재, 곧 죽습니다 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "e72c61657a322d",
+  "scope": "catweb",
+  "title": "Dinner Mate",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "저녁 같이 드실래요? · 웹툰 원작 관계 교차 확인 필요 | 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "94654400a43ddb",
+  "scope": "catweb",
+  "title": "Divorce Attorney Shin",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "신성한, 이혼 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "0a8ed082005e85",
+  "scope": "catweb",
+  "title": "Dr. Brain (TV series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "Dr. 브레인 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "0bdd274149ae91",
+  "scope": "catweb",
+  "title": "Doctor on the Edge",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "닥터 섬보이 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "436e3af5ce6229",
+  "scope": "catweb",
+  "title": "Doona!",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "이두나! · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "4e1bd856ca12c3",
+  "scope": "catweb",
+  "title": "Dr. Frost (TV series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "닥터 프로스트 · 웹툰 원작 관계 교차 확인 필요 | 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "60b431c689b32e",
+  "scope": "catweb",
+  "title": "Dr. Park's Clinic",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "내과 박원장 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "d521211abee437",
+  "scope": "catweb",
+  "title": "Duty After School",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "방과 후 전쟁활동 · 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "9597e3d294a4d1",
+  "scope": "catweb",
+  "title": "Extraordinary You",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "어쩌다 발견한 하루 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "a621ee88c7cac0",
+  "scope": "catweb",
+  "title": "Feel Good to Die",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "죽어도 좋아 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "4fb98406f85317",
+  "scope": "catweb",
+  "title": "Flower Boys Next Door",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "이웃집 꽃미남 · 웹툰 원작 관계 교차 확인 필요 | 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "876e9de24bf3c1",
+  "scope": "catweb",
+  "title": "Gangnam Beauty",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "내 아이디는 강남미인 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "6b0cc22c48099f",
+  "scope": "catweb",
+  "title": "Gaus Electronics",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "가우스전자 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "3263c1d87adb52",
+  "scope": "catweb",
+  "title": "A Girl Who Sees Smells",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "냄새를 보는 소녀 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "a40197f1964596",
+  "scope": "catweb",
+  "title": "Go Back (TV series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "고백부부 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "77d5238335f0ee",
+  "scope": "catweb",
+  "title": "The God of High School",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "갓 오브 하이스쿨 · 애니메이션"
+ },
+ {
+  "id": "a0e05bba224317",
+  "scope": "catweb",
+  "title": "The Golden Spoon",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "금수저 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "35d94bd1892496",
+  "scope": "catweb",
+  "title": "A Good Day to Be a Dog",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "오늘도 사랑스럽개 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "c5d6e39151396e",
+  "scope": "catweb",
+  "title": "Hellbound (TV series)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "지옥 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "3e9e186ccbeb47",
+  "scope": "catweb",
+  "title": "Hogu's Love",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "호구의 사랑 · 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "0562a5bf6ebe37",
+  "scope": "catweb",
+  "title": "Hope: Kitai Zero no Shinnyu Shain",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "Hope: Kitai Zero no Shinnyu Shain · 일본 제작 후지TV"
+ },
+ {
+  "id": "b1e409c4307e61",
+  "scope": "catweb",
+  "title": "How to Be Thirty",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "아직 낫서른 · 웹툰 원작 관계 교차 확인 필요 | 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "fc9780e05c7b5d",
+  "scope": "catweb",
+  "title": "How to Buy a Friend",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "계약우정 · 웹툰 원작 관계 교차 확인 필요 | 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "fc618e9c5e6ba2",
+  "scope": "catweb",
+  "title": "Hyde Jekyll, Me",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "하이드 지킬, 나 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "743b1495df0ab9",
+  "scope": "catweb",
+  "title": "Imaginary Cat",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "상상고양이 · 웹툰 원작 관계 교차 확인 필요 | 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "a5d0668a927994",
+  "scope": "catweb",
+  "title": "Imitation (TV series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "이미테이션 · 웹툰 원작 관계 교차 확인 필요 | 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "69a7431dae7475",
+  "scope": "catweb",
+  "title": "Island (South Korean TV series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "아일랜드 · 출판 만화 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "146ed231ef80c5",
+  "scope": "catweb",
+  "title": "Itaewon Class",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "이태원 클라쓰 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "f71d030a4a30c8",
+  "scope": "catweb",
+  "title": "Item (TV series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "아이템 · 웹툰 원작 관계 교차 확인 필요 | 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "264675f7725dd0",
+  "scope": "catweb",
+  "title": "Jazz for Two",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "재즈처럼 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "52083b1f19d041",
+  "scope": "catweb",
+  "title": "Jeongnyeon: The Star Is Born",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "정년이 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "40ea381e24e965",
+  "scope": "catweb",
+  "title": "Jinxed at First",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "징크스의 연인 · 웹툰 원작 관계 교차 확인 필요 | 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "8cbe97724001ef",
+  "scope": "catweb",
+  "title": "Joseon Attorney",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "조선변호사 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "cf47b0e570c622",
+  "scope": "catweb",
+  "title": "Karma (South Korean TV series)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "악연 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "ef0f023485eeac",
+  "scope": "catweb",
+  "title": "A Killer Paradox",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "살인자ㅇ난감 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "25ef05fc77e3a7",
+  "scope": "catweb",
+  "title": "The Killing Vote",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "국민사형투표 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "dc56d000932741",
+  "scope": "catweb",
+  "title": "Kingdom (South Korean TV series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "킹덤 · 미확인 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "47e89ed089c2b6",
+  "scope": "catweb",
+  "title": "Knight Flower",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "밤에 피는 꽃 · 미확인 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "a1b457bf3d5de7",
+  "scope": "catweb",
+  "title": "Last (TV series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "라스트 · 웹툰 원작 관계 교차 확인 필요 | 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "f2b7b04302396f",
+  "scope": "catweb",
+  "title": "The Law Cafe",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "법대로 사랑하라 · 웹소설 선행 IP. 웹툰 단독 기원에서 제외"
+ },
+ {
+  "id": "c0409e304b5e21",
+  "scope": "catweb",
+  "title": "Let's Fight Ghost (Thai TV series)",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "Let's Fight Ghost (Thai TV series) · 태국판 리메이크"
+ },
+ {
+  "id": "51e385e7c4c541",
+  "scope": "catweb",
+  "title": "Light Shop",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "조명가게 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "9135f725f9d64a",
+  "scope": "catweb",
+  "title": "Love Alarm",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "좋아하면 울리는 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "7e933822705e33",
+  "scope": "catweb",
+  "title": "Love in Disguise (TV series)",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "나의 유죄인간 · 웹소설 기반 웹툰 선행 IP. 웹툰 단독 기원에서 제외"
+ },
+ {
+  "id": "72df5c99d84b15",
+  "scope": "catweb",
+  "title": "Love Revolution (web series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "연애혁명 · 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "d68bb10f4c8137",
+  "scope": "catweb",
+  "title": "Love Song for Illusion",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "환상연가 · 웹툰 원작 관계 교차 확인 필요 | 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "b2bf302811701b",
+  "scope": "catweb",
+  "title": "Lovely Runner",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "선재 업고 튀어 · 웹소설 기반 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "9e76ef440c0ed0",
+  "scope": "catweb",
+  "title": "Lucky Romance",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "운빨로맨스 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "74192996bc8730",
+  "scope": "catweb",
+  "title": "Mama Fairy and the Woodcutter",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "계룡선녀전 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "75eac7ad0fa4a4",
+  "scope": "catweb",
+  "title": "Marry Me, Mary!",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "매리는 외박중 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "3bf1b76d147051",
+  "scope": "catweb",
+  "title": "Mask Girl",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "마스크걸 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "0f629dfe42e167",
+  "scope": "catweb",
+  "title": "Meloholic",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "멜로홀릭 · 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "75cd3bb9cbe557",
+  "scope": "catweb",
+  "title": "Memorist",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "메모리스트 · 웹툰 원작 관계 교차 확인 필요 | 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "c9f4b912391f10",
+  "scope": "catweb",
+  "title": "Mercy for None",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "광장 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "4e19da0be6a131",
+  "scope": "catweb",
+  "title": "Misaeng: Incomplete Life",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "미생 - 아직 살아 있지 못한 자 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "9c52bc119ea647",
+  "scope": "catweb",
+  "title": "Moon in the Day",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "낮에 뜨는 달 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "da3f80ae0c126c",
+  "scope": "catweb",
+  "title": "Moving (South Korean TV series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "무빙 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "8d07ebdb8af705",
+  "scope": "catweb",
+  "title": "My Dearest Nemesis",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "그놈은 흑염룡 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "6f8fb68ede95b4",
+  "scope": "catweb",
+  "title": "My First Love (TV series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "애간장 · 웹툰 원작 관계 교차 확인 필요 | 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "ff926065c305c8",
+  "scope": "catweb",
+  "title": "My Girlfriend Is the Man!",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "내 여자친구는 상남자 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "77422032e3845b",
+  "scope": "catweb",
+  "title": "My Lawyer, Mr. Jo",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "동네변호사 조들호 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "f48332b6630372",
+  "scope": "catweb",
+  "title": "My Lawyer, Mr. Jo 2: Crime and Punishment",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "동네변호사 조들호 2: 죄와 벌 · 웹툰 원작 관계 교차 확인 필요 | 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "9c301b5257de05",
+  "scope": "catweb",
+  "title": "My Roommate Is a Gumiho",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "간 떨어지는 동거 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "35cd1488cb955f",
+  "scope": "catweb",
+  "title": "Mystic Pop-up Bar",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "쌍갑포차 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "b434a6d1fee287",
+  "scope": "catweb",
+  "title": "Navillera (TV series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "나빌레라 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "eda5cce17e319b",
+  "scope": "catweb",
+  "title": "Nevertheless (TV series)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "알고있지만, · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "fb9baa9921a5d2",
+  "scope": "catweb",
+  "title": "No Home",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "집이 없어 · 라프텔 애니메이션"
+ },
+ {
+  "id": "96025ff135ac86",
+  "scope": "catweb",
+  "title": "No, Thank You",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "며느라기 · 웹툰 원작 관계 교차 확인 필요 | 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "25fe2422e0a1a1",
+  "scope": "catweb",
+  "title": "Noble, My Love",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "고결한 그대 · 미확인 원작 관계 교차 확인 필요 | 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "dfeda3ebf62e48",
+  "scope": "catweb",
+  "title": "Not Others",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "남남 · 웹툰 원작 관계 교차 확인 필요 | 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "25eddef4338f19",
+  "scope": "catweb",
+  "title": "Omniscient Reader's Viewpoint",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "전지적 독자 시점 · 웹소설·영화, 국내 실사 드라마 근거 없음"
+ },
+ {
+  "id": "e68534a0382956",
+  "scope": "catweb",
+  "title": "One-of-a-Kind Romance",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "유일무이 로맨스 · 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "7cf7e392692ad7",
+  "scope": "catweb",
+  "title": "One: High School Heroes",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "ONE : 하이스쿨 히어로즈 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "e955376e7c206c",
+  "scope": "catweb",
+  "title": "Orange Marmalade (TV series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "오렌지 마말레이드 · 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "c04cd02cb46ad8",
+  "scope": "catweb",
+  "title": "Pegasus Market",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "쌉니다 천리마마트 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "6cd6dacad784e2",
+  "scope": "catweb",
+  "title": "Perfect Family",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "완벽한 가족 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "8ec8bdad58c980",
+  "scope": "catweb",
+  "title": "Portraits of Delusion",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "현혹 · 현혹 공개일 확인 전"
+ },
+ {
+  "id": "3c9c775705a032",
+  "scope": "catweb",
+  "title": "Positively Yours",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "아기가 생겼어요 · 웹소설 기반 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "be3aad47e58ee1",
+  "scope": "catweb",
+  "title": "The Practical Guide to Love",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "미혼남녀의 효율적 만남 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "ae43d7bd62603b",
+  "scope": "catweb",
+  "title": "Pyramid Game (TV series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "피라미드 게임 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "11da02ab73979d",
+  "scope": "catweb",
+  "title": "Return of the Blossoming Blade",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "화산귀환 · 웹소설·애니메이션"
+ },
+ {
+  "id": "ff795d1f167577",
+  "scope": "catweb",
+  "title": "Romance 101",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "바른연애 길잡이 · 일본 실사판, 한국 실사판 미확인"
+ },
+ {
+  "id": "84cf3a2c0b771f",
+  "scope": "catweb",
+  "title": "Rugal (TV series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "루갈 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "10f1c9cd5aaec4",
+  "scope": "catweb",
+  "title": "Save Me (South Korean TV series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "구해줘 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "439701363e2b89",
+  "scope": "catweb",
+  "title": "Seasons of Blossom (TV series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "청춘 블라썸 · 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "96a0bdfd2fc22b",
+  "scope": "catweb",
+  "title": "Secret Relationships",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "비밀사이 · 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "b930ab5cd6d7ef",
+  "scope": "catweb",
+  "title": "See You at Work Tomorrow!",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "내일도 출근 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "f989856758c3a4",
+  "scope": "catweb",
+  "title": "See You in My 19th Life",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "이번 생도 잘 부탁해 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "2c794087dd48aa",
+  "scope": "catweb",
+  "title": "Serendipity's Embrace",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "우연일까? · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "0cdc7d14198dd1",
+  "scope": "catweb",
+  "title": "Shark: The Storm",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "샤크 : 더 스톰 · 웹툰 원작 관계 교차 확인 필요 | 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "dc90bfd2fb3c52",
+  "scope": "catweb",
+  "title": "A Shoulder to Cry On (TV series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "소년을 위로해줘 · 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "6b1d697afd8248",
+  "scope": "catweb",
+  "title": "A Simple Thinking About Blood Type",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "혈액형에 관한 간단한 고찰 · 애니메이션"
+ },
+ {
+  "id": "37efa2a9b83785",
+  "scope": "catweb",
+  "title": "Solo Leveling",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "나 혼자만 레벨업 · 웹소설·애니메이션"
+ },
+ {
+  "id": "91110ef405688a",
+  "scope": "catweb",
+  "title": "Songgot: The Piercer",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "송곳 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "1cfb8edc072bc1",
+  "scope": "catweb",
+  "title": "The Sound of Magic",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "안나라수마나라 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "db530563fccd9d",
+  "scope": "catweb",
+  "title": "The Sound of Your Heart (TV series)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "마음의 소리 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "efadd2dea2754d",
+  "scope": "catweb",
+  "title": "Spirit Fingers (TV series)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "스피릿 핑거스 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "d5bcf41970e975",
+  "scope": "catweb",
+  "title": "Strangers from Hell",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "타인은 지옥이다 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "283e1cf1345995",
+  "scope": "catweb",
+  "title": "Study Group (TV series)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "스터디그룹 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "8af9c92dd6e48f",
+  "scope": "catweb",
+  "title": "Summer Strike",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "아무것도 하고 싶지 않아 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "7812654bfb89bf",
+  "scope": "catweb",
+  "title": "Super Daddy Yeol",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "슈퍼대디 열 · 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "e60026533b767c",
+  "scope": "catweb",
+  "title": "Sweet Home (TV series)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "스위트홈 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "13a5c8b2674b95",
+  "scope": "catweb",
+  "title": "Sweet Stranger and Me",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "우리집에 사는 남자 · 웹툰 원작 관계 교차 확인 필요 | 실제 공개 증빙 추가 필요"
+ },
+ {
+  "id": "2ef11e32dc39c9",
+  "scope": "catweb",
+  "title": "The Tale of Nokdu",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "조선로코-녹두전 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "49e438479e84ac",
+  "scope": "catweb",
+  "title": "Taxi Driver (South Korean TV series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "모범택시 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "acad1fee2d0c15",
+  "scope": "catweb",
+  "title": "Teach You a Lesson",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "참교육 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "220a3ca09e6c79",
+  "scope": "catweb",
+  "title": "Tomb Raider King",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "도굴왕 · 애니메이션"
+ },
+ {
+  "id": "03d0e6d017e3f6",
+  "scope": "catweb",
+  "title": "Tomorrow (South Korean TV series)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "내일 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "9e8559e084611d",
+  "scope": "catweb",
+  "title": "Tower of God",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "신의 탑 · 애니메이션"
+ },
+ {
+  "id": "6b48cfee056beb",
+  "scope": "catweb",
+  "title": "True Beauty (South Korean TV series)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "여신강림 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "69e8627abb7f0f",
+  "scope": "catweb",
+  "title": "The Uncanny Counter",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "경이로운 소문 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "f472613083e784",
+  "scope": "catweb",
+  "title": "Unlock My Boss",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "사장님을 잠금해제 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "dc72719b28a438",
+  "scope": "catweb",
+  "title": "Vigilante (TV series)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "비질란테 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "4ed7130c911926",
+  "scope": "catweb",
+  "title": "We Broke Up (web series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "우리 헤어졌어요 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "ed24b494970ef2",
+  "scope": "catweb",
+  "title": "Weak Hero",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "약한영웅 Class 1 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "1e62be35fa7803",
+  "scope": "catweb",
+  "title": "Welcome (TV series)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "어서와 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "192a40708f8251",
+  "scope": "catweb",
+  "title": "Welcome to Convenience Store",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "와라! 편의점 · 애니메이션"
+ },
+ {
+  "id": "08b5ed90ec2ff4",
+  "scope": "catweb",
+  "title": "Whale Star: The Gyeongseong Mermaid (TV series)",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "고래별 · 고래별 제작 보도만 확인"
+ },
+ {
+  "id": "17f23d047f1982",
+  "scope": "catweb",
+  "title": "The Witch (TV series)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "마녀 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "74fb9b453491dd",
+  "scope": "catweb",
+  "title": "Work Later, Drink Now",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "술꾼도시여자들 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "f1712a707ef078",
+  "scope": "catweb",
+  "title": "Your House Helper",
+  "status": "PROVISIONAL",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "당신의 하우스헬퍼 · 웹툰 원작 관계 교차 확인 필요"
+ },
+ {
+  "id": "b23f9cb92e8419",
+  "scope": "catweb",
+  "title": "Yumi's Cells",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:Television_shows_based_on_South_Korean_webtoons",
+  "date": "2026-12-13",
+  "reason": "유미의 세포들 · 원작 관계와 실공개 대조 완료"
+ },
+ {
+  "id": "199c1ff7303150",
+  "scope": "c24",
+  "title": "The 8 Show",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "ef874c7fc86d46",
+  "scope": "c24",
+  "title": "Agents of Mystery",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "df634fcc279f1a",
+  "scope": "c24",
+  "title": "Apartment 404",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "de78e79ef6ebef",
+  "scope": "c24",
+  "title": "The Atypical Family",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "d4281533d6bcab",
+  "scope": "c24",
+  "title": "The Auditors",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "bcab0979fb8e57",
+  "scope": "c24",
+  "title": "Bad Memory Eraser",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "a30c3c04011f64",
+  "scope": "c24",
+  "title": "Beauty and Mr. Romantic",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "76b0787a45ec1d",
+  "scope": "c24",
+  "title": "Begins ≠ Youth",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "61458c20ca65d0",
+  "scope": "c24",
+  "title": "The Bequeathed",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "46231e77a6820a",
+  "scope": "c24",
+  "title": "Bitter Sweet Hell",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "e677f189ffbbd6",
+  "scope": "c24",
+  "title": "Black Out (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "3c4a91dc260ffe",
+  "scope": "c24",
+  "title": "Blood Free",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "b1de98c67e5bf8",
+  "scope": "c24",
+  "title": "Branding in Seongsu",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "c3451a878d281a",
+  "scope": "c24",
+  "title": "The Brave Yong Su-jeong",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "f766ea8cfa4974",
+  "scope": "c24",
+  "title": "Brewing Love",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "6270b6b064af48",
+  "scope": "c24",
+  "title": "Build Up: Vocal Boy Group Survival",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "5ee5953befd309",
+  "scope": "c24",
+  "title": "BYOB (web series)",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "111de5dc5908db",
+  "scope": "c24",
+  "title": "Captivating the King",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "8c77c72d6bc102",
+  "scope": "c24",
+  "title": "Check-in Hanyang",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "27d9b3f838cc00",
+  "scope": "c24",
+  "title": "Chicken Nugget (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "9c941e313b9c76",
+  "scope": "c24",
+  "title": "Chief Detective 1958",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "65425750b55865",
+  "scope": "c24",
+  "title": "Cinderella at 2 AM",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "798e99e30e6940",
+  "scope": "c24",
+  "title": "Cinderella Game",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "66943f19cc6cdb",
+  "scope": "c24",
+  "title": "Connection (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "cf9015c9b55ef5",
+  "scope": "c24",
+  "title": "Crash (South Korean TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "55b0cd72e149cb",
+  "scope": "c24",
+  "title": "Culinary Class Wars",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "01376d149c0e67",
+  "scope": "c24",
+  "title": "Dare to Love Me (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "6037ae743dab7c",
+  "scope": "c24",
+  "title": "Dear Hyeri",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "3a49eb43df676a",
+  "scope": "c24",
+  "title": "Desperate Mrs. Seonju",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "7a5fdd7d4eb7ae",
+  "scope": "c24",
+  "title": "DNA Lover",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "d50961c0735dbc",
+  "scope": "c24",
+  "title": "Doctor Slump (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "903917bf22387f",
+  "scope": "c24",
+  "title": "Dog Knows Everything",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "81cd991b681eff",
+  "scope": "c24",
+  "title": "Dongjae, the Good or the Bastard",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "dd51440891a7df",
+  "scope": "c24",
+  "title": "Doubt (South Korean TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "190a2751d39ddc",
+  "scope": "c24",
+  "title": "Dreaming of a Freaking Fairy Tale",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "4bf5cb96959c93",
+  "scope": "c24",
+  "title": "Extreme Tour (TV program)",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "d8e9b159c1210b",
+  "scope": "c24",
+  "title": "Face Me",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "11f9835428cb23",
+  "scope": "c24",
+  "title": "Family by Choice",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "b92e97c722b0a6",
+  "scope": "c24",
+  "title": "Family Matters (South Korean TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "bc89d725f07031",
+  "scope": "c24",
+  "title": "Flex X Cop",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "409ed4d811bb17",
+  "scope": "c24",
+  "title": "Fragile (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "714ae5194a61d9",
+  "scope": "c24",
+  "title": "Frankly Speaking (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "6f832b18a4c514",
+  "scope": "c24",
+  "title": "The Frog (South Korean TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "835e6bdf93bcf0",
+  "scope": "c24",
+  "title": "Gangnam B-Side",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "6b67b251caaa7f",
+  "scope": "c24",
+  "title": "Good Partner",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "0a9033e734f8ff",
+  "scope": "c24",
+  "title": "Goodbye Earth",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "8d6835c369210d",
+  "scope": "c24",
+  "title": "Hide (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "87157e6890d621",
+  "scope": "c24",
+  "title": "Hierarchy (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "3c81450ce288ce",
+  "scope": "c24",
+  "title": "High School Return of a Gangster",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "9d901d168038de",
+  "scope": "c24",
+  "title": "I-Land 2: N/a",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "e539c75ed0e689",
+  "scope": "c24",
+  "title": "The Impossible Heir",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "d1c9f860ce5c85",
+  "scope": "c24",
+  "title": "Iron Family",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "45b23b793c7d3f",
+  "scope": "c24",
+  "title": "Iron Girls (TV program)",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "289d386c1e857f",
+  "scope": "c24",
+  "title": "Jazz for Two",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "41fc1b2a943d57",
+  "scope": "c24",
+  "title": "Jeongnyeon: The Star Is Born",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "2b4f626b3da645",
+  "scope": "c24",
+  "title": "The Judge from Hell",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "f1eb3096285726",
+  "scope": "c24",
+  "title": "A Killer Paradox",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "7347b207375329",
+  "scope": "c24",
+  "title": "King of Survival: Tribal War",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "cf1b271566502f",
+  "scope": "c24",
+  "title": "Knight Flower",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "790d3306fd556b",
+  "scope": "c24",
+  "title": "Light Shop",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "bf954327325cf5",
+  "scope": "c24",
+  "title": "Love Andante",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "8c95f7ded4de07",
+  "scope": "c24",
+  "title": "Love for Love's Sake",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "d64e5bef6fec27",
+  "scope": "c24",
+  "title": "Love in the Big City (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "164c962bbf3c39",
+  "scope": "c24",
+  "title": "Love Next Door",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "17979462c9616b",
+  "scope": "c24",
+  "title": "Love Song for Illusion",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "3aec6a740051e7",
+  "scope": "c24",
+  "title": "Love Your Enemy",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "ca1d8a526a54cd",
+  "scope": "c24",
+  "title": "Lovely Runner",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "ccadefa6b26a0f",
+  "scope": "c24",
+  "title": "LTNS (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "40bc49e871ca75",
+  "scope": "c24",
+  "title": "Make Mate 1",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "f4ebc2a596977c",
+  "scope": "c24",
+  "title": "Marry My Husband",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "64dc248d1a711a",
+  "scope": "c24",
+  "title": "Marry You (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "04edef51f3f168",
+  "scope": "c24",
+  "title": "The Midnight Romance in Hagwon",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "1e62ed6685569e",
+  "scope": "c24",
+  "title": "The Midnight Studio",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "95a13eb25af5ee",
+  "scope": "c24",
+  "title": "Miss Night and Day",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "be7b165dd6aa83",
+  "scope": "c24",
+  "title": "Missing Crown Prince",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "d92f8b633a2d92",
+  "scope": "c24",
+  "title": "Mr. Plankton",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "129c19683d4744",
+  "scope": "c24",
+  "title": "My Merry Marriage",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "902ae3d64af23b",
+  "scope": "c24",
+  "title": "My Military Valentine",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "de36fb0c6de1af",
+  "scope": "c24",
+  "title": "My Name Is Gabriel",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "81c2a956012e21",
+  "scope": "c24",
+  "title": "My Sibling's Romance",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "f3cc7edb7803e8",
+  "scope": "c24",
+  "title": "My Sweet Mobster",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "9d79a831c07577",
+  "scope": "c24",
+  "title": "Namib (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "0a7f7c800d71d1",
+  "scope": "c24",
+  "title": "Nana Tour with Seventeen",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "fc526237f3799c",
+  "scope": "c24",
+  "title": "No Gain No Love",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "8621671216f3ea",
+  "scope": "c24",
+  "title": "No Way Out: The Roulette",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "0a16243a727e57",
+  "scope": "c24",
+  "title": "Nothing Uncovered",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "bb6613e34867d1",
+  "scope": "c24",
+  "title": "Parasyte: The Grey",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "f3175b024d6269",
+  "scope": "c24",
+  "title": "Parole Examiner Lee",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "a39cc48dd550c1",
+  "scope": "c24",
+  "title": "Perfect Family",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "98c32a3d66b0de",
+  "scope": "c24",
+  "title": "Project 7",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "4cf11ce1e30248",
+  "scope": "c24",
+  "title": "Pyramid Game (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "c5631a17efdbf9",
+  "scope": "c24",
+  "title": "Queen of Divorce",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "dc7afe4d31e668",
+  "scope": "c24",
+  "title": "Queen of Tears",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "207812d584a056",
+  "scope": "c24",
+  "title": "Queen Woo",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "47b938e6a0883d",
+  "scope": "c24",
+  "title": "Red Swan (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "88332953f4b0f5",
+  "scope": "c24",
+  "title": "Rented in Finland",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "ea588eef25c07e",
+  "scope": "c24",
+  "title": "Road to Kingdom: Ace of Ace",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "22f1cc59c69926",
+  "scope": "c24",
+  "title": "Romance in the House",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "5ad1d420a44bb8",
+  "scope": "c24",
+  "title": "Seoul Busters",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "b80027f08644fb",
+  "scope": "c24",
+  "title": "Serendipity's Embrace",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "c04ceab7fe13a7",
+  "scope": "c24",
+  "title": "A Shop for Killers",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "0a488a95b7b19b",
+  "scope": "c24",
+  "title": "Snow White's Revenge",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "cc23beda486139",
+  "scope": "c24",
+  "title": "Social Savvy Class 101",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "94d72fac76367e",
+  "scope": "c24",
+  "title": "Sorry Not Sorry (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "df57843e2a9a4b",
+  "scope": "c24",
+  "title": "Spice Up Our Love",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "017f8fe91979ce",
+  "scope": "c24",
+  "title": "Stage Fighter",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "4f8bafa453fa12",
+  "scope": "c24",
+  "title": "Suji & Uri",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "558950adade71e",
+  "scope": "c24",
+  "title": "The Tale of Lady Ok",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "ecd1812e4ae274",
+  "scope": "c24",
+  "title": "Tarot (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "987615b9c7738a",
+  "scope": "c24",
+  "title": "The Trunk (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "f0dc767edf009c",
+  "scope": "c24",
+  "title": "The Two Sisters (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "8c2fa2ea786982",
+  "scope": "c24",
+  "title": "The Tyrant (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "3eac22bd08de0a",
+  "scope": "c24",
+  "title": "Uncle Samsik",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "08f34d62b05e25",
+  "scope": "c24",
+  "title": "Under the Gun (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "961ed6d0c7f38a",
+  "scope": "c24",
+  "title": "Universe League",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "337c918de09aa5",
+  "scope": "c24",
+  "title": "A Virtuous Business",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "4470c85f57dede",
+  "scope": "c24",
+  "title": "Wedding Impossible",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "d1b4206e197e8f",
+  "scope": "c24",
+  "title": "What Comes After Love",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "2d42efca2de5ec",
+  "scope": "c24",
+  "title": "When the Phone Rings",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "261d899ab2b496",
+  "scope": "c24",
+  "title": "The Whirlwind (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "90b63a189a1441",
+  "scope": "c24",
+  "title": "Who Is She",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "f179a526863e6e",
+  "scope": "c24",
+  "title": "Wonderful World (South Korean TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "d4c4b412c31172",
+  "scope": "c24",
+  "title": "Your Honor (2024 TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2024_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "48d9c7acd7d10f",
+  "scope": "c25",
+  "title": "Aema",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "561a854530baf4",
+  "scope": "c25",
+  "title": "Armorsaurs",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "9b3dc09ce8940e",
+  "scope": "c25",
+  "title": "The Art of Negotiation",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "a85ec34e1129c7",
+  "scope": "c25",
+  "title": "As You Stood By",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "a6d81f8e8169a7",
+  "scope": "c25",
+  "title": "Ball Boy Tactics",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "c0e41b2765b18f",
+  "scope": "c25",
+  "title": "Be My Boyz",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "01a40f99283999",
+  "scope": "c25",
+  "title": "Beyond the Bar",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "f25400760f3e03",
+  "scope": "c25",
+  "title": "Bon Appétit, Your Majesty",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "6ed6f5dbc177a1",
+  "scope": "c25",
+  "title": "Boys II Planet",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "f864263b7b571a",
+  "scope": "c25",
+  "title": "Buried Hearts",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "6d47b6d686d9cc",
+  "scope": "c25",
+  "title": "Cashero",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "72e10de55617b6",
+  "scope": "c25",
+  "title": "Chef of Antarctica",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "52c94e122b6c29",
+  "scope": "c25",
+  "title": "Concrete Market",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "6280f60f7f77bf",
+  "scope": "c25",
+  "title": "Confidence Queen (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "151676e13b6d93",
+  "scope": "c25",
+  "title": "Crushology 101",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "2ca19cfb156246",
+  "scope": "c25",
+  "title": "Dear Hongrang",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "e4232d6461a5df",
+  "scope": "c25",
+  "title": "Dear X (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "cd6ab38a6faa68",
+  "scope": "c25",
+  "title": "Dear.M",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "3e1cce391978e4",
+  "scope": "c25",
+  "title": "Debut's Plan",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "907b1d0035319d",
+  "scope": "c25",
+  "title": "The Defects (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "c99b3b8e8a4818",
+  "scope": "c25",
+  "title": "The Divorce Insurance",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "4cbc5520a6dd56",
+  "scope": "c25",
+  "title": "Don't Call Me Ma'am",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "1725ca9a74567a",
+  "scope": "c25",
+  "title": "The Dream Life of Mr. Kim",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "f790c2346ea0ce",
+  "scope": "c25",
+  "title": "Dynamite Kiss",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "d2386fb888b7fc",
+  "scope": "c25",
+  "title": "First Lady (South Korean TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "16b5259cfb9927",
+  "scope": "c25",
+  "title": "First Love (2025 TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "8ce058db6a1d6e",
+  "scope": "c25",
+  "title": "The First Man (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "1ffe2bd4728c3f",
+  "scope": "c25",
+  "title": "The First Night with the Duke",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "b713f6c630d092",
+  "scope": "c25",
+  "title": "For Eagle Brothers",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "4a6787addac714",
+  "scope": "c25",
+  "title": "Friendly Rivalry",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "8f1c0c472bce18",
+  "scope": "c25",
+  "title": "Genie, Make a Wish",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "a31c799fd85e88",
+  "scope": "c25",
+  "title": "Good Boy (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "988e81074ce8b0",
+  "scope": "c25",
+  "title": "Good Day (TV program)",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "f1f42b7bba15a0",
+  "scope": "c25",
+  "title": "Good Luck! (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "bb31239a79df8a",
+  "scope": "c25",
+  "title": "A Graceful Liar",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "9d74acb212b832",
+  "scope": "c25",
+  "title": "The Haunted Palace (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "fd208885256951",
+  "scope": "c25",
+  "title": "A Head Coach's Turnover",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "cd2096e4390790",
+  "scope": "c25",
+  "title": "Head over Heels (South Korean TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "44a98019be6205",
+  "scope": "c25",
+  "title": "Heavenly Ever After",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "cf459f97c1017e",
+  "scope": "c25",
+  "title": "Heesu in Class 2",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "40814268ce172a",
+  "scope": "c25",
+  "title": "Heo's Diner",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "ca7ca7a6595188",
+  "scope": "c25",
+  "title": "Heroes Next Door",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "8acf01ba977351",
+  "scope": "c25",
+  "title": "History of Scruffiness",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "7c56623bb5cdfb",
+  "scope": "c25",
+  "title": "A Hundred Memories",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "c4a410bd6da2d7",
+  "scope": "c25",
+  "title": "Hunter with a Scalpel",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "63e28cd07192ca",
+  "scope": "c25",
+  "title": "Hyper Knife",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "8870d4481c66a0",
+  "scope": "c25",
+  "title": "I Am a Running Mate",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "8a684118b90f61",
+  "scope": "c25",
+  "title": "I'm Sunny Thank You",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "e2a48d47a31519",
+  "scope": "c25",
+  "title": "Idol I",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "b741b3dc25f28a",
+  "scope": "c25",
+  "title": "Karma (South Korean TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "8c1bc94117956d",
+  "scope": "c25",
+  "title": "Kick Kick Kick Kick",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "2ce505a62103a0",
+  "scope": "c25",
+  "title": "KPopped",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "bec2a8ab43967b",
+  "scope": "c25",
+  "title": "Last Summer (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "41ee2b67c9295b",
+  "scope": "c25",
+  "title": "Law and the City",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "0a4890ebdafb19",
+  "scope": "c25",
+  "title": "Love Me (South Korean TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "ad6eddbb625a50",
+  "scope": "c25",
+  "title": "Love Scout",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "fb19e229f9f972",
+  "scope": "c25",
+  "title": "Love, Take Two",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "52bcf1c23c9e9f",
+  "scope": "c25",
+  "title": "Love.exe",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "80ee9b2f5f3ae4",
+  "scope": "c25",
+  "title": "Low Life (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "f77864f1663232",
+  "scope": "c25",
+  "title": "Made in Korea (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "3deb9685dcdebe",
+  "scope": "c25",
+  "title": "The Manipulated",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "fbfeff39c40dff",
+  "scope": "c25",
+  "title": "Marie and Her Three Daddies",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "41d93a1a89fbdf",
+  "scope": "c25",
+  "title": "Mary Kills People (South Korean TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "4415fcaf211448",
+  "scope": "c25",
+  "title": "Melo Movie",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "5d417d28054676",
+  "scope": "c25",
+  "title": "Mercy for None",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "d40cc5bf7ea6b2",
+  "scope": "c25",
+  "title": "Moon River (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "98a4a0ba4c94f7",
+  "scope": "c25",
+  "title": "Motel California (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "3c6b077a7186fb",
+  "scope": "c25",
+  "title": "Mother and Mom",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "663b91ee25d2d7",
+  "scope": "c25",
+  "title": "Ms. Incognito",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "2de2cf3fc0ffab",
+  "scope": "c25",
+  "title": "The Murky Stream",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "3637d1597e3068",
+  "scope": "c25",
+  "title": "Muscle Farmers",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "393c2318d09c00",
+  "scope": "c25",
+  "title": "My Dearest Nemesis",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "74ce2d4f6eb456",
+  "scope": "c25",
+  "title": "My Girlfriend Is the Man!",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "58a0c0e3ff7a5b",
+  "scope": "c25",
+  "title": "My Lovely Journey",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "3bee50eeb2746e",
+  "scope": "c25",
+  "title": "My Troublesome Star",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "2db73f2f5e061e",
+  "scope": "c25",
+  "title": "My Youth",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "d70e7c2019c8df",
+  "scope": "c25",
+  "title": "Newtopia",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "51a4cff978a8b6",
+  "scope": "c25",
+  "title": "The Nice Guy",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "ff29bb022fdb37",
+  "scope": "c25",
+  "title": "Nice to Not Meet You",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "565542d8e24558",
+  "scope": "c25",
+  "title": "Nine Puzzles",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "4ddd60f48cf7d5",
+  "scope": "c25",
+  "title": "No Mercy (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "9dd77fff065a94",
+  "scope": "c25",
+  "title": "Oh My Ghost Clients",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "5083d4f9903c39",
+  "scope": "c25",
+  "title": "One: High School Heroes",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "87b877aa7efe9f",
+  "scope": "c25",
+  "title": "Our Chocolate Moments",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "7e680448518bdb",
+  "scope": "c25",
+  "title": "Our Golden Days",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "cfb01c90056437",
+  "scope": "c25",
+  "title": "Our Movie",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "827b579ca1a600",
+  "scope": "c25",
+  "title": "Our Unwritten Seoul",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "26d81ae26027d5",
+  "scope": "c25",
+  "title": "Physical: Asia",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "1ec8e9f04c4c21",
+  "scope": "c25",
+  "title": "The Potato Lab",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "849cd62de9f891",
+  "scope": "c25",
+  "title": "The Price of Confession",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "686fcbde12d041",
+  "scope": "c25",
+  "title": "Pro Bono",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "1c900f7414b393",
+  "scope": "c25",
+  "title": "Pump Up the Healthy Love",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "afa2b26f62878b",
+  "scope": "c25",
+  "title": "Queen Mantis",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "efe4031af59958",
+  "scope": "c25",
+  "title": "The Queen Who Crowns",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "f466cefa56f23c",
+  "scope": "c25",
+  "title": "Queen's House (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "56fe2f5795d1d2",
+  "scope": "c25",
+  "title": "Resident Playbook",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "d83d974095cf7e",
+  "scope": "c25",
+  "title": "S Line (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "989274f645a9e1",
+  "scope": "c25",
+  "title": "Salon de Holmes",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "382e2fca8716c9",
+  "scope": "c25",
+  "title": "The Scandal of Chunhwa",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "8d2ed91fb496ec",
+  "scope": "c25",
+  "title": "The Seasons: Park Bo-gum's Cantabile",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "3aa0b5b4505125",
+  "scope": "c25",
+  "title": "Second Shot at Love",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "24a4266ef9b5c3",
+  "scope": "c25",
+  "title": "Secret Relationships",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "f5f56b7efb84e2",
+  "scope": "c25",
+  "title": "Shark: The Storm",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "afeffc69aa20a3",
+  "scope": "c25",
+  "title": "Shin's Project",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "669f45f457f78e",
+  "scope": "c25",
+  "title": "Spirit Fingers (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "a76f3d736c6b5a",
+  "scope": "c25",
+  "title": "Spring of Youth (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "392095f71bd368",
+  "scope": "c25",
+  "title": "Study Group (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "b16672b48252de",
+  "scope": "c25",
+  "title": "Surely Tomorrow",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "557f5320bf375e",
+  "scope": "c25",
+  "title": "Tastefully Yours",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "1ba251de352f51",
+  "scope": "c25",
+  "title": "Tempest (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "0a48e8952f24fd",
+  "scope": "c25",
+  "title": "To the Moon (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "90e822c3cb4b4a",
+  "scope": "c25",
+  "title": "The Trauma Code: Heroes on Call",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "6f08a1a8ad9125",
+  "scope": "c25",
+  "title": "Trigger (South Korean TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "7845fee2d9006c",
+  "scope": "c25",
+  "title": "Twelve (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "bfa825ffaf2fb9",
+  "scope": "c25",
+  "title": "Typhoon Family",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "86327943438854",
+  "scope": "c25",
+  "title": "Undercover High School",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "e161e80fa1ea36",
+  "scope": "c25",
+  "title": "Unmasked (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "8fc085af46aaf8",
+  "scope": "c25",
+  "title": "Villains (South Korean TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "f9a3d44d0f843a",
+  "scope": "c25",
+  "title": "Villains Everywhere",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "9df9dec116b22a",
+  "scope": "c25",
+  "title": "Walking on Thin Ice (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "8eca675c6c3dcd",
+  "scope": "c25",
+  "title": "Way Back Love",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "d898a097193ece",
+  "scope": "c25",
+  "title": "When Life Gives You Tangerines",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "6ecaaefdc5e628",
+  "scope": "c25",
+  "title": "When the Stars Gossip",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "ba399dbf0397d9",
+  "scope": "c25",
+  "title": "Will You Be My Manager?",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "c7b3ed05e306bf",
+  "scope": "c25",
+  "title": "The Winning Try",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "81d42695661344",
+  "scope": "c25",
+  "title": "The Witch (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "1eae50f76b8850",
+  "scope": "c25",
+  "title": "The Woman Who Swallowed the Sun",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "618a3350acfcb2",
+  "scope": "c25",
+  "title": "World of Street Woman Fighter",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "2ff04dc400bda1",
+  "scope": "c25",
+  "title": "Would You Marry Me? (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "8796a023e94ecd",
+  "scope": "c25",
+  "title": "You and Everything Else",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2025_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "e284ff2363d031",
+  "scope": "c26",
+  "title": "100 Days of Deception",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "9b7ef6870dab75",
+  "scope": "c26",
+  "title": "Absolute Value of Romance",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "af62d3dfdf4ed0",
+  "scope": "c26",
+  "title": "The Affair Was Just the Beginning",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "6318b47f9d9761",
+  "scope": "c26",
+  "title": "Agent Kim Reactivated",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "8b31aa08ce48d9",
+  "scope": "c26",
+  "title": "Always Meet Again",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "d80b439b256e44",
+  "scope": "c26",
+  "title": "The Apartment Job",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "405b95a4b56c07",
+  "scope": "c26",
+  "title": "The Art of Sarah",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "025545ea82846c",
+  "scope": "c26",
+  "title": "Bake Your Dream",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "3addb812308175",
+  "scope": "c26",
+  "title": "Between Steps",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "b6ca7e2ba9b237",
+  "scope": "c26",
+  "title": "Bloody Flower",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "ec04f10940c0bb",
+  "scope": "c26",
+  "title": "The Blue Road (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "19cf41483e5d43",
+  "scope": "c26",
+  "title": "A Bona Fide Killer",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "889aea7a083b09",
+  "scope": "c26",
+  "title": "Bonjour Bakery",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "a2b7ac1090489c",
+  "scope": "c26",
+  "title": "Boyfriend on Demand",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "d8575430713294",
+  "scope": "c26",
+  "title": "Cabbage Your Life",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "c4cc74155459df",
+  "scope": "c26",
+  "title": "Can This Love Be Translated?",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "a5bb69b6efc56b",
+  "scope": "c26",
+  "title": "Climax (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "c427771dd1abf6",
+  "scope": "c26",
+  "title": "Curtain Up, Class!",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "1f2ad0bd334ded",
+  "scope": "c26",
+  "title": "Dead-End Job",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "65adcbd38a5618",
+  "scope": "c26",
+  "title": "Dive into You",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "eecb35aa89b2c1",
+  "scope": "c26",
+  "title": "Doctor on the Edge",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "df42dc584f0fc2",
+  "scope": "c26",
+  "title": "Doctor Shin",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "dde3063a16cd28",
+  "scope": "c26",
+  "title": "Doctor X: Mafia in White",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "5e0ae202611eed",
+  "scope": "c26",
+  "title": "Dream to You",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "4bd797f7d4e93e",
+  "scope": "c26",
+  "title": "The East Palace",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "cddf4444859c9f",
+  "scope": "c26",
+  "title": "Family Register",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "822596a4863a1e",
+  "scope": "c26",
+  "title": "Fifties Professionals",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "da241b7d2edfcd",
+  "scope": "c26",
+  "title": "Filing for Love",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "f574043220df02",
+  "scope": "c26",
+  "title": "Final Table",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "48302d3a39bcf9",
+  "scope": "c26",
+  "title": "Four Hands, Two Sonatas",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "1b4b119ee0bb3b",
+  "scope": "c26",
+  "title": "Francesca Next Door",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "bdc083b76a206a",
+  "scope": "c26",
+  "title": "Gift (South Korean TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "ae9b9cfab83792",
+  "scope": "c26",
+  "title": "Gold Land",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "7ce343fcdd34c5",
+  "scope": "c26",
+  "title": "Happy Anding",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "40ee7eb0cd0abd",
+  "scope": "c26",
+  "title": "Honour (South Korean TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "d11f5e66c24450",
+  "scope": "c26",
+  "title": "Human Vapor",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "d58311816c4864",
+  "scope": "c26",
+  "title": "The Husband (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "4cf857c6b2ec19",
+  "scope": "c26",
+  "title": "If Wishes Could Kill",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "326798f17d9873",
+  "scope": "c26",
+  "title": "In Your Radiant Season",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "f64d4794f5b360",
+  "scope": "c26",
+  "title": "The Judge Returns",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "53e04c8b88f3ab",
+  "scope": "c26",
+  "title": "The Legend of Kitchen Soldier",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "7d2a41aac9883c",
+  "scope": "c26",
+  "title": "Love Class 3",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "bcdf3e35a58523",
+  "scope": "c26",
+  "title": "Love in Disguise (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "073243224543a2",
+  "scope": "c26",
+  "title": "Love in Sync",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "26bc65beec02d3",
+  "scope": "c26",
+  "title": "Love on the Menu",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "9d8fc075a969ec",
+  "scope": "c26",
+  "title": "A Love Other Than Yours",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "11bb06dde71ff1",
+  "scope": "c26",
+  "title": "Love Phobia (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "891bdfd369aae6",
+  "scope": "c26",
+  "title": "Mad Concrete Dreams",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "597df6a793ad1c",
+  "scope": "c26",
+  "title": "Make Me Tingle",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "623b92d48b0fa9",
+  "scope": "c26",
+  "title": "Merry Berry Love",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "28b9f6c8c42763",
+  "scope": "c26",
+  "title": "Mission: Mompossible",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "abc8661fe757e5",
+  "scope": "c26",
+  "title": "Mousetrap (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "4c92f7ff78adda",
+  "scope": "c26",
+  "title": "My Bias, My Boss",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "252cf21d87bb6b",
+  "scope": "c26",
+  "title": "My Royal Nemesis",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "6574fbe1a9efd7",
+  "scope": "c26",
+  "title": "Never Forget Your Enemy",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "6d95f29fd99529",
+  "scope": "c26",
+  "title": "Nine to Six",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "604ef20bb838e1",
+  "scope": "c26",
+  "title": "No Tail to Tell",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "a4a9be672ae145",
+  "scope": "c26",
+  "title": "Notes from the Last Row",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "2550623be04636",
+  "scope": "c26",
+  "title": "Oh! My Guard",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "3d0fef99b2c31f",
+  "scope": "c26",
+  "title": "On Your Ground",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "b8e533aa4391dd",
+  "scope": "c26",
+  "title": "One-of-a-Kind Romance",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "9c120c5868ba86",
+  "scope": "c26",
+  "title": "The Ordinary Jackpot",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "57a0ee1e63768e",
+  "scope": "c26",
+  "title": "Our Happy Days",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "fcb4f21cba6e09",
+  "scope": "c26",
+  "title": "Our Sticky Love",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "a91ba59edd5667",
+  "scope": "c26",
+  "title": "Our Universe (South Korean TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "7177351af75c47",
+  "scope": "c26",
+  "title": "Pearl in Red",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "bab0f91f5b4f85",
+  "scope": "c26",
+  "title": "Perfect Crown",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "a12f6645d9e2d0",
+  "scope": "c26",
+  "title": "The Perfect Lie",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "8be380ed7571cb",
+  "scope": "c26",
+  "title": "Phantom Lawyer",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "68b3bf4bc1d073",
+  "scope": "c26",
+  "title": "Positively Yours",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "c0ae30c11fcbb9",
+  "scope": "c26",
+  "title": "The Practical Guide to Love",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "95d945ddc8b1fd",
+  "scope": "c26",
+  "title": "The Prosecutor's Proposal",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "b5635e96c7a4b2",
+  "scope": "c26",
+  "title": "Reborn Rookie",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "a2bd0404c605b4",
+  "scope": "c26",
+  "title": "Recipe for Love (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "662f1accde7227",
+  "scope": "c26",
+  "title": "The Remarried Empress",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "3c9ee228409f11",
+  "scope": "c26",
+  "title": "Reverse (2026 TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "389d3546f81b2d",
+  "scope": "c26",
+  "title": "Sacred Jewel",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "f1cef9ce4938da",
+  "scope": "c26",
+  "title": "The Scandal (2026 TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "1ab3804a6e2a8a",
+  "scope": "c26",
+  "title": "The Scarecrow (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "58ee3de4e9d41c",
+  "scope": "c26",
+  "title": "See You at Work Tomorrow!",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "6b0d7912e63625",
+  "scope": "c26",
+  "title": "Show K-Pop",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "ececba103a0beb",
+  "scope": "c26",
+  "title": "Siren's Kiss",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "24a5038af489d8",
+  "scope": "c26",
+  "title": "Sold Out on You",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "d4a04eed88336f",
+  "scope": "c26",
+  "title": "Spooky in Love",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "c661129a57640c",
+  "scope": "c26",
+  "title": "Spring Fever (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "9b3c6f8647b278",
+  "scope": "c26",
+  "title": "Still Shining",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "13ff7b7d1b165d",
+  "scope": "c26",
+  "title": "The Substitute (South Korean TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "3659103cab3789",
+  "scope": "c26",
+  "title": "Summer Vacation (2026 TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "dbe21d4cf13011",
+  "scope": "c26",
+  "title": "Sunim & Sonim: Soul Trip in India",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "8c5aac7edf4c28",
+  "scope": "c26",
+  "title": "Sword & Silence",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "f3a6f7fadd4446",
+  "scope": "c26",
+  "title": "Take Charge of My Heart",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "ba36e65c1e3ab5",
+  "scope": "c26",
+  "title": "Tantara (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "5b6063c8822fac",
+  "scope": "c26",
+  "title": "Teach You a Lesson",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "f11a86822f4c1d",
+  "scope": "c26",
+  "title": "To My Beloved Thief",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "7b1ad87f7a5eee",
+  "scope": "c26",
+  "title": "A Trap Called Desire",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "2ec7b50e2b4573",
+  "scope": "c26",
+  "title": "Twisted Tie",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "f3eacada24c2fa",
+  "scope": "c26",
+  "title": "Undercover Miss Hong",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "cfc50f35677c02",
+  "scope": "c26",
+  "title": "The Village Barber",
+  "status": "EXCLUDED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "439f18c64f54b9",
+  "scope": "c26",
+  "title": "We Are All Trying Here",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "7e847497c953a6",
+  "scope": "c26",
+  "title": "What a Boss Wants",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "8956f8c91dad7d",
+  "scope": "c26",
+  "title": "Wintertime (TV series)",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ },
+ {
+  "id": "8235942ab60a4b",
+  "scope": "c26",
+  "title": "The Wonderfools",
+  "status": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Category:2026_South_Korean_television_series_debuts",
+  "date": "2026-12-13"
+ }
+]

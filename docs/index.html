@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>드라마가 되는 웹툰의 성공 방정식 | TOON TO SCREEN · databrew</title>
+    <meta
+      name="description"
+      content="국내 실사 드라마로 제작돼 공개된 웹툰을 기록하고, 네이버웹툰 35쌍의 작가 이력과 연재 분량을 대조했습니다."
+    />
+    <meta property="og:title" content="드라마가 되는 웹툰의 성공 방정식 | databrew" />
+    <meta
+      property="og:description"
+      content="드라마가 된 웹툰의 공통점은 무엇일까? 네이버웹툰 35쌍의 작가 이력과 연재 분량을 살펴봤습니다."
+    />
+    <meta property="og:image" content="https://raspos.github.io/toon-to-screen/cover.png" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="mark.svg" />
+    <link
+      rel="preload"
+      href="pretendard.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="#home"><img alt="" src="mark.svg" />databrew</a>
+        <nav></nav>
+        <aside>
+          <button aria-label="작품 검색" id="search">
+            <svg viewBox="0 0 24 24">
+              <circle cx="10" cy="10" r="7.5" />
+              <path d="M16 16l6 6" />
+            </svg></button
+          ><button aria-label="링크 공유" id="share">
+            <svg viewBox="0 0 24 24">
+              <path d="M5 10H3v11h18V10h-2M12 15V2m-5 5 5-5 5 5" />
+            </svg>
+          </button>
+        </aside>
+      </div>
+    </header>
+    <main class="wrap">
+      <h1>드라마가 되는 웹툰의 성공 방정식</h1>
+      <p>작품별 근거와 성과 자료를 불러오고 있습니다.</p>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a class="brand" href="#home">databrew</a
+        ><small>TOON TO SCREEN　© 2026</small
+        ><a href="#method">조사 방법과 출처 ↗</a>
+      </div>
+    </footer>
+    <dialog>
+      <button
+        aria-label="닫기"
+        class="close"
+        onclick="this.parentElement.close()"
+      >
+        ×
+      </button>
+      <div></div>
+    </dialog>
+    <output role="status"></output>
+    <script src="data/snapshot.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

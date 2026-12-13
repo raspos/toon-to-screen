@@ -1,0 +1,242 @@
+[
+ {
+  "name": "Amazon Prime Video",
+  "id": "0838e196b1c9"
+ },
+ {
+  "name": "Apple TV+",
+  "id": "b419c62e2521"
+ },
+ {
+  "name": "Cinema Heaven",
+  "id": "646f5ae87f6f"
+ },
+ {
+  "name": "EBS1",
+  "id": "fa711fcfdc06"
+ },
+ {
+  "name": "ENA",
+  "id": "c9dd64462e0d"
+ },
+ {
+  "name": "Heavenly",
+  "id": "3d2bb1ad8984"
+ },
+ {
+  "name": "Heavenly GagaOOLala iQIYI",
+  "id": "bab7929830f3"
+ },
+ {
+  "name": "Hulu ( 디즈니+ )",
+  "id": "824f847d8dd7"
+ },
+ {
+  "name": "IHQ ",
+  "id": "3bd5f43f7509"
+ },
+ {
+  "name": "JTBC",
+  "id": "c01d55f47811"
+ },
+ {
+  "name": "KBS",
+  "id": "f5adb907232a"
+ },
+ {
+  "name": "KBS Joy",
+  "id": "f9a873818931"
+ },
+ {
+  "name": "KBS Naver TV Cast Sohu TV",
+  "id": "fb93aa11e643"
+ },
+ {
+  "name": "KakaoTV",
+  "id": "f39fe158eab1"
+ },
+ {
+  "name": "KakaoTV SERIESon",
+  "id": "851b07d4686f"
+ },
+ {
+  "name": "Lifetime",
+  "id": "bdcd897ab8ed"
+ },
+ {
+  "name": "MBC",
+  "id": "21d8f666c5c6"
+ },
+ {
+  "name": "MBC Every 1",
+  "id": "d5b6867633a5"
+ },
+ {
+  "name": "MBC 드라마넷",
+  "id": "7d4ffd1f9ed9"
+ },
+ {
+  "name": "MBN",
+  "id": "69481065e3b7"
+ },
+ {
+  "name": "Naver TV Cast OnStyle",
+  "id": "04da8031702d"
+ },
+ {
+  "name": "Naver TV Viki",
+  "id": "692f3e82fcb8"
+ },
+ {
+  "name": "Netflix",
+  "id": "f09f149fa268"
+ },
+ {
+  "name": "Netflix iQIYI 티빙 웨이브",
+  "id": "4f41610e47c7"
+ },
+ {
+  "name": "Netflix 웨이브",
+  "id": "ab8db69406ab"
+ },
+ {
+  "name": "Nippon TV Hulu ( 디즈니+ )",
+  "id": "fa4806e55b3d"
+ },
+ {
+  "name": "OCN",
+  "id": "15bc8d36dbe1"
+ },
+ {
+  "name": "SBS",
+  "id": "f1e1cb466a7f"
+ },
+ {
+  "name": "TV조선",
+  "id": "1fbfd70afd6c"
+ },
+ {
+  "name": "U+ Mobile TV",
+  "id": "4e703a190857"
+ },
+ {
+  "name": "U+ Mobile TV Lifetime",
+  "id": "9641f3ed21eb"
+ },
+ {
+  "name": "Viki",
+  "id": "c0be5d8a622c"
+ },
+ {
+  "name": "WeTV",
+  "id": "1d6062954181"
+ },
+ {
+  "name": "Xclusive",
+  "id": "a4255c558a52"
+ },
+ {
+  "name": "tvN",
+  "id": "b1621dedaa90"
+ },
+ {
+  "name": "tvN 티빙",
+  "id": "43bb041ed94c"
+ },
+ {
+  "name": "기타",
+  "id": "2991f61ced07"
+ },
+ {
+  "name": "네이버TV",
+  "id": "7dd8618fddfe"
+ },
+ {
+  "name": "네이버웹툰",
+  "id": "9b8234f9c6ad"
+ },
+ {
+  "name": "다음웹툰",
+  "id": "ccec37e42c58"
+ },
+ {
+  "name": "디즈니+",
+  "id": "12e066c9660e"
+ },
+ {
+  "name": "디즈니+ ( Hulu content hub)",
+  "id": "4d91246f3567"
+ },
+ {
+  "name": "디즈니+ (International) Hulu (United States)",
+  "id": "1e41164494a9"
+ },
+ {
+  "name": "라이프타임",
+  "id": "fbf2daa37a76"
+ },
+ {
+  "name": "레진코믹스",
+  "id": "149eb9bf44db"
+ },
+ {
+  "name": "미확인",
+  "id": "dc0c487c9693"
+ },
+ {
+  "name": "왓챠",
+  "id": "ee47ad6a8622"
+ },
+ {
+  "name": "왓챠 웨이브 티빙 Viki GagaOOLala",
+  "id": "8e32c596fa5f"
+ },
+ {
+  "name": "웨이브",
+  "id": "0362ad03bc8c"
+ },
+ {
+  "name": "웨이브 Dramax",
+  "id": "ecc4af9a8a11"
+ },
+ {
+  "name": "웨이브 GagaOOLala",
+  "id": "6aff14e23b46"
+ },
+ {
+  "name": "웨이브 Rakuten Viki",
+  "id": "647bef07b37f"
+ },
+ {
+  "name": "웨이브 iQIYI",
+  "id": "44a2c241945c"
+ },
+ {
+  "name": "웨이브 왓챠",
+  "id": "3f8b31d7c48a"
+ },
+ {
+  "name": "웨이브 티빙",
+  "id": "1f7bc34f8763"
+ },
+ {
+  "name": "채널A",
+  "id": "2e0c6a4e1951"
+ },
+ {
+  "name": "카카오웹툰",
+  "id": "007ade7f4a0f"
+ },
+ {
+  "name": "쿠팡플레이",
+  "id": "6ffe4ee200df"
+ },
+ {
+  "name": "티빙",
+  "id": "f5e3f62732a8"
+ },
+ {
+  "name": "티빙 Paramount+",
+  "id": "33917e7146cc"
+ }
+]

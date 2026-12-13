@@ -1,0 +1,6599 @@
+[
+ {
+  "id": "D2979ca84cc9b",
+  "week": "2026-12-06",
+  "pos": 3,
+  "rank": 8,
+  "views": 1200000,
+  "hours": 7600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D2979ca84cc9b",
+  "week": "2026-11-29",
+  "pos": 2,
+  "rank": 1,
+  "views": 3600000,
+  "hours": 22100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D2979ca84cc9b",
+  "week": "2026-11-22",
+  "pos": 1,
+  "rank": 7,
+  "views": 2300000,
+  "hours": 14100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D080ffe0d112a",
+  "week": "2026-11-22",
+  "pos": 4,
+  "rank": 8,
+  "views": 2200000,
+  "hours": 11200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D080ffe0d112a",
+  "week": "2026-11-15",
+  "pos": 3,
+  "rank": 4,
+  "views": 3700000,
+  "hours": 18700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D080ffe0d112a",
+  "week": "2026-11-08",
+  "pos": 2,
+  "rank": 1,
+  "views": 8700000,
+  "hours": 44400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D080ffe0d112a",
+  "week": "2026-11-01",
+  "pos": 1,
+  "rank": 4,
+  "views": 5000000,
+  "hours": 25400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dc040ab4ce07a",
+  "week": "2026-10-25",
+  "pos": 3,
+  "rank": 7,
+  "views": 2900000,
+  "hours": 31000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dc040ab4ce07a",
+  "week": "2026-10-18",
+  "pos": 2,
+  "rank": 2,
+  "views": 6400000,
+  "hours": 67800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dc040ab4ce07a",
+  "week": "2026-10-11",
+  "pos": 1,
+  "rank": 3,
+  "views": 3000000,
+  "hours": 32000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D1c7eb151c6bf",
+  "week": "2026-09-27",
+  "pos": 2,
+  "rank": 3,
+  "views": 2800000,
+  "hours": 21900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D1c7eb151c6bf",
+  "week": "2026-09-20",
+  "pos": 1,
+  "rank": 7,
+  "views": 1900000,
+  "hours": 14500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D93501fea66b1",
+  "week": "2026-09-13",
+  "pos": 3,
+  "rank": 6,
+  "views": 1800000,
+  "hours": 17500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D93501fea66b1",
+  "week": "2026-09-06",
+  "pos": 2,
+  "rank": 1,
+  "views": 4400000,
+  "hours": 41500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D93501fea66b1",
+  "week": "2026-08-30",
+  "pos": 1,
+  "rank": 5,
+  "views": 2000000,
+  "hours": 19200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D84d409acab9b",
+  "week": "2026-09-06",
+  "pos": 5,
+  "rank": 7,
+  "views": 1500000,
+  "hours": 17100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D84d409acab9b",
+  "week": "2026-08-30",
+  "pos": 4,
+  "rank": 4,
+  "views": 2200000,
+  "hours": 25800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D84d409acab9b",
+  "week": "2026-08-23",
+  "pos": 3,
+  "rank": 2,
+  "views": 3700000,
+  "hours": 43300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D84d409acab9b",
+  "week": "2026-08-16",
+  "pos": 2,
+  "rank": 1,
+  "views": 7500000,
+  "hours": 88000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D84d409acab9b",
+  "week": "2026-08-09",
+  "pos": 1,
+  "rank": 5,
+  "views": 3200000,
+  "hours": 37900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D855585133254",
+  "week": "2026-08-23",
+  "pos": 12,
+  "rank": 10,
+  "views": 1100000,
+  "hours": 11900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D855585133254",
+  "week": "2026-08-02",
+  "pos": 9,
+  "rank": 8,
+  "views": 1800000,
+  "hours": 18800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D855585133254",
+  "week": "2026-07-26",
+  "pos": 8,
+  "rank": 7,
+  "views": 2300000,
+  "hours": 24300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D855585133254",
+  "week": "2026-07-19",
+  "pos": 7,
+  "rank": 6,
+  "views": 2900000,
+  "hours": 31400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D855585133254",
+  "week": "2026-07-12",
+  "pos": 6,
+  "rank": 2,
+  "views": 3600000,
+  "hours": 38700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D855585133254",
+  "week": "2026-07-05",
+  "pos": 5,
+  "rank": 2,
+  "views": 4700000,
+  "hours": 49900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D855585133254",
+  "week": "2026-06-28",
+  "pos": 4,
+  "rank": 1,
+  "views": 7300000,
+  "hours": 78200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D855585133254",
+  "week": "2026-06-21",
+  "pos": 3,
+  "rank": 1,
+  "views": 11800000,
+  "hours": 126200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D855585133254",
+  "week": "2026-06-14",
+  "pos": 2,
+  "rank": 1,
+  "views": 21100000,
+  "hours": 225800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D855585133254",
+  "week": "2026-06-07",
+  "pos": 1,
+  "rank": 1,
+  "views": 6400000,
+  "hours": 68700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D337d340888dc",
+  "week": "2026-08-16",
+  "pos": 8,
+  "rank": 9,
+  "views": 1400000,
+  "hours": 15000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D337d340888dc",
+  "week": "2026-08-09",
+  "pos": 7,
+  "rank": 7,
+  "views": 2300000,
+  "hours": 25400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D337d340888dc",
+  "week": "2026-08-02",
+  "pos": 6,
+  "rank": 3,
+  "views": 5000000,
+  "hours": 55100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D337d340888dc",
+  "week": "2026-07-26",
+  "pos": 5,
+  "rank": 3,
+  "views": 7300000,
+  "hours": 80300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D337d340888dc",
+  "week": "2026-07-19",
+  "pos": 4,
+  "rank": 1,
+  "views": 8200000,
+  "hours": 72000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D337d340888dc",
+  "week": "2026-07-12",
+  "pos": 3,
+  "rank": 1,
+  "views": 9100000,
+  "hours": 59100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D337d340888dc",
+  "week": "2026-07-05",
+  "pos": 2,
+  "rank": 1,
+  "views": 10500000,
+  "hours": 44100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D337d340888dc",
+  "week": "2026-06-28",
+  "pos": 1,
+  "rank": 3,
+  "views": 6600000,
+  "hours": 14200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D801351cf0a0f",
+  "week": "2026-08-09",
+  "pos": 4,
+  "rank": 10,
+  "views": 1500000,
+  "hours": 10400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D801351cf0a0f",
+  "week": "2026-08-02",
+  "pos": 3,
+  "rank": 6,
+  "views": 3000000,
+  "hours": 20500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D801351cf0a0f",
+  "week": "2026-07-26",
+  "pos": 2,
+  "rank": 2,
+  "views": 8100000,
+  "hours": 55200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D801351cf0a0f",
+  "week": "2026-07-19",
+  "pos": 1,
+  "rank": 2,
+  "views": 4900000,
+  "hours": 32900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd7d3ca3359d0",
+  "week": "2026-07-19",
+  "pos": 3,
+  "rank": 9,
+  "views": 1600000,
+  "hours": 11900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd7d3ca3359d0",
+  "week": "2026-07-12",
+  "pos": 2,
+  "rank": 4,
+  "views": 3400000,
+  "hours": 24300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd7d3ca3359d0",
+  "week": "2026-07-05",
+  "pos": 1,
+  "rank": 7,
+  "views": 2000000,
+  "hours": 14300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dc7afe6d21ac6",
+  "week": "2026-07-05",
+  "pos": 2,
+  "rank": 5,
+  "views": 2600000,
+  "hours": 16300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dc7afe6d21ac6",
+  "week": "2026-06-28",
+  "pos": 1,
+  "rank": 8,
+  "views": 1600000,
+  "hours": 10400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dacc7ab2b75c0",
+  "week": "2026-06-28",
+  "pos": 8,
+  "rank": 7,
+  "views": 2000000,
+  "hours": 33000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dacc7ab2b75c0",
+  "week": "2026-06-21",
+  "pos": 7,
+  "rank": 6,
+  "views": 2700000,
+  "hours": 42900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dacc7ab2b75c0",
+  "week": "2026-06-14",
+  "pos": 6,
+  "rank": 2,
+  "views": 2700000,
+  "hours": 37300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dacc7ab2b75c0",
+  "week": "2026-06-07",
+  "pos": 5,
+  "rank": 2,
+  "views": 3300000,
+  "hours": 37300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dacc7ab2b75c0",
+  "week": "2026-05-31",
+  "pos": 4,
+  "rank": 3,
+  "views": 3800000,
+  "hours": 35100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dacc7ab2b75c0",
+  "week": "2026-05-24",
+  "pos": 3,
+  "rank": 3,
+  "views": 4100000,
+  "hours": 28400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dacc7ab2b75c0",
+  "week": "2026-05-17",
+  "pos": 2,
+  "rank": 2,
+  "views": 5100000,
+  "hours": 24200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dacc7ab2b75c0",
+  "week": "2026-05-10",
+  "pos": 1,
+  "rank": 1,
+  "views": 3900000,
+  "hours": 9300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "De5f977a42e09",
+  "week": "2026-06-21",
+  "pos": 226,
+  "rank": 10,
+  "views": 1200000,
+  "hours": 12000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "De5f977a42e09",
+  "week": "2022-04-10",
+  "pos": 7,
+  "rank": 10,
+  "views": null,
+  "hours": 6210000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "De5f977a42e09",
+  "week": "2022-04-03",
+  "pos": 6,
+  "rank": 8,
+  "views": null,
+  "hours": 9340000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "De5f977a42e09",
+  "week": "2022-03-27",
+  "pos": 5,
+  "rank": 6,
+  "views": null,
+  "hours": 12510000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "De5f977a42e09",
+  "week": "2022-03-20",
+  "pos": 4,
+  "rank": 4,
+  "views": null,
+  "hours": 17220000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "De5f977a42e09",
+  "week": "2022-03-13",
+  "pos": 3,
+  "rank": 1,
+  "views": null,
+  "hours": 25940000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "De5f977a42e09",
+  "week": "2022-03-06",
+  "pos": 2,
+  "rank": 1,
+  "views": null,
+  "hours": 45930000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "De5f977a42e09",
+  "week": "2022-02-27",
+  "pos": 1,
+  "rank": 3,
+  "views": null,
+  "hours": 17410000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3a55ba5966e2",
+  "week": "2026-06-14",
+  "pos": 5,
+  "rank": 8,
+  "views": 1300000,
+  "hours": 12200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3a55ba5966e2",
+  "week": "2026-06-07",
+  "pos": 4,
+  "rank": 4,
+  "views": 2200000,
+  "hours": 20400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3a55ba5966e2",
+  "week": "2026-05-31",
+  "pos": 3,
+  "rank": 2,
+  "views": 4000000,
+  "hours": 38100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3a55ba5966e2",
+  "week": "2026-05-24",
+  "pos": 2,
+  "rank": 2,
+  "views": 7900000,
+  "hours": 74800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3a55ba5966e2",
+  "week": "2026-05-17",
+  "pos": 1,
+  "rank": 6,
+  "views": 2700000,
+  "hours": 25300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D305f783cec02",
+  "week": "2026-06-07",
+  "pos": 7,
+  "rank": 9,
+  "views": 1300000,
+  "hours": 16700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D305f783cec02",
+  "week": "2026-05-31",
+  "pos": 6,
+  "rank": 4,
+  "views": 2100000,
+  "hours": 28500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D305f783cec02",
+  "week": "2026-05-24",
+  "pos": 5,
+  "rank": 4,
+  "views": 2200000,
+  "hours": 24900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D305f783cec02",
+  "week": "2026-05-17",
+  "pos": 4,
+  "rank": 5,
+  "views": 2800000,
+  "hours": 24500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D305f783cec02",
+  "week": "2026-05-10",
+  "pos": 3,
+  "rank": 3,
+  "views": 3100000,
+  "hours": 20400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D305f783cec02",
+  "week": "2026-05-03",
+  "pos": 2,
+  "rank": 3,
+  "views": 3700000,
+  "hours": 16300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D305f783cec02",
+  "week": "2026-04-26",
+  "pos": 1,
+  "rank": 1,
+  "views": 4700000,
+  "hours": 10300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Daded80153ac4",
+  "week": "2026-05-24",
+  "pos": 5,
+  "rank": 10,
+  "views": 1000000,
+  "hours": 6100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Daded80153ac4",
+  "week": "2026-05-17",
+  "pos": 4,
+  "rank": 9,
+  "views": 1800000,
+  "hours": 10900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Daded80153ac4",
+  "week": "2026-05-10",
+  "pos": 3,
+  "rank": 2,
+  "views": 3600000,
+  "hours": 21500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Daded80153ac4",
+  "week": "2026-05-03",
+  "pos": 2,
+  "rank": 1,
+  "views": 7500000,
+  "hours": 44800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Daded80153ac4",
+  "week": "2026-04-26",
+  "pos": 1,
+  "rank": 4,
+  "views": 2800000,
+  "hours": 16900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "877",
+  "week": "2026-05-03",
+  "pos": 5,
+  "rank": 9,
+  "views": 1500000,
+  "hours": 10400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "877",
+  "week": "2026-04-26",
+  "pos": 4,
+  "rank": 6,
+  "views": 2200000,
+  "hours": 15400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "877",
+  "week": "2026-04-19",
+  "pos": 3,
+  "rank": 3,
+  "views": 3700000,
+  "hours": 25600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "877",
+  "week": "2026-04-12",
+  "pos": 2,
+  "rank": 1,
+  "views": 7400000,
+  "hours": 51400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "877",
+  "week": "2026-04-05",
+  "pos": 1,
+  "rank": 2,
+  "views": 5000000,
+  "hours": 35000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "841",
+  "week": "2026-04-19",
+  "pos": 150,
+  "rank": 7,
+  "views": 2000000,
+  "hours": 16600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "841",
+  "week": "2026-04-12",
+  "pos": 149,
+  "rank": 3,
+  "views": 3000000,
+  "hours": 24000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "841",
+  "week": "2026-04-05",
+  "pos": 148,
+  "rank": 8,
+  "views": 1200000,
+  "hours": 9900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "841",
+  "week": "2023-07-09",
+  "pos": 5,
+  "rank": 6,
+  "views": 1600000,
+  "hours": 12800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "841",
+  "week": "2023-07-02",
+  "pos": 4,
+  "rank": 4,
+  "views": 2600000,
+  "hours": 20900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "841",
+  "week": "2023-06-25",
+  "pos": 3,
+  "rank": 3,
+  "views": 4600000,
+  "hours": 37300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "841",
+  "week": "2023-06-18",
+  "pos": 2,
+  "rank": 1,
+  "views": 8100000,
+  "hours": 65900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "841",
+  "week": "2023-06-11",
+  "pos": 1,
+  "rank": 2,
+  "views": null,
+  "hours": 27970000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D163002d9e390",
+  "week": "2026-04-12",
+  "pos": 5,
+  "rank": 10,
+  "views": 1500000,
+  "hours": 16600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D163002d9e390",
+  "week": "2026-04-05",
+  "pos": 4,
+  "rank": 4,
+  "views": 1800000,
+  "hours": 15600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D163002d9e390",
+  "week": "2026-03-29",
+  "pos": 3,
+  "rank": 4,
+  "views": 2000000,
+  "hours": 13200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D163002d9e390",
+  "week": "2026-03-22",
+  "pos": 2,
+  "rank": 5,
+  "views": 2400000,
+  "hours": 10700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D163002d9e390",
+  "week": "2026-03-15",
+  "pos": 1,
+  "rank": 7,
+  "views": 1800000,
+  "hours": 4000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dbceaa5ff8846",
+  "week": "2026-03-29",
+  "pos": 4,
+  "rank": 9,
+  "views": 1500000,
+  "hours": 14600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dbceaa5ff8846",
+  "week": "2026-03-22",
+  "pos": 3,
+  "rank": 6,
+  "views": 2400000,
+  "hours": 23600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dbceaa5ff8846",
+  "week": "2026-03-15",
+  "pos": 2,
+  "rank": 1,
+  "views": 4800000,
+  "hours": 47800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dbceaa5ff8846",
+  "week": "2026-03-08",
+  "pos": 1,
+  "rank": 4,
+  "views": 2600000,
+  "hours": 25600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D1c59ebc2bc28",
+  "week": "2026-03-15",
+  "pos": 2,
+  "rank": 10,
+  "views": 1200000,
+  "hours": 5300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D1c59ebc2bc28",
+  "week": "2026-03-08",
+  "pos": 1,
+  "rank": 7,
+  "views": 1500000,
+  "hours": 3300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Db056f7304c74",
+  "week": "2026-03-08",
+  "pos": 4,
+  "rank": 6,
+  "views": 2100000,
+  "hours": 12400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Db056f7304c74",
+  "week": "2026-03-01",
+  "pos": 3,
+  "rank": 1,
+  "views": 4300000,
+  "hours": 25400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Db056f7304c74",
+  "week": "2026-02-22",
+  "pos": 2,
+  "rank": 1,
+  "views": 10000000,
+  "hours": 59400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Db056f7304c74",
+  "week": "2026-02-15",
+  "pos": 1,
+  "rank": 3,
+  "views": 3800000,
+  "hours": 22900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "De8e658d89661",
+  "week": "2026-03-08",
+  "pos": 8,
+  "rank": 9,
+  "views": 900000,
+  "hours": 18200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "De8e658d89661",
+  "week": "2026-03-01",
+  "pos": 7,
+  "rank": 7,
+  "views": 1000000,
+  "hours": 16700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "De8e658d89661",
+  "week": "2026-02-08",
+  "pos": 4,
+  "rank": 4,
+  "views": 1400000,
+  "hours": 13700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "De8e658d89661",
+  "week": "2026-02-01",
+  "pos": 3,
+  "rank": 5,
+  "views": 1600000,
+  "hours": 12100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "De8e658d89661",
+  "week": "2026-01-25",
+  "pos": 2,
+  "rank": 6,
+  "views": 1900000,
+  "hours": 9300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd419710d9b85",
+  "week": "2026-03-01",
+  "pos": 7,
+  "rank": 8,
+  "views": 900000,
+  "hours": 11200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd419710d9b85",
+  "week": "2026-02-08",
+  "pos": 4,
+  "rank": 8,
+  "views": 1200000,
+  "hours": 9600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd419710d9b85",
+  "week": "2026-02-01",
+  "pos": 3,
+  "rank": 6,
+  "views": 1400000,
+  "hours": 8900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd419710d9b85",
+  "week": "2026-01-25",
+  "pos": 2,
+  "rank": 5,
+  "views": 2000000,
+  "hours": 8400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd419710d9b85",
+  "week": "2026-01-18",
+  "pos": 1,
+  "rank": 6,
+  "views": 2100000,
+  "hours": 4200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D27b7af76f1a7",
+  "week": "2026-03-01",
+  "pos": 7,
+  "rank": 9,
+  "views": 900000,
+  "hours": 11600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D27b7af76f1a7",
+  "week": "2026-02-08",
+  "pos": 4,
+  "rank": 3,
+  "views": 2400000,
+  "hours": 31600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D27b7af76f1a7",
+  "week": "2026-02-01",
+  "pos": 3,
+  "rank": 1,
+  "views": 4300000,
+  "hours": 56600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D27b7af76f1a7",
+  "week": "2026-01-25",
+  "pos": 2,
+  "rank": 1,
+  "views": 9000000,
+  "hours": 118000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D27b7af76f1a7",
+  "week": "2026-01-18",
+  "pos": 1,
+  "rank": 2,
+  "views": 4000000,
+  "hours": 53200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df84a423c927d",
+  "week": "2026-02-01",
+  "pos": 6,
+  "rank": 9,
+  "views": 800000,
+  "hours": 9700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df84a423c927d",
+  "week": "2026-01-11",
+  "pos": 3,
+  "rank": 7,
+  "views": 1300000,
+  "hours": 8300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df84a423c927d",
+  "week": "2026-01-04",
+  "pos": 2,
+  "rank": 8,
+  "views": 1500000,
+  "hours": 6100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df84a423c927d",
+  "week": "2025-12-28",
+  "pos": 1,
+  "rank": 6,
+  "views": 2100000,
+  "hours": 4200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "6",
+  "week": "2026-01-18",
+  "pos": 4,
+  "rank": 10,
+  "views": 1200000,
+  "hours": 8400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "6",
+  "week": "2026-01-11",
+  "pos": 3,
+  "rank": 4,
+  "views": 2300000,
+  "hours": 16300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "6",
+  "week": "2026-01-04",
+  "pos": 2,
+  "rank": 1,
+  "views": 6100000,
+  "hours": 42600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "6",
+  "week": "2025-12-28",
+  "pos": 1,
+  "rank": 2,
+  "views": 3800000,
+  "hours": 26500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D4c0c07093ba4",
+  "week": "2026-01-11",
+  "pos": 9,
+  "rank": 8,
+  "views": 1200000,
+  "hours": 18800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D4c0c07093ba4",
+  "week": "2026-01-04",
+  "pos": 8,
+  "rank": 6,
+  "views": 1800000,
+  "hours": 27500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D4c0c07093ba4",
+  "week": "2025-12-28",
+  "pos": 7,
+  "rank": 3,
+  "views": 3300000,
+  "hours": 50800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D4c0c07093ba4",
+  "week": "2025-12-21",
+  "pos": 6,
+  "rank": 4,
+  "views": 3600000,
+  "hours": 46900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D4c0c07093ba4",
+  "week": "2025-12-14",
+  "pos": 5,
+  "rank": 4,
+  "views": 4400000,
+  "hours": 48400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D4c0c07093ba4",
+  "week": "2025-12-07",
+  "pos": 4,
+  "rank": 1,
+  "views": 4800000,
+  "hours": 42300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D4c0c07093ba4",
+  "week": "2025-11-30",
+  "pos": 3,
+  "rank": 1,
+  "views": 5500000,
+  "hours": 37200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D4c0c07093ba4",
+  "week": "2025-11-23",
+  "pos": 2,
+  "rank": 2,
+  "views": 6400000,
+  "hours": 28900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D4c0c07093ba4",
+  "week": "2025-11-16",
+  "pos": 1,
+  "rank": 3,
+  "views": 6100000,
+  "hours": 13800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3e7116be2b03",
+  "week": "2026-01-11",
+  "pos": 6,
+  "rank": 9,
+  "views": 1200000,
+  "hours": 17400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3e7116be2b03",
+  "week": "2025-12-14",
+  "pos": 2,
+  "rank": 7,
+  "views": 1600000,
+  "hours": 8000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D42ffcf1651ec",
+  "week": "2025-12-28",
+  "pos": 4,
+  "rank": 9,
+  "views": 1700000,
+  "hours": 17500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D42ffcf1651ec",
+  "week": "2025-12-21",
+  "pos": 3,
+  "rank": 7,
+  "views": 2700000,
+  "hours": 27700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D42ffcf1651ec",
+  "week": "2025-12-14",
+  "pos": 2,
+  "rank": 1,
+  "views": 5700000,
+  "hours": 59600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D42ffcf1651ec",
+  "week": "2025-12-07",
+  "pos": 1,
+  "rank": 2,
+  "views": 2200000,
+  "hours": 22700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9c45f5a16f44",
+  "week": "2025-12-07",
+  "pos": 5,
+  "rank": 8,
+  "views": 1000000,
+  "hours": 8700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9c45f5a16f44",
+  "week": "2025-11-30",
+  "pos": 4,
+  "rank": 6,
+  "views": 1800000,
+  "hours": 14900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9c45f5a16f44",
+  "week": "2025-11-23",
+  "pos": 3,
+  "rank": 4,
+  "views": 3100000,
+  "hours": 25500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9c45f5a16f44",
+  "week": "2025-11-16",
+  "pos": 2,
+  "rank": 1,
+  "views": 7800000,
+  "hours": 65000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9c45f5a16f44",
+  "week": "2025-11-09",
+  "pos": 1,
+  "rank": 8,
+  "views": 2300000,
+  "hours": 19000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dba12db846f96",
+  "week": "2025-11-30",
+  "pos": 2,
+  "rank": 9,
+  "views": 1100000,
+  "hours": 5000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D8c32a352a90d",
+  "week": "2025-11-09",
+  "pos": 5,
+  "rank": 9,
+  "views": 1500000,
+  "hours": 17100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D8c32a352a90d",
+  "week": "2025-11-02",
+  "pos": 4,
+  "rank": 8,
+  "views": 1600000,
+  "hours": 14900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D8c32a352a90d",
+  "week": "2025-10-26",
+  "pos": 3,
+  "rank": 7,
+  "views": 1800000,
+  "hours": 12900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D8c32a352a90d",
+  "week": "2025-10-19",
+  "pos": 2,
+  "rank": 5,
+  "views": 2300000,
+  "hours": 11300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dbc654c38cc4e",
+  "week": "2025-11-02",
+  "pos": 5,
+  "rank": 10,
+  "views": 1400000,
+  "hours": 18000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dbc654c38cc4e",
+  "week": "2025-10-26",
+  "pos": 4,
+  "rank": 6,
+  "views": 2100000,
+  "hours": 26300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dbc654c38cc4e",
+  "week": "2025-10-19",
+  "pos": 3,
+  "rank": 3,
+  "views": 3400000,
+  "hours": 44100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dbc654c38cc4e",
+  "week": "2025-10-12",
+  "pos": 2,
+  "rank": 1,
+  "views": 8000000,
+  "hours": 102600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dbc654c38cc4e",
+  "week": "2025-10-05",
+  "pos": 1,
+  "rank": 5,
+  "views": 4000000,
+  "hours": 50900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9b7074f305d2",
+  "week": "2025-10-26",
+  "pos": 10,
+  "rank": 10,
+  "views": 1100000,
+  "hours": 17300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9b7074f305d2",
+  "week": "2025-10-19",
+  "pos": 9,
+  "rank": 9,
+  "views": 1500000,
+  "hours": 22800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9b7074f305d2",
+  "week": "2025-10-12",
+  "pos": 8,
+  "rank": 7,
+  "views": 2200000,
+  "hours": 35000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9b7074f305d2",
+  "week": "2025-10-05",
+  "pos": 7,
+  "rank": 3,
+  "views": 4900000,
+  "hours": 76400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9b7074f305d2",
+  "week": "2025-09-28",
+  "pos": 6,
+  "rank": 3,
+  "views": 6000000,
+  "hours": 94600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9b7074f305d2",
+  "week": "2025-09-21",
+  "pos": 5,
+  "rank": 1,
+  "views": 6500000,
+  "hours": 84700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9b7074f305d2",
+  "week": "2025-09-14",
+  "pos": 4,
+  "rank": 1,
+  "views": 6800000,
+  "hours": 70000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9b7074f305d2",
+  "week": "2025-09-07",
+  "pos": 3,
+  "rank": 2,
+  "views": 7500000,
+  "hours": 58500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9b7074f305d2",
+  "week": "2025-08-31",
+  "pos": 2,
+  "rank": 2,
+  "views": 8100000,
+  "hours": 43200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9b7074f305d2",
+  "week": "2025-08-24",
+  "pos": 1,
+  "rank": 4,
+  "views": 3500000,
+  "hours": 9400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dfdccc3cbb4b0",
+  "week": "2025-09-21",
+  "pos": 2,
+  "rank": 5,
+  "views": 1700000,
+  "hours": 25100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D15c75ecb2a79",
+  "week": "2025-09-14",
+  "pos": 7,
+  "rank": 4,
+  "views": 2600000,
+  "hours": 36600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D15c75ecb2a79",
+  "week": "2025-09-07",
+  "pos": 6,
+  "rank": 3,
+  "views": 3200000,
+  "hours": 42700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D15c75ecb2a79",
+  "week": "2025-08-31",
+  "pos": 5,
+  "rank": 4,
+  "views": 3500000,
+  "hours": 37600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D15c75ecb2a79",
+  "week": "2025-08-24",
+  "pos": 4,
+  "rank": 3,
+  "views": 4100000,
+  "hours": 35600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D15c75ecb2a79",
+  "week": "2025-08-17",
+  "pos": 3,
+  "rank": 2,
+  "views": 4500000,
+  "hours": 28300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D15c75ecb2a79",
+  "week": "2025-08-10",
+  "pos": 2,
+  "rank": 2,
+  "views": 4600000,
+  "hours": 18100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D15c75ecb2a79",
+  "week": "2025-08-03",
+  "pos": 1,
+  "rank": 10,
+  "views": 1800000,
+  "hours": 3100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D76c02bd14e1d",
+  "week": "2025-09-14",
+  "pos": 2,
+  "rank": 6,
+  "views": 1600000,
+  "hours": 6500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D76c02bd14e1d",
+  "week": "2025-09-07",
+  "pos": 1,
+  "rank": 7,
+  "views": 1300000,
+  "hours": 2600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D4510ad559441",
+  "week": "2025-08-31",
+  "pos": 2,
+  "rank": 8,
+  "views": 1100000,
+  "hours": 6700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D19f8d5707555",
+  "week": "2025-08-24",
+  "pos": 9,
+  "rank": 10,
+  "views": 1200000,
+  "hours": 7500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D19f8d5707555",
+  "week": "2025-08-17",
+  "pos": 8,
+  "rank": 7,
+  "views": 1600000,
+  "hours": 9600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D19f8d5707555",
+  "week": "2025-08-10",
+  "pos": 7,
+  "rank": 6,
+  "views": 2000000,
+  "hours": 12500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D19f8d5707555",
+  "week": "2025-08-03",
+  "pos": 6,
+  "rank": 3,
+  "views": 2900000,
+  "hours": 17800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D19f8d5707555",
+  "week": "2025-07-27",
+  "pos": 5,
+  "rank": 1,
+  "views": 4600000,
+  "hours": 28500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D19f8d5707555",
+  "week": "2025-07-20",
+  "pos": 4,
+  "rank": 1,
+  "views": 7800000,
+  "hours": 47900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D19f8d5707555",
+  "week": "2025-07-13",
+  "pos": 3,
+  "rank": 1,
+  "views": 15900000,
+  "hours": 97400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D19f8d5707555",
+  "week": "2025-07-06",
+  "pos": 2,
+  "rank": 1,
+  "views": 46300000,
+  "hours": 283800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D19f8d5707555",
+  "week": "2025-06-29",
+  "pos": 1,
+  "rank": 1,
+  "views": 60100000,
+  "hours": 368400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "10",
+  "week": "2025-08-17",
+  "pos": 4,
+  "rank": 9,
+  "views": 1400000,
+  "hours": 10800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "10",
+  "week": "2025-08-10",
+  "pos": 3,
+  "rank": 5,
+  "views": 2300000,
+  "hours": 18300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "10",
+  "week": "2025-08-03",
+  "pos": 2,
+  "rank": 2,
+  "views": 5000000,
+  "hours": 39600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "10",
+  "week": "2025-07-27",
+  "pos": 1,
+  "rank": 4,
+  "views": 2900000,
+  "hours": 22500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df9402028015d",
+  "week": "2025-07-20",
+  "pos": 30,
+  "rank": 6,
+  "views": 1900000,
+  "hours": 13700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df9402028015d",
+  "week": "2025-07-13",
+  "pos": 29,
+  "rank": 5,
+  "views": 3200000,
+  "hours": 23100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df9402028015d",
+  "week": "2025-07-06",
+  "pos": 28,
+  "rank": 2,
+  "views": 4900000,
+  "hours": 35100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df9402028015d",
+  "week": "2025-06-29",
+  "pos": 27,
+  "rank": 3,
+  "views": 2800000,
+  "hours": 20300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df9402028015d",
+  "week": "2025-03-02",
+  "pos": 10,
+  "rank": 5,
+  "views": 1500000,
+  "hours": 11100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df9402028015d",
+  "week": "2025-02-23",
+  "pos": 9,
+  "rank": 7,
+  "views": 2100000,
+  "hours": 15000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df9402028015d",
+  "week": "2025-02-16",
+  "pos": 8,
+  "rank": 8,
+  "views": 2700000,
+  "hours": 19200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df9402028015d",
+  "week": "2025-02-09",
+  "pos": 7,
+  "rank": 7,
+  "views": 3600000,
+  "hours": 26100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df9402028015d",
+  "week": "2025-02-02",
+  "pos": 6,
+  "rank": 2,
+  "views": 5200000,
+  "hours": 37400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df9402028015d",
+  "week": "2025-01-26",
+  "pos": 5,
+  "rank": 1,
+  "views": 7900000,
+  "hours": 56700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df9402028015d",
+  "week": "2025-01-19",
+  "pos": 4,
+  "rank": 1,
+  "views": 13200000,
+  "hours": 94800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df9402028015d",
+  "week": "2025-01-12",
+  "pos": 3,
+  "rank": 1,
+  "views": 26300000,
+  "hours": 188300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df9402028015d",
+  "week": "2025-01-05",
+  "pos": 2,
+  "rank": 1,
+  "views": 58200000,
+  "hours": 417100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df9402028015d",
+  "week": "2024-12-29",
+  "pos": 1,
+  "rank": 1,
+  "views": 68000000,
+  "hours": 487600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5794fbf1929e",
+  "week": "2025-07-06",
+  "pos": 7,
+  "rank": 6,
+  "views": 1800000,
+  "hours": 28600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5794fbf1929e",
+  "week": "2025-06-29",
+  "pos": 6,
+  "rank": 5,
+  "views": 1900000,
+  "hours": 30100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5794fbf1929e",
+  "week": "2025-06-22",
+  "pos": 5,
+  "rank": 5,
+  "views": 2100000,
+  "hours": 28000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5794fbf1929e",
+  "week": "2025-06-15",
+  "pos": 4,
+  "rank": 6,
+  "views": 2100000,
+  "hours": 21900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5794fbf1929e",
+  "week": "2025-06-08",
+  "pos": 3,
+  "rank": 6,
+  "views": 2200000,
+  "hours": 17300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5794fbf1929e",
+  "week": "2025-06-01",
+  "pos": 2,
+  "rank": 3,
+  "views": 2800000,
+  "hours": 14700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "871",
+  "week": "2025-07-06",
+  "pos": 5,
+  "rank": 8,
+  "views": 1000000,
+  "hours": 5000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "871",
+  "week": "2025-06-29",
+  "pos": 4,
+  "rank": 9,
+  "views": 1500000,
+  "hours": 7500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "871",
+  "week": "2025-06-22",
+  "pos": 3,
+  "rank": 2,
+  "views": 2800000,
+  "hours": 14100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "871",
+  "week": "2025-06-15",
+  "pos": 2,
+  "rank": 1,
+  "views": 7600000,
+  "hours": 37900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "871",
+  "week": "2025-06-08",
+  "pos": 1,
+  "rank": 2,
+  "views": 4900000,
+  "hours": 24700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df45514c492e2",
+  "week": "2025-06-22",
+  "pos": 6,
+  "rank": 9,
+  "views": 1400000,
+  "hours": 14400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df45514c492e2",
+  "week": "2025-06-15",
+  "pos": 5,
+  "rank": 3,
+  "views": 3000000,
+  "hours": 30600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df45514c492e2",
+  "week": "2025-06-08",
+  "pos": 4,
+  "rank": 3,
+  "views": 3500000,
+  "hours": 28200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df45514c492e2",
+  "week": "2025-06-01",
+  "pos": 3,
+  "rank": 2,
+  "views": 4000000,
+  "hours": 23800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df45514c492e2",
+  "week": "2025-05-25",
+  "pos": 2,
+  "rank": 2,
+  "views": 4500000,
+  "hours": 17900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df45514c492e2",
+  "week": "2025-05-18",
+  "pos": 1,
+  "rank": 2,
+  "views": 6600000,
+  "hours": 13100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D62d4896baeb6",
+  "week": "2025-06-08",
+  "pos": 2,
+  "rank": 8,
+  "views": 1100000,
+  "hours": 4700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D62d4896baeb6",
+  "week": "2025-06-01",
+  "pos": 1,
+  "rank": 10,
+  "views": 900000,
+  "hours": 2000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D729774e62c91",
+  "week": "2025-06-08",
+  "pos": 2,
+  "rank": 9,
+  "views": 1000000,
+  "hours": 3900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Db33186e2c155",
+  "week": "2025-06-01",
+  "pos": 3,
+  "rank": 5,
+  "views": 1500000,
+  "hours": 16400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Db33186e2c155",
+  "week": "2025-05-25",
+  "pos": 2,
+  "rank": 3,
+  "views": 3500000,
+  "hours": 39400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Db33186e2c155",
+  "week": "2025-05-18",
+  "pos": 1,
+  "rank": 6,
+  "views": 2200000,
+  "hours": 24100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D4b7d12751d02",
+  "week": "2025-06-01",
+  "pos": 7,
+  "rank": 9,
+  "views": 1100000,
+  "hours": 16600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D4b7d12751d02",
+  "week": "2025-05-25",
+  "pos": 6,
+  "rank": 9,
+  "views": 1300000,
+  "hours": 18900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D4b7d12751d02",
+  "week": "2025-05-11",
+  "pos": 4,
+  "rank": 5,
+  "views": 2100000,
+  "hours": 19100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D4b7d12751d02",
+  "week": "2025-05-04",
+  "pos": 3,
+  "rank": 6,
+  "views": 2100000,
+  "hours": 14000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D4b7d12751d02",
+  "week": "2025-04-27",
+  "pos": 2,
+  "rank": 5,
+  "views": 2900000,
+  "hours": 12000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabc2468149df",
+  "week": "2025-05-25",
+  "pos": 7,
+  "rank": 8,
+  "views": 1600000,
+  "hours": 26500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabc2468149df",
+  "week": "2025-05-18",
+  "pos": 6,
+  "rank": 9,
+  "views": 1900000,
+  "hours": 30600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabc2468149df",
+  "week": "2025-05-11",
+  "pos": 5,
+  "rank": 6,
+  "views": 2100000,
+  "hours": 27600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabc2468149df",
+  "week": "2025-05-04",
+  "pos": 4,
+  "rank": 7,
+  "views": 2000000,
+  "hours": 20700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabc2468149df",
+  "week": "2025-04-27",
+  "pos": 3,
+  "rank": 6,
+  "views": 2100000,
+  "hours": 16400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabc2468149df",
+  "week": "2025-04-20",
+  "pos": 2,
+  "rank": 3,
+  "views": 2800000,
+  "hours": 15000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabc2468149df",
+  "week": "2025-04-13",
+  "pos": 1,
+  "rank": 10,
+  "views": 1100000,
+  "hours": 3100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Da433761b500e",
+  "week": "2025-05-11",
+  "pos": 3,
+  "rank": 4,
+  "views": 2400000,
+  "hours": 14100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Da433761b500e",
+  "week": "2025-05-04",
+  "pos": 2,
+  "rank": 2,
+  "views": 6400000,
+  "hours": 36800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Da433761b500e",
+  "week": "2025-04-27",
+  "pos": 1,
+  "rank": 1,
+  "views": 6100000,
+  "hours": 34900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D93b34f845f37",
+  "week": "2025-05-04",
+  "pos": 129,
+  "rank": 5,
+  "views": 2200000,
+  "hours": 12100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D93b34f845f37",
+  "week": "2025-04-27",
+  "pos": 128,
+  "rank": 8,
+  "views": 1900000,
+  "hours": 10500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D93b34f845f37",
+  "week": "2025-04-20",
+  "pos": 127,
+  "rank": 6,
+  "views": 1800000,
+  "hours": 9700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D93b34f845f37",
+  "week": "2025-04-13",
+  "pos": 126,
+  "rank": 7,
+  "views": 1800000,
+  "hours": 10000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D93b34f845f37",
+  "week": "2025-04-06",
+  "pos": 125,
+  "rank": 4,
+  "views": 3700000,
+  "hours": 20500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D93b34f845f37",
+  "week": "2025-03-30",
+  "pos": 124,
+  "rank": 2,
+  "views": 6700000,
+  "hours": 36800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D8b82e5ecb46c",
+  "week": "2025-05-04",
+  "pos": 9,
+  "rank": 9,
+  "views": 1600000,
+  "hours": 26400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D8b82e5ecb46c",
+  "week": "2025-04-27",
+  "pos": 8,
+  "rank": 7,
+  "views": 2000000,
+  "hours": 32800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D8b82e5ecb46c",
+  "week": "2025-04-20",
+  "pos": 7,
+  "rank": 4,
+  "views": 2700000,
+  "hours": 45200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D8b82e5ecb46c",
+  "week": "2025-04-13",
+  "pos": 6,
+  "rank": 3,
+  "views": 3700000,
+  "hours": 60600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D8b82e5ecb46c",
+  "week": "2025-04-06",
+  "pos": 5,
+  "rank": 1,
+  "views": 5400000,
+  "hours": 89700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D8b82e5ecb46c",
+  "week": "2025-03-30",
+  "pos": 4,
+  "rank": 3,
+  "views": 6000000,
+  "hours": 99400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D8b82e5ecb46c",
+  "week": "2025-03-23",
+  "pos": 3,
+  "rank": 1,
+  "views": 5500000,
+  "hours": 65500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D8b82e5ecb46c",
+  "week": "2025-03-16",
+  "pos": 2,
+  "rank": 2,
+  "views": 6000000,
+  "hours": 48100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D8b82e5ecb46c",
+  "week": "2025-03-09",
+  "pos": 1,
+  "rank": 4,
+  "views": 3600000,
+  "hours": 13900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9dfe576bcf06",
+  "week": "2025-04-27",
+  "pos": 2,
+  "rank": 9,
+  "views": 1400000,
+  "hours": 5800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "4",
+  "week": "2025-04-20",
+  "pos": 3,
+  "rank": 7,
+  "views": 1700000,
+  "hours": 9200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "4",
+  "week": "2025-04-13",
+  "pos": 2,
+  "rank": 2,
+  "views": 4800000,
+  "hours": 25700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "4",
+  "week": "2025-04-06",
+  "pos": 1,
+  "rank": 5,
+  "views": 3600000,
+  "hours": 19300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Daf34c1190bd7",
+  "week": "2025-04-13",
+  "pos": 9,
+  "rank": 9,
+  "views": 1100000,
+  "hours": 9200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd903d174f805",
+  "week": "2025-04-06",
+  "pos": 6,
+  "rank": 8,
+  "views": 1200000,
+  "hours": 17700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd903d174f805",
+  "week": "2025-03-23",
+  "pos": 4,
+  "rank": 9,
+  "views": 1400000,
+  "hours": 13800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd903d174f805",
+  "week": "2025-03-16",
+  "pos": 3,
+  "rank": 8,
+  "views": 1400000,
+  "hours": 10200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd903d174f805",
+  "week": "2025-03-09",
+  "pos": 2,
+  "rank": 9,
+  "views": 1900000,
+  "hours": 9300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "867",
+  "week": "2025-03-02",
+  "pos": 3,
+  "rank": 7,
+  "views": 1400000,
+  "hours": 14300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "867",
+  "week": "2025-02-23",
+  "pos": 2,
+  "rank": 4,
+  "views": 3200000,
+  "hours": 32500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "865",
+  "week": "2025-02-23",
+  "pos": 5,
+  "rank": 9,
+  "views": 1800000,
+  "hours": 12300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "865",
+  "week": "2025-02-16",
+  "pos": 4,
+  "rank": 7,
+  "views": 2800000,
+  "hours": 19500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "865",
+  "week": "2025-02-09",
+  "pos": 3,
+  "rank": 2,
+  "views": 5400000,
+  "hours": 37400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "865",
+  "week": "2025-02-02",
+  "pos": 2,
+  "rank": 1,
+  "views": 11900000,
+  "hours": 82700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "865",
+  "week": "2025-01-26",
+  "pos": 1,
+  "rank": 3,
+  "views": 4700000,
+  "hours": 32600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D14ebebc8797b",
+  "week": "2025-01-12",
+  "pos": 8,
+  "rank": 7,
+  "views": 2900000,
+  "hours": 39900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D14ebebc8797b",
+  "week": "2025-01-05",
+  "pos": 7,
+  "rank": 4,
+  "views": 4600000,
+  "hours": 62000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D14ebebc8797b",
+  "week": "2024-12-29",
+  "pos": 6,
+  "rank": 4,
+  "views": 4400000,
+  "hours": 50100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D14ebebc8797b",
+  "week": "2024-12-22",
+  "pos": 5,
+  "rank": 2,
+  "views": 4800000,
+  "hours": 43900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D14ebebc8797b",
+  "week": "2024-12-15",
+  "pos": 4,
+  "rank": 2,
+  "views": 4400000,
+  "hours": 29900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D14ebebc8797b",
+  "week": "2024-12-08",
+  "pos": 3,
+  "rank": 2,
+  "views": 4300000,
+  "hours": 19400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D14ebebc8797b",
+  "week": "2024-12-01",
+  "pos": 2,
+  "rank": 2,
+  "views": 6600000,
+  "hours": 29700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D14ebebc8797b",
+  "week": "2024-11-24",
+  "pos": 1,
+  "rank": 4,
+  "views": 3300000,
+  "hours": 7400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Daa5a8c368afd",
+  "week": "2025-01-12",
+  "pos": 2,
+  "rank": 8,
+  "views": 2400000,
+  "hours": 10800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "21",
+  "week": "2024-12-15",
+  "pos": 3,
+  "rank": 8,
+  "views": 1800000,
+  "hours": 15000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "21",
+  "week": "2024-12-08",
+  "pos": 2,
+  "rank": 3,
+  "views": 4100000,
+  "hours": 34400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "21",
+  "week": "2024-12-01",
+  "pos": 1,
+  "rank": 10,
+  "views": 2000000,
+  "hours": 17300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "7",
+  "week": "2024-11-24",
+  "pos": 3,
+  "rank": 9,
+  "views": 2100000,
+  "hours": 22300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "7",
+  "week": "2024-11-17",
+  "pos": 2,
+  "rank": 5,
+  "views": 3200000,
+  "hours": 33300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D79a83a7b6be2",
+  "week": "2024-11-17",
+  "pos": 6,
+  "rank": 7,
+  "views": 1400000,
+  "hours": 13300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D79a83a7b6be2",
+  "week": "2024-10-27",
+  "pos": 3,
+  "rank": 8,
+  "views": 1200000,
+  "hours": 7600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D79a83a7b6be2",
+  "week": "2024-10-20",
+  "pos": 2,
+  "rank": 5,
+  "views": 1600000,
+  "hours": 6100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D2dc8a5359d15",
+  "week": "2024-11-03",
+  "pos": 2,
+  "rank": 6,
+  "views": 2400000,
+  "hours": 11700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D2dc8a5359d15",
+  "week": "2024-10-27",
+  "pos": 1,
+  "rank": 5,
+  "views": 1700000,
+  "hours": 8300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D02d71de7b2e6",
+  "week": "2024-10-27",
+  "pos": 11,
+  "rank": 9,
+  "views": 1100000,
+  "hours": 24300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D02d71de7b2e6",
+  "week": "2024-10-20",
+  "pos": 10,
+  "rank": 7,
+  "views": 1500000,
+  "hours": 32900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D02d71de7b2e6",
+  "week": "2024-10-13",
+  "pos": 9,
+  "rank": 6,
+  "views": 2100000,
+  "hours": 43000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D02d71de7b2e6",
+  "week": "2024-10-06",
+  "pos": 8,
+  "rank": 3,
+  "views": 2500000,
+  "hours": 47300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D02d71de7b2e6",
+  "week": "2024-09-29",
+  "pos": 7,
+  "rank": 4,
+  "views": 2700000,
+  "hours": 44200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D02d71de7b2e6",
+  "week": "2024-09-22",
+  "pos": 6,
+  "rank": 2,
+  "views": 3000000,
+  "hours": 41400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D02d71de7b2e6",
+  "week": "2024-09-15",
+  "pos": 5,
+  "rank": 2,
+  "views": 3300000,
+  "hours": 35600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D02d71de7b2e6",
+  "week": "2024-09-08",
+  "pos": 4,
+  "rank": 3,
+  "views": 4000000,
+  "hours": 31800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D02d71de7b2e6",
+  "week": "2024-09-01",
+  "pos": 3,
+  "rank": 5,
+  "views": 3700000,
+  "hours": 22200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D02d71de7b2e6",
+  "week": "2024-08-25",
+  "pos": 2,
+  "rank": 2,
+  "views": 3000000,
+  "hours": 14800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D02d71de7b2e6",
+  "week": "2024-08-18",
+  "pos": 1,
+  "rank": 5,
+  "views": 1100000,
+  "hours": 2700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df98be9f45de2",
+  "week": "2024-10-20",
+  "pos": 4,
+  "rank": 10,
+  "views": 800000,
+  "hours": 4800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df98be9f45de2",
+  "week": "2024-10-13",
+  "pos": 3,
+  "rank": 7,
+  "views": 1500000,
+  "hours": 8700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df98be9f45de2",
+  "week": "2024-10-06",
+  "pos": 2,
+  "rank": 2,
+  "views": 3700000,
+  "hours": 21100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df98be9f45de2",
+  "week": "2024-09-29",
+  "pos": 1,
+  "rank": 2,
+  "views": 3100000,
+  "hours": 17400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D72e6e81a72b4",
+  "week": "2024-10-06",
+  "pos": 42,
+  "rank": 9,
+  "views": 900000,
+  "hours": 10400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D72e6e81a72b4",
+  "week": "2024-01-14",
+  "pos": 4,
+  "rank": 4,
+  "views": 2600000,
+  "hours": 29900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D72e6e81a72b4",
+  "week": "2024-01-07",
+  "pos": 3,
+  "rank": 3,
+  "views": 3400000,
+  "hours": 39300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D72e6e81a72b4",
+  "week": "2023-12-31",
+  "pos": 2,
+  "rank": 3,
+  "views": 6100000,
+  "hours": 48500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D72e6e81a72b4",
+  "week": "2023-12-24",
+  "pos": 1,
+  "rank": 3,
+  "views": 3000000,
+  "hours": 24000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D19eee124c63b",
+  "week": "2024-09-22",
+  "pos": 7,
+  "rank": 10,
+  "views": 1000000,
+  "hours": 12800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D19eee124c63b",
+  "week": "2024-09-15",
+  "pos": 6,
+  "rank": 7,
+  "views": 1100000,
+  "hours": 14500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D19eee124c63b",
+  "week": "2024-09-08",
+  "pos": 5,
+  "rank": 8,
+  "views": 1300000,
+  "hours": 14100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D19eee124c63b",
+  "week": "2024-09-01",
+  "pos": 4,
+  "rank": 8,
+  "views": 1500000,
+  "hours": 12200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D19eee124c63b",
+  "week": "2024-08-25",
+  "pos": 3,
+  "rank": 5,
+  "views": 1800000,
+  "hours": 10500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D19eee124c63b",
+  "week": "2024-08-18",
+  "pos": 2,
+  "rank": 1,
+  "views": 2600000,
+  "hours": 9700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D19eee124c63b",
+  "week": "2024-08-11",
+  "pos": 1,
+  "rank": 6,
+  "views": 1200000,
+  "hours": 2100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "2",
+  "week": "2024-09-08",
+  "pos": 3,
+  "rank": 6,
+  "views": 1500000,
+  "hours": 11400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "2",
+  "week": "2024-09-01",
+  "pos": 2,
+  "rank": 4,
+  "views": 3800000,
+  "hours": 29500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "2",
+  "week": "2024-08-25",
+  "pos": 1,
+  "rank": 4,
+  "views": 2000000,
+  "hours": 15200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D97a6f4993024",
+  "week": "2024-08-25",
+  "pos": 11,
+  "rank": 10,
+  "views": 800000,
+  "hours": 12400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D97a6f4993024",
+  "week": "2024-08-18",
+  "pos": 10,
+  "rank": 7,
+  "views": 1000000,
+  "hours": 14700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D97a6f4993024",
+  "week": "2024-08-11",
+  "pos": 9,
+  "rank": 2,
+  "views": 1500000,
+  "hours": 22300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D97a6f4993024",
+  "week": "2024-08-04",
+  "pos": 8,
+  "rank": 4,
+  "views": 1800000,
+  "hours": 23400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D97a6f4993024",
+  "week": "2024-07-28",
+  "pos": 7,
+  "rank": 7,
+  "views": 1900000,
+  "hours": 21400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D97a6f4993024",
+  "week": "2024-07-21",
+  "pos": 6,
+  "rank": 6,
+  "views": 2100000,
+  "hours": 19900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D97a6f4993024",
+  "week": "2024-07-14",
+  "pos": 5,
+  "rank": 3,
+  "views": 1900000,
+  "hours": 16400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D97a6f4993024",
+  "week": "2024-07-07",
+  "pos": 4,
+  "rank": 7,
+  "views": 1700000,
+  "hours": 13400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D97a6f4993024",
+  "week": "2024-06-30",
+  "pos": 3,
+  "rank": 4,
+  "views": 1700000,
+  "hours": 9800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D97a6f4993024",
+  "week": "2024-06-23",
+  "pos": 2,
+  "rank": 6,
+  "views": 1800000,
+  "hours": 6400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "859",
+  "week": "2024-08-04",
+  "pos": 3,
+  "rank": 7,
+  "views": 1200000,
+  "hours": 8600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "859",
+  "week": "2024-07-28",
+  "pos": 2,
+  "rank": 2,
+  "views": 2800000,
+  "hours": 19900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "859",
+  "week": "2024-07-21",
+  "pos": 1,
+  "rank": 5,
+  "views": 2500000,
+  "hours": 17500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D88e0fcba829d",
+  "week": "2024-07-07",
+  "pos": 2,
+  "rank": 4,
+  "views": 1800000,
+  "hours": 16200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "9",
+  "week": "2024-06-30",
+  "pos": 4,
+  "rank": 6,
+  "views": 1300000,
+  "hours": 9900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "9",
+  "week": "2024-06-23",
+  "pos": 3,
+  "rank": 3,
+  "views": 2500000,
+  "hours": 18900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "9",
+  "week": "2024-06-16",
+  "pos": 2,
+  "rank": 1,
+  "views": 6300000,
+  "hours": 48000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "9",
+  "week": "2024-06-09",
+  "pos": 1,
+  "rank": 2,
+  "views": 3500000,
+  "hours": 26600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Db18538c39c5c",
+  "week": "2024-06-23",
+  "pos": 8,
+  "rank": 9,
+  "views": 1100000,
+  "hours": 14000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Db18538c39c5c",
+  "week": "2024-06-16",
+  "pos": 7,
+  "rank": 3,
+  "views": 1700000,
+  "hours": 20300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Db18538c39c5c",
+  "week": "2024-06-09",
+  "pos": 6,
+  "rank": 3,
+  "views": 1800000,
+  "hours": 19800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Db18538c39c5c",
+  "week": "2024-06-02",
+  "pos": 5,
+  "rank": 4,
+  "views": 2100000,
+  "hours": 17400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Db18538c39c5c",
+  "week": "2024-05-26",
+  "pos": 4,
+  "rank": 6,
+  "views": 1600000,
+  "hours": 12200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Db18538c39c5c",
+  "week": "2024-05-19",
+  "pos": 3,
+  "rank": 8,
+  "views": 1500000,
+  "hours": 9800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Db18538c39c5c",
+  "week": "2024-05-12",
+  "pos": 2,
+  "rank": 6,
+  "views": 2000000,
+  "hours": 7600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "857",
+  "week": "2024-06-16",
+  "pos": 5,
+  "rank": 6,
+  "views": 900000,
+  "hours": 6000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "857",
+  "week": "2024-06-09",
+  "pos": 4,
+  "rank": 6,
+  "views": 1500000,
+  "hours": 10300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "857",
+  "week": "2024-06-02",
+  "pos": 3,
+  "rank": 2,
+  "views": 2800000,
+  "hours": 19300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "857",
+  "week": "2024-05-26",
+  "pos": 2,
+  "rank": 1,
+  "views": 4800000,
+  "hours": 33200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "857",
+  "week": "2024-05-19",
+  "pos": 1,
+  "rank": 7,
+  "views": 1700000,
+  "hours": 11900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabb8966875b2",
+  "week": "2024-06-16",
+  "pos": 15,
+  "rank": 8,
+  "views": 700000,
+  "hours": 16400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabb8966875b2",
+  "week": "2024-06-09",
+  "pos": 14,
+  "rank": 9,
+  "views": 800000,
+  "hours": 19700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabb8966875b2",
+  "week": "2024-06-02",
+  "pos": 13,
+  "rank": 10,
+  "views": 1100000,
+  "hours": 24600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabb8966875b2",
+  "week": "2024-05-26",
+  "pos": 12,
+  "rank": 8,
+  "views": 1300000,
+  "hours": 30700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabb8966875b2",
+  "week": "2024-05-19",
+  "pos": 11,
+  "rank": 6,
+  "views": 1800000,
+  "hours": 43100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabb8966875b2",
+  "week": "2024-05-12",
+  "pos": 10,
+  "rank": 4,
+  "views": 2500000,
+  "hours": 58700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabb8966875b2",
+  "week": "2024-05-05",
+  "pos": 9,
+  "rank": 3,
+  "views": 4100000,
+  "hours": 87500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabb8966875b2",
+  "week": "2024-04-28",
+  "pos": 8,
+  "rank": 2,
+  "views": 4100000,
+  "hours": 85600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabb8966875b2",
+  "week": "2024-04-21",
+  "pos": 7,
+  "rank": 3,
+  "views": 4800000,
+  "hours": 75300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabb8966875b2",
+  "week": "2024-04-14",
+  "pos": 6,
+  "rank": 3,
+  "views": 4400000,
+  "hours": 64800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabb8966875b2",
+  "week": "2024-04-07",
+  "pos": 5,
+  "rank": 2,
+  "views": 4300000,
+  "hours": 53700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabb8966875b2",
+  "week": "2024-03-31",
+  "pos": 4,
+  "rank": 1,
+  "views": 4300000,
+  "hours": 41400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabb8966875b2",
+  "week": "2024-03-24",
+  "pos": 3,
+  "rank": 4,
+  "views": 4200000,
+  "hours": 30000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabb8966875b2",
+  "week": "2024-03-17",
+  "pos": 2,
+  "rank": 3,
+  "views": 3400000,
+  "hours": 19100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dabb8966875b2",
+  "week": "2024-03-10",
+  "pos": 1,
+  "rank": 7,
+  "views": 1200000,
+  "hours": 3300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D01b11eeb2a89",
+  "week": "2024-05-12",
+  "pos": 2,
+  "rank": 10,
+  "views": 1000000,
+  "hours": 3900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D01b11eeb2a89",
+  "week": "2024-05-05",
+  "pos": 1,
+  "rank": 8,
+  "views": 1200000,
+  "hours": 2500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dc6d0891ee1c1",
+  "week": "2024-05-05",
+  "pos": 2,
+  "rank": 5,
+  "views": 1700000,
+  "hours": 20200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dc6d0891ee1c1",
+  "week": "2024-04-28",
+  "pos": 1,
+  "rank": 9,
+  "views": 1500000,
+  "hours": 17700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D7c4201b56da0",
+  "week": "2024-04-28",
+  "pos": 4,
+  "rank": 6,
+  "views": 1800000,
+  "hours": 9100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D7c4201b56da0",
+  "week": "2024-04-21",
+  "pos": 3,
+  "rank": 4,
+  "views": 3900000,
+  "hours": 19500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D7c4201b56da0",
+  "week": "2024-04-14",
+  "pos": 2,
+  "rank": 1,
+  "views": 9800000,
+  "hours": 49000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D7c4201b56da0",
+  "week": "2024-04-07",
+  "pos": 1,
+  "rank": 1,
+  "views": 6300000,
+  "hours": 31500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd91c5fb85143",
+  "week": "2024-03-24",
+  "pos": 9,
+  "rank": 8,
+  "views": 1700000,
+  "hours": 25600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd91c5fb85143",
+  "week": "2024-03-17",
+  "pos": 8,
+  "rank": 8,
+  "views": 1900000,
+  "hours": 26300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd91c5fb85143",
+  "week": "2024-03-10",
+  "pos": 7,
+  "rank": 5,
+  "views": 2200000,
+  "hours": 24200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd91c5fb85143",
+  "week": "2024-03-03",
+  "pos": 6,
+  "rank": 3,
+  "views": 2500000,
+  "hours": 21900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd91c5fb85143",
+  "week": "2024-02-25",
+  "pos": 5,
+  "rank": 6,
+  "views": 2000000,
+  "hours": 16500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd91c5fb85143",
+  "week": "2024-02-18",
+  "pos": 4,
+  "rank": 6,
+  "views": 1800000,
+  "hours": 14800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd91c5fb85143",
+  "week": "2024-02-11",
+  "pos": 3,
+  "rank": 3,
+  "views": 2200000,
+  "hours": 12900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd91c5fb85143",
+  "week": "2024-02-04",
+  "pos": 2,
+  "rank": 1,
+  "views": 2900000,
+  "hours": 10200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd91c5fb85143",
+  "week": "2024-01-28",
+  "pos": 1,
+  "rank": 9,
+  "views": 1400000,
+  "hours": 1900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "855",
+  "week": "2024-03-24",
+  "pos": 2,
+  "rank": 10,
+  "views": 1200000,
+  "hours": 6600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "1",
+  "week": "2024-03-03",
+  "pos": 4,
+  "rank": 8,
+  "views": 1100000,
+  "hours": 8100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "1",
+  "week": "2024-02-25",
+  "pos": 3,
+  "rank": 4,
+  "views": 2200000,
+  "hours": 15800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "1",
+  "week": "2024-02-18",
+  "pos": 2,
+  "rank": 1,
+  "views": 5500000,
+  "hours": 39500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "1",
+  "week": "2024-02-11",
+  "pos": 1,
+  "rank": 2,
+  "views": 3100000,
+  "hours": 21900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D13c77f31118d",
+  "week": "2024-02-18",
+  "pos": 5,
+  "rank": 10,
+  "views": 1300000,
+  "hours": 15800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D13c77f31118d",
+  "week": "2024-02-11",
+  "pos": 4,
+  "rank": 6,
+  "views": 1400000,
+  "hours": 12600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D13c77f31118d",
+  "week": "2024-02-04",
+  "pos": 3,
+  "rank": 6,
+  "views": 1400000,
+  "hours": 8400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D13c77f31118d",
+  "week": "2024-01-28",
+  "pos": 2,
+  "rank": 7,
+  "views": 1500000,
+  "hours": 7300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D37c9c8ee5830",
+  "week": "2024-02-04",
+  "pos": 11,
+  "rank": 7,
+  "views": 1300000,
+  "hours": 23700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D37c9c8ee5830",
+  "week": "2024-01-28",
+  "pos": 10,
+  "rank": 3,
+  "views": 2200000,
+  "hours": 38600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D37c9c8ee5830",
+  "week": "2024-01-21",
+  "pos": 9,
+  "rank": 3,
+  "views": 2600000,
+  "hours": 44000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D37c9c8ee5830",
+  "week": "2024-01-14",
+  "pos": 8,
+  "rank": 3,
+  "views": 2700000,
+  "hours": 39200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D37c9c8ee5830",
+  "week": "2024-01-07",
+  "pos": 7,
+  "rank": 4,
+  "views": 2800000,
+  "hours": 33800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D37c9c8ee5830",
+  "week": "2023-12-31",
+  "pos": 6,
+  "rank": 4,
+  "views": 2800000,
+  "hours": 27700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D37c9c8ee5830",
+  "week": "2023-12-24",
+  "pos": 5,
+  "rank": 2,
+  "views": 3600000,
+  "hours": 36100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D37c9c8ee5830",
+  "week": "2023-12-17",
+  "pos": 4,
+  "rank": 2,
+  "views": 4200000,
+  "hours": 33600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D37c9c8ee5830",
+  "week": "2023-12-10",
+  "pos": 3,
+  "rank": 3,
+  "views": 4900000,
+  "hours": 28000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D37c9c8ee5830",
+  "week": "2023-12-03",
+  "pos": 2,
+  "rank": 2,
+  "views": 5400000,
+  "hours": 19700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D37c9c8ee5830",
+  "week": "2023-11-26",
+  "pos": 1,
+  "rank": 4,
+  "views": 3000000,
+  "hours": 6700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dfb70277afef6",
+  "week": "2024-02-04",
+  "pos": 3,
+  "rank": 9,
+  "views": 1200000,
+  "hours": 5800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dfb70277afef6",
+  "week": "2024-01-28",
+  "pos": 2,
+  "rank": 1,
+  "views": 3100000,
+  "hours": 14500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dfb70277afef6",
+  "week": "2024-01-21",
+  "pos": 1,
+  "rank": 4,
+  "views": 2500000,
+  "hours": 11800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D94b1517848c5",
+  "week": "2024-02-04",
+  "pos": 10,
+  "rank": 10,
+  "views": 1000000,
+  "hours": 17600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D94b1517848c5",
+  "week": "2024-01-28",
+  "pos": 9,
+  "rank": 6,
+  "views": 1500000,
+  "hours": 26600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D94b1517848c5",
+  "week": "2024-01-21",
+  "pos": 8,
+  "rank": 8,
+  "views": 1700000,
+  "hours": 26200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D94b1517848c5",
+  "week": "2024-01-14",
+  "pos": 7,
+  "rank": 8,
+  "views": 1700000,
+  "hours": 22800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D94b1517848c5",
+  "week": "2024-01-07",
+  "pos": 6,
+  "rank": 6,
+  "views": 2200000,
+  "hours": 22500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D94b1517848c5",
+  "week": "2023-12-31",
+  "pos": 5,
+  "rank": 10,
+  "views": 1600000,
+  "hours": 15300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D94b1517848c5",
+  "week": "2023-12-17",
+  "pos": 3,
+  "rank": 10,
+  "views": 1900000,
+  "hours": 11000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D94b1517848c5",
+  "week": "2023-12-10",
+  "pos": 2,
+  "rank": 5,
+  "views": 2300000,
+  "hours": 8200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "819",
+  "week": "2024-01-14",
+  "pos": 162,
+  "rank": 9,
+  "views": 1300000,
+  "hours": 26600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "819",
+  "week": "2024-01-07",
+  "pos": 161,
+  "rank": 8,
+  "views": 1700000,
+  "hours": 34600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "819",
+  "week": "2023-12-31",
+  "pos": 160,
+  "rank": 9,
+  "views": 1900000,
+  "hours": 38600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "819",
+  "week": "2023-12-24",
+  "pos": 159,
+  "rank": 7,
+  "views": 2400000,
+  "hours": 47100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "819",
+  "week": "2023-12-17",
+  "pos": 158,
+  "rank": 6,
+  "views": 3200000,
+  "hours": 63500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "819",
+  "week": "2023-02-19",
+  "pos": 115,
+  "rank": 7,
+  "views": null,
+  "hours": 14940000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "819",
+  "week": "2023-02-12",
+  "pos": 114,
+  "rank": 5,
+  "views": null,
+  "hours": 16510000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "851",
+  "week": "2023-12-10",
+  "pos": 2,
+  "rank": 4,
+  "views": 3900000,
+  "hours": 37100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "851",
+  "week": "2023-12-03",
+  "pos": 1,
+  "rank": 4,
+  "views": 2500000,
+  "hours": 23700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "821",
+  "week": "2023-12-10",
+  "pos": 156,
+  "rank": 7,
+  "views": 1900000,
+  "hours": 16600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dbee7748ec14b",
+  "week": "2023-12-10",
+  "pos": 7,
+  "rank": 8,
+  "views": 1200000,
+  "hours": 16600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dbee7748ec14b",
+  "week": "2023-12-03",
+  "pos": 6,
+  "rank": 8,
+  "views": 1400000,
+  "hours": 18500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dbee7748ec14b",
+  "week": "2023-11-26",
+  "pos": 5,
+  "rank": 7,
+  "views": 1600000,
+  "hours": 16700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dbee7748ec14b",
+  "week": "2023-11-19",
+  "pos": 4,
+  "rank": 5,
+  "views": 2000000,
+  "hours": 15200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dbee7748ec14b",
+  "week": "2023-11-12",
+  "pos": 3,
+  "rank": 6,
+  "views": 1900000,
+  "hours": 10700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dbee7748ec14b",
+  "week": "2023-11-05",
+  "pos": 2,
+  "rank": 9,
+  "views": 1600000,
+  "hours": 7700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Def883d4d015b",
+  "week": "2023-12-03",
+  "pos": 9,
+  "rank": 10,
+  "views": 1200000,
+  "hours": 19600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Def883d4d015b",
+  "week": "2023-11-26",
+  "pos": 8,
+  "rank": 8,
+  "views": 1500000,
+  "hours": 24500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Def883d4d015b",
+  "week": "2023-11-19",
+  "pos": 7,
+  "rank": 7,
+  "views": 1600000,
+  "hours": 23700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Def883d4d015b",
+  "week": "2023-11-12",
+  "pos": 6,
+  "rank": 7,
+  "views": 1900000,
+  "hours": 22900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Def883d4d015b",
+  "week": "2023-11-05",
+  "pos": 5,
+  "rank": 4,
+  "views": 2300000,
+  "hours": 23100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Def883d4d015b",
+  "week": "2023-10-29",
+  "pos": 4,
+  "rank": 5,
+  "views": 2700000,
+  "hours": 21600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Def883d4d015b",
+  "week": "2023-10-22",
+  "pos": 3,
+  "rank": 3,
+  "views": 3600000,
+  "hours": 20700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Def883d4d015b",
+  "week": "2023-10-15",
+  "pos": 2,
+  "rank": 3,
+  "views": 4400000,
+  "hours": 15800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Def883d4d015b",
+  "week": "2023-10-08",
+  "pos": 1,
+  "rank": 5,
+  "views": 1600000,
+  "hours": 2500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D03af3ac09bff",
+  "week": "2023-11-19",
+  "pos": 3,
+  "rank": 6,
+  "views": 1800000,
+  "hours": 23500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D03af3ac09bff",
+  "week": "2023-11-12",
+  "pos": 2,
+  "rank": 4,
+  "views": 2800000,
+  "hours": 36400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "845",
+  "week": "2023-11-05",
+  "pos": 3,
+  "rank": 5,
+  "views": 2100000,
+  "hours": 14400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "845",
+  "week": "2023-10-29",
+  "pos": 2,
+  "rank": 3,
+  "views": 4500000,
+  "hours": 31800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "845",
+  "week": "2023-10-22",
+  "pos": 1,
+  "rank": 7,
+  "views": 2800000,
+  "hours": 19800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D44eca59c2d26",
+  "week": "2023-10-15",
+  "pos": 8,
+  "rank": 8,
+  "views": 1700000,
+  "hours": 28900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D44eca59c2d26",
+  "week": "2023-10-08",
+  "pos": 7,
+  "rank": 7,
+  "views": 1500000,
+  "hours": 22500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D44eca59c2d26",
+  "week": "2023-10-01",
+  "pos": 6,
+  "rank": 7,
+  "views": 1500000,
+  "hours": 20200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D44eca59c2d26",
+  "week": "2023-09-24",
+  "pos": 5,
+  "rank": 5,
+  "views": 1700000,
+  "hours": 18900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D44eca59c2d26",
+  "week": "2023-09-17",
+  "pos": 4,
+  "rank": 5,
+  "views": 2000000,
+  "hours": 18200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D44eca59c2d26",
+  "week": "2023-09-10",
+  "pos": 3,
+  "rank": 4,
+  "views": 2400000,
+  "hours": 16000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D44eca59c2d26",
+  "week": "2023-09-03",
+  "pos": 2,
+  "rank": 3,
+  "views": 2900000,
+  "hours": 13200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D44eca59c2d26",
+  "week": "2023-08-27",
+  "pos": 1,
+  "rank": 4,
+  "views": 3500000,
+  "hours": 8100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D463f9edea9b7",
+  "week": "2023-10-08",
+  "pos": 3,
+  "rank": 9,
+  "views": 1000000,
+  "hours": 8600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D463f9edea9b7",
+  "week": "2023-10-01",
+  "pos": 2,
+  "rank": 2,
+  "views": 2600000,
+  "hours": 22700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D463f9edea9b7",
+  "week": "2023-09-24",
+  "pos": 1,
+  "rank": 6,
+  "views": 1700000,
+  "hours": 14900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dfe5919a495fb",
+  "week": "2023-10-01",
+  "pos": 4,
+  "rank": 8,
+  "views": 1000000,
+  "hours": 11900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dfe5919a495fb",
+  "week": "2023-09-24",
+  "pos": 3,
+  "rank": 7,
+  "views": 1600000,
+  "hours": 19700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dfe5919a495fb",
+  "week": "2023-09-17",
+  "pos": 2,
+  "rank": 4,
+  "views": 3000000,
+  "hours": 36500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dfe5919a495fb",
+  "week": "2023-09-10",
+  "pos": 1,
+  "rank": 7,
+  "views": 1400000,
+  "hours": 17600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D707ec7dcacbe",
+  "week": "2023-10-01",
+  "pos": 8,
+  "rank": 9,
+  "views": 900000,
+  "hours": 15700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D707ec7dcacbe",
+  "week": "2023-09-03",
+  "pos": 4,
+  "rank": 7,
+  "views": 1400000,
+  "hours": 11100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D707ec7dcacbe",
+  "week": "2023-08-27",
+  "pos": 3,
+  "rank": 9,
+  "views": 1700000,
+  "hours": 9900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D707ec7dcacbe",
+  "week": "2023-08-20",
+  "pos": 2,
+  "rank": 4,
+  "views": 2500000,
+  "hours": 9300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "15",
+  "week": "2023-09-10",
+  "pos": 4,
+  "rank": 5,
+  "views": 1700000,
+  "hours": 11700000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "15",
+  "week": "2023-09-03",
+  "pos": 3,
+  "rank": 2,
+  "views": 3500000,
+  "hours": 23900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "15",
+  "week": "2023-08-27",
+  "pos": 2,
+  "rank": 1,
+  "views": 7400000,
+  "hours": 50800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "15",
+  "week": "2023-08-20",
+  "pos": 1,
+  "rank": 2,
+  "views": 2800000,
+  "hours": 19200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D96ff19bc2deb",
+  "week": "2023-09-03",
+  "pos": 12,
+  "rank": 8,
+  "views": 1300000,
+  "hours": 24900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D96ff19bc2deb",
+  "week": "2023-08-20",
+  "pos": 10,
+  "rank": 5,
+  "views": 2000000,
+  "hours": 38400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D96ff19bc2deb",
+  "week": "2023-08-13",
+  "pos": 9,
+  "rank": 2,
+  "views": 3200000,
+  "hours": 60600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D96ff19bc2deb",
+  "week": "2023-08-06",
+  "pos": 8,
+  "rank": 3,
+  "views": 3600000,
+  "hours": 66400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D96ff19bc2deb",
+  "week": "2023-07-30",
+  "pos": 7,
+  "rank": 3,
+  "views": 4000000,
+  "hours": 64500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D96ff19bc2deb",
+  "week": "2023-07-23",
+  "pos": 6,
+  "rank": 1,
+  "views": 4700000,
+  "hours": 65100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D96ff19bc2deb",
+  "week": "2023-07-16",
+  "pos": 5,
+  "rank": 1,
+  "views": 4600000,
+  "hours": 51800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D96ff19bc2deb",
+  "week": "2023-07-09",
+  "pos": 4,
+  "rank": 2,
+  "views": 3600000,
+  "hours": 30800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D96ff19bc2deb",
+  "week": "2023-07-02",
+  "pos": 3,
+  "rank": 1,
+  "views": 4000000,
+  "hours": 24500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D96ff19bc2deb",
+  "week": "2023-06-25",
+  "pos": 2,
+  "rank": 2,
+  "views": 4700000,
+  "hours": 17500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D96ff19bc2deb",
+  "week": "2023-06-18",
+  "pos": 1,
+  "rank": 7,
+  "views": 1600000,
+  "hours": 2400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D86122580ee42",
+  "week": "2023-09-03",
+  "pos": 6,
+  "rank": 9,
+  "views": 1300000,
+  "hours": 15200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D86122580ee42",
+  "week": "2023-08-20",
+  "pos": 4,
+  "rank": 7,
+  "views": 1400000,
+  "hours": 12600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D86122580ee42",
+  "week": "2023-08-13",
+  "pos": 3,
+  "rank": 6,
+  "views": 1700000,
+  "hours": 11800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D86122580ee42",
+  "week": "2023-08-06",
+  "pos": 2,
+  "rank": 7,
+  "views": 2200000,
+  "hours": 10400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dcefc5240c6cd",
+  "week": "2023-08-13",
+  "pos": 3,
+  "rank": 10,
+  "views": 1100000,
+  "hours": 6100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dcefc5240c6cd",
+  "week": "2023-08-06",
+  "pos": 2,
+  "rank": 5,
+  "views": 2900000,
+  "hours": 15400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dcefc5240c6cd",
+  "week": "2023-07-30",
+  "pos": 1,
+  "rank": 5,
+  "views": 2800000,
+  "hours": 15000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D0d9271ab81e1",
+  "week": "2023-07-23",
+  "pos": 4,
+  "rank": 6,
+  "views": 1800000,
+  "hours": 16400000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D0d9271ab81e1",
+  "week": "2023-07-16",
+  "pos": 3,
+  "rank": 2,
+  "views": 3300000,
+  "hours": 30000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D0d9271ab81e1",
+  "week": "2023-07-09",
+  "pos": 2,
+  "rank": 1,
+  "views": 5600000,
+  "hours": 49900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D0d9271ab81e1",
+  "week": "2023-07-02",
+  "pos": 1,
+  "rank": 8,
+  "views": 1900000,
+  "hours": 16900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "843",
+  "week": "2023-07-23",
+  "pos": 6,
+  "rank": 8,
+  "views": 1500000,
+  "hours": 18900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "843",
+  "week": "2023-07-16",
+  "pos": 5,
+  "rank": 8,
+  "views": 1700000,
+  "hours": 17600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "843",
+  "week": "2023-07-09",
+  "pos": 4,
+  "rank": 4,
+  "views": 2000000,
+  "hours": 16600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "843",
+  "week": "2023-07-02",
+  "pos": 3,
+  "rank": 5,
+  "views": 2300000,
+  "hours": 13900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "843",
+  "week": "2023-06-25",
+  "pos": 2,
+  "rank": 6,
+  "views": 1900000,
+  "hours": 7600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D8185f24a89a3",
+  "week": "2023-07-02",
+  "pos": 2,
+  "rank": 9,
+  "views": 1100000,
+  "hours": 4300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D8185f24a89a3",
+  "week": "2023-06-25",
+  "pos": 1,
+  "rank": 8,
+  "views": 1100000,
+  "hours": 2200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9fd37c55495c",
+  "week": "2023-06-18",
+  "pos": 8,
+  "rank": 10,
+  "views": 1200000,
+  "hours": 17600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9fd37c55495c",
+  "week": "2023-06-11",
+  "pos": 7,
+  "rank": 3,
+  "views": null,
+  "hours": 26060000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9fd37c55495c",
+  "week": "2023-06-04",
+  "pos": 6,
+  "rank": 3,
+  "views": null,
+  "hours": 22810000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9fd37c55495c",
+  "week": "2023-05-28",
+  "pos": 5,
+  "rank": 3,
+  "views": null,
+  "hours": 19630000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9fd37c55495c",
+  "week": "2023-05-21",
+  "pos": 4,
+  "rank": 4,
+  "views": null,
+  "hours": 15370000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9fd37c55495c",
+  "week": "2023-05-14",
+  "pos": 3,
+  "rank": 5,
+  "views": null,
+  "hours": 12210000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D9fd37c55495c",
+  "week": "2023-05-07",
+  "pos": 2,
+  "rank": 9,
+  "views": null,
+  "hours": 9170000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dc14ae1c9e6ae",
+  "week": "2023-06-11",
+  "pos": 9,
+  "rank": 4,
+  "views": null,
+  "hours": 25320000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dc14ae1c9e6ae",
+  "week": "2023-06-04",
+  "pos": 8,
+  "rank": 2,
+  "views": null,
+  "hours": 29350000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dc14ae1c9e6ae",
+  "week": "2023-05-28",
+  "pos": 7,
+  "rank": 2,
+  "views": null,
+  "hours": 26370000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dc14ae1c9e6ae",
+  "week": "2023-05-21",
+  "pos": 6,
+  "rank": 3,
+  "views": null,
+  "hours": 23130000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dc14ae1c9e6ae",
+  "week": "2023-05-14",
+  "pos": 5,
+  "rank": 2,
+  "views": null,
+  "hours": 19780000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dc14ae1c9e6ae",
+  "week": "2023-05-07",
+  "pos": 4,
+  "rank": 6,
+  "views": null,
+  "hours": 15680000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dc14ae1c9e6ae",
+  "week": "2023-04-30",
+  "pos": 3,
+  "rank": 8,
+  "views": null,
+  "hours": 11280000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Da923a1da0d24",
+  "week": "2023-06-11",
+  "pos": 23,
+  "rank": 7,
+  "views": null,
+  "hours": 9600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Da923a1da0d24",
+  "week": "2023-06-04",
+  "pos": 22,
+  "rank": 10,
+  "views": null,
+  "hours": 7100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D2fcf3ad100cd",
+  "week": "2023-05-28",
+  "pos": 3,
+  "rank": 5,
+  "views": null,
+  "hours": 13070000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D2fcf3ad100cd",
+  "week": "2023-05-21",
+  "pos": 2,
+  "rank": 1,
+  "views": null,
+  "hours": 35110000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D2fcf3ad100cd",
+  "week": "2023-05-14",
+  "pos": 1,
+  "rank": 1,
+  "views": null,
+  "hours": 31220000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd099cc4d32d4",
+  "week": "2023-05-07",
+  "pos": 4,
+  "rank": 7,
+  "views": null,
+  "hours": 12660000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd099cc4d32d4",
+  "week": "2023-04-30",
+  "pos": 3,
+  "rank": 6,
+  "views": null,
+  "hours": 23770000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd099cc4d32d4",
+  "week": "2023-04-23",
+  "pos": 2,
+  "rank": 2,
+  "views": null,
+  "hours": 47180000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd099cc4d32d4",
+  "week": "2023-04-16",
+  "pos": 1,
+  "rank": 1,
+  "views": null,
+  "hours": 15870000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D710e0fbc557b",
+  "week": "2023-04-30",
+  "pos": 18,
+  "rank": 9,
+  "views": null,
+  "hours": 7680000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D710e0fbc557b",
+  "week": "2023-04-23",
+  "pos": 17,
+  "rank": 6,
+  "views": null,
+  "hours": 9160000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D710e0fbc557b",
+  "week": "2023-04-16",
+  "pos": 16,
+  "rank": 3,
+  "views": null,
+  "hours": 12900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D710e0fbc557b",
+  "week": "2023-04-09",
+  "pos": 15,
+  "rank": 1,
+  "views": null,
+  "hours": 18570000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D710e0fbc557b",
+  "week": "2023-04-02",
+  "pos": 14,
+  "rank": 2,
+  "views": null,
+  "hours": 26720000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D710e0fbc557b",
+  "week": "2023-03-26",
+  "pos": 13,
+  "rank": 1,
+  "views": null,
+  "hours": 48350000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D710e0fbc557b",
+  "week": "2023-03-19",
+  "pos": 12,
+  "rank": 1,
+  "views": null,
+  "hours": 123590000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D710e0fbc557b",
+  "week": "2023-03-12",
+  "pos": 11,
+  "rank": 1,
+  "views": null,
+  "hours": 124460000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D710e0fbc557b",
+  "week": "2023-01-29",
+  "pos": 5,
+  "rank": 9,
+  "views": null,
+  "hours": 17360000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D710e0fbc557b",
+  "week": "2023-01-22",
+  "pos": 4,
+  "rank": 3,
+  "views": null,
+  "hours": 24200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D710e0fbc557b",
+  "week": "2023-01-15",
+  "pos": 3,
+  "rank": 2,
+  "views": null,
+  "hours": 40110000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D710e0fbc557b",
+  "week": "2023-01-08",
+  "pos": 2,
+  "rank": 1,
+  "views": null,
+  "hours": 82480000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D710e0fbc557b",
+  "week": "2023-01-01",
+  "pos": 1,
+  "rank": 3,
+  "views": null,
+  "hours": 25410000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Ddac21ab1af89",
+  "week": "2023-04-23",
+  "pos": 45,
+  "rank": 9,
+  "views": null,
+  "hours": 5800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Ddac21ab1af89",
+  "week": "2023-04-16",
+  "pos": 44,
+  "rank": 9,
+  "views": null,
+  "hours": 5850000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Ddac21ab1af89",
+  "week": "2023-01-29",
+  "pos": 33,
+  "rank": 10,
+  "views": null,
+  "hours": 14930000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Ddac21ab1af89",
+  "week": "2023-01-22",
+  "pos": 32,
+  "rank": 8,
+  "views": null,
+  "hours": 11580000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Ddac21ab1af89",
+  "week": "2022-12-25",
+  "pos": 28,
+  "rank": 8,
+  "views": null,
+  "hours": 11830000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Ddac21ab1af89",
+  "week": "2022-12-18",
+  "pos": 27,
+  "rank": 5,
+  "views": null,
+  "hours": 13500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Ddac21ab1af89",
+  "week": "2022-10-16",
+  "pos": 18,
+  "rank": 7,
+  "views": null,
+  "hours": 7750000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Ddac21ab1af89",
+  "week": "2022-10-09",
+  "pos": 17,
+  "rank": 6,
+  "views": null,
+  "hours": 9780000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Ddac21ab1af89",
+  "week": "2022-10-02",
+  "pos": 16,
+  "rank": 8,
+  "views": null,
+  "hours": 10980000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Ddac21ab1af89",
+  "week": "2022-09-18",
+  "pos": 14,
+  "rank": 10,
+  "views": null,
+  "hours": 10890000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Ddac21ab1af89",
+  "week": "2022-09-11",
+  "pos": 13,
+  "rank": 6,
+  "views": null,
+  "hours": 16840000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Ddac21ab1af89",
+  "week": "2022-09-04",
+  "pos": 12,
+  "rank": 3,
+  "views": null,
+  "hours": 27200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Ddac21ab1af89",
+  "week": "2022-08-28",
+  "pos": 11,
+  "rank": 3,
+  "views": null,
+  "hours": 28590000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Ddac21ab1af89",
+  "week": "2022-08-21",
+  "pos": 10,
+  "rank": 5,
+  "views": null,
+  "hours": 18040000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Ddac21ab1af89",
+  "week": "2022-08-14",
+  "pos": 9,
+  "rank": 4,
+  "views": null,
+  "hours": 17840000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Ddac21ab1af89",
+  "week": "2022-08-07",
+  "pos": 8,
+  "rank": 4,
+  "views": null,
+  "hours": 20100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Ddac21ab1af89",
+  "week": "2022-07-31",
+  "pos": 7,
+  "rank": 4,
+  "views": null,
+  "hours": 19080000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Ddac21ab1af89",
+  "week": "2022-07-24",
+  "pos": 6,
+  "rank": 5,
+  "views": null,
+  "hours": 15760000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Ddac21ab1af89",
+  "week": "2022-07-17",
+  "pos": 5,
+  "rank": 5,
+  "views": null,
+  "hours": 14640000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Ddac21ab1af89",
+  "week": "2022-07-10",
+  "pos": 4,
+  "rank": 5,
+  "views": null,
+  "hours": 12310000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Ddac21ab1af89",
+  "week": "2022-07-03",
+  "pos": 3,
+  "rank": 5,
+  "views": null,
+  "hours": 9920000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6e88b282f9a1",
+  "week": "2023-04-16",
+  "pos": 7,
+  "rank": 4,
+  "views": null,
+  "hours": 10390000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6e88b282f9a1",
+  "week": "2023-04-09",
+  "pos": 6,
+  "rank": 5,
+  "views": null,
+  "hours": 9260000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6e88b282f9a1",
+  "week": "2023-04-02",
+  "pos": 5,
+  "rank": 7,
+  "views": null,
+  "hours": 7540000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5cf9dbdbc406",
+  "week": "2023-04-16",
+  "pos": 14,
+  "rank": 6,
+  "views": null,
+  "hours": 6600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5cf9dbdbc406",
+  "week": "2023-04-09",
+  "pos": 13,
+  "rank": 6,
+  "views": null,
+  "hours": 8300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5cf9dbdbc406",
+  "week": "2023-04-02",
+  "pos": 12,
+  "rank": 4,
+  "views": null,
+  "hours": 10970000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5cf9dbdbc406",
+  "week": "2023-03-26",
+  "pos": 11,
+  "rank": 5,
+  "views": null,
+  "hours": 13510000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5cf9dbdbc406",
+  "week": "2023-03-19",
+  "pos": 10,
+  "rank": 5,
+  "views": null,
+  "hours": 14360000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5cf9dbdbc406",
+  "week": "2023-03-12",
+  "pos": 9,
+  "rank": 4,
+  "views": null,
+  "hours": 22350000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5cf9dbdbc406",
+  "week": "2023-03-05",
+  "pos": 8,
+  "rank": 3,
+  "views": null,
+  "hours": 25970000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5cf9dbdbc406",
+  "week": "2023-02-26",
+  "pos": 7,
+  "rank": 4,
+  "views": null,
+  "hours": 23280000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5cf9dbdbc406",
+  "week": "2023-02-19",
+  "pos": 6,
+  "rank": 4,
+  "views": null,
+  "hours": 21520000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5cf9dbdbc406",
+  "week": "2023-02-12",
+  "pos": 5,
+  "rank": 2,
+  "views": null,
+  "hours": 21040000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5cf9dbdbc406",
+  "week": "2023-02-05",
+  "pos": 4,
+  "rank": 5,
+  "views": null,
+  "hours": 15550000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dba9185f0af6d",
+  "week": "2023-02-26",
+  "pos": 3,
+  "rank": 7,
+  "views": null,
+  "hours": 14370000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dba9185f0af6d",
+  "week": "2023-02-19",
+  "pos": 2,
+  "rank": 2,
+  "views": null,
+  "hours": 28570000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dba9185f0af6d",
+  "week": "2023-02-12",
+  "pos": 1,
+  "rank": 8,
+  "views": null,
+  "hours": 11270000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D46e88375b2f6",
+  "week": "2023-02-19",
+  "pos": 11,
+  "rank": 9,
+  "views": null,
+  "hours": 11900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D46e88375b2f6",
+  "week": "2023-02-12",
+  "pos": 10,
+  "rank": 7,
+  "views": null,
+  "hours": 11610000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D46e88375b2f6",
+  "week": "2023-02-05",
+  "pos": 9,
+  "rank": 7,
+  "views": null,
+  "hours": 11520000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D46e88375b2f6",
+  "week": "2023-01-15",
+  "pos": 6,
+  "rank": 7,
+  "views": null,
+  "hours": 14980000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D46e88375b2f6",
+  "week": "2023-01-08",
+  "pos": 5,
+  "rank": 6,
+  "views": null,
+  "hours": 20510000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D46e88375b2f6",
+  "week": "2023-01-01",
+  "pos": 4,
+  "rank": 6,
+  "views": null,
+  "hours": 17170000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D46e88375b2f6",
+  "week": "2022-12-25",
+  "pos": 3,
+  "rank": 5,
+  "views": null,
+  "hours": 15060000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D46e88375b2f6",
+  "week": "2022-12-18",
+  "pos": 2,
+  "rank": 6,
+  "views": null,
+  "hours": 13070000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D120ffc7afae1",
+  "week": "2023-02-12",
+  "pos": 8,
+  "rank": 6,
+  "views": null,
+  "hours": 12390000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D120ffc7afae1",
+  "week": "2023-02-05",
+  "pos": 7,
+  "rank": 9,
+  "views": null,
+  "hours": 10950000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D805a122790bf",
+  "week": "2023-01-01",
+  "pos": 7,
+  "rank": 10,
+  "views": null,
+  "hours": 11980000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D805a122790bf",
+  "week": "2022-12-25",
+  "pos": 6,
+  "rank": 3,
+  "views": null,
+  "hours": 17010000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D805a122790bf",
+  "week": "2022-12-18",
+  "pos": 5,
+  "rank": 3,
+  "views": null,
+  "hours": 19440000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D805a122790bf",
+  "week": "2022-12-11",
+  "pos": 4,
+  "rank": 4,
+  "views": null,
+  "hours": 16810000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D805a122790bf",
+  "week": "2022-12-04",
+  "pos": 3,
+  "rank": 6,
+  "views": null,
+  "hours": 12070000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D805a122790bf",
+  "week": "2022-11-27",
+  "pos": 2,
+  "rank": 4,
+  "views": null,
+  "hours": 10350000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Daa2110c60b88",
+  "week": "2022-12-18",
+  "pos": 26,
+  "rank": 2,
+  "views": null,
+  "hours": 22340000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Daa2110c60b88",
+  "week": "2022-12-11",
+  "pos": 25,
+  "rank": 7,
+  "views": null,
+  "hours": 12800000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Daa2110c60b88",
+  "week": "2022-07-10",
+  "pos": 3,
+  "rank": 3,
+  "views": null,
+  "hours": 15630000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Daa2110c60b88",
+  "week": "2022-07-03",
+  "pos": 2,
+  "rank": 1,
+  "views": null,
+  "hours": 49000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Daa2110c60b88",
+  "week": "2022-06-26",
+  "pos": 1,
+  "rank": 1,
+  "views": null,
+  "hours": 33740000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd0989f7ed6c0",
+  "week": "2022-12-18",
+  "pos": 10,
+  "rank": 10,
+  "views": null,
+  "hours": 9390000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd0989f7ed6c0",
+  "week": "2022-12-11",
+  "pos": 9,
+  "rank": 3,
+  "views": null,
+  "hours": 17270000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd0989f7ed6c0",
+  "week": "2022-12-04",
+  "pos": 8,
+  "rank": 4,
+  "views": null,
+  "hours": 19470000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd0989f7ed6c0",
+  "week": "2022-11-27",
+  "pos": 7,
+  "rank": 3,
+  "views": null,
+  "hours": 18080000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd0989f7ed6c0",
+  "week": "2022-11-20",
+  "pos": 6,
+  "rank": 3,
+  "views": null,
+  "hours": 15620000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd0989f7ed6c0",
+  "week": "2022-11-13",
+  "pos": 5,
+  "rank": 3,
+  "views": null,
+  "hours": 12200000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd0989f7ed6c0",
+  "week": "2022-11-06",
+  "pos": 4,
+  "rank": 6,
+  "views": null,
+  "hours": 10420000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd0989f7ed6c0",
+  "week": "2022-10-30",
+  "pos": 3,
+  "rank": 10,
+  "views": null,
+  "hours": 8010000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6af3f6c6db51",
+  "week": "2022-12-04",
+  "pos": 23,
+  "rank": 10,
+  "views": null,
+  "hours": 5500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6af3f6c6db51",
+  "week": "2022-11-20",
+  "pos": 21,
+  "rank": 7,
+  "views": null,
+  "hours": 6780000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6af3f6c6db51",
+  "week": "2022-11-13",
+  "pos": 20,
+  "rank": 8,
+  "views": null,
+  "hours": 6980000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6af3f6c6db51",
+  "week": "2022-11-06",
+  "pos": 19,
+  "rank": 9,
+  "views": null,
+  "hours": 8370000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6af3f6c6db51",
+  "week": "2022-10-30",
+  "pos": 18,
+  "rank": 9,
+  "views": null,
+  "hours": 8990000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6af3f6c6db51",
+  "week": "2022-10-23",
+  "pos": 17,
+  "rank": 8,
+  "views": null,
+  "hours": 10490000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6af3f6c6db51",
+  "week": "2022-10-16",
+  "pos": 16,
+  "rank": 4,
+  "views": null,
+  "hours": 12150000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6af3f6c6db51",
+  "week": "2022-10-09",
+  "pos": 15,
+  "rank": 5,
+  "views": null,
+  "hours": 12220000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6af3f6c6db51",
+  "week": "2022-10-02",
+  "pos": 14,
+  "rank": 5,
+  "views": null,
+  "hours": 13370000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6af3f6c6db51",
+  "week": "2022-09-25",
+  "pos": 13,
+  "rank": 4,
+  "views": null,
+  "hours": 16890000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6af3f6c6db51",
+  "week": "2022-09-18",
+  "pos": 12,
+  "rank": 4,
+  "views": null,
+  "hours": 21970000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6af3f6c6db51",
+  "week": "2022-09-11",
+  "pos": 11,
+  "rank": 1,
+  "views": null,
+  "hours": 31640000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6af3f6c6db51",
+  "week": "2022-09-04",
+  "pos": 10,
+  "rank": 1,
+  "views": null,
+  "hours": 48820000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6af3f6c6db51",
+  "week": "2022-08-28",
+  "pos": 9,
+  "rank": 1,
+  "views": null,
+  "hours": 53890000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6af3f6c6db51",
+  "week": "2022-08-21",
+  "pos": 8,
+  "rank": 1,
+  "views": null,
+  "hours": 77430000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6af3f6c6db51",
+  "week": "2022-08-14",
+  "pos": 7,
+  "rank": 1,
+  "views": null,
+  "hours": 69360000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6af3f6c6db51",
+  "week": "2022-08-07",
+  "pos": 6,
+  "rank": 1,
+  "views": null,
+  "hours": 67010000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6af3f6c6db51",
+  "week": "2022-07-31",
+  "pos": 5,
+  "rank": 1,
+  "views": null,
+  "hours": 65630000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6af3f6c6db51",
+  "week": "2022-07-24",
+  "pos": 4,
+  "rank": 2,
+  "views": null,
+  "hours": 55070000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6af3f6c6db51",
+  "week": "2022-07-17",
+  "pos": 3,
+  "rank": 1,
+  "views": null,
+  "hours": 45580000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D6af3f6c6db51",
+  "week": "2022-07-10",
+  "pos": 2,
+  "rank": 1,
+  "views": null,
+  "hours": 23950000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dc371972b91ab",
+  "week": "2022-11-27",
+  "pos": 2,
+  "rank": 5,
+  "views": null,
+  "hours": 9940000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd0f145693d01",
+  "week": "2022-11-20",
+  "pos": 12,
+  "rank": 4,
+  "views": null,
+  "hours": 8590000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd0f145693d01",
+  "week": "2022-11-13",
+  "pos": 11,
+  "rank": 4,
+  "views": null,
+  "hours": 10330000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd0f145693d01",
+  "week": "2022-11-06",
+  "pos": 10,
+  "rank": 5,
+  "views": null,
+  "hours": 11300000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd0f145693d01",
+  "week": "2022-10-30",
+  "pos": 9,
+  "rank": 4,
+  "views": null,
+  "hours": 12290000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd0f145693d01",
+  "week": "2022-10-23",
+  "pos": 8,
+  "rank": 3,
+  "views": null,
+  "hours": 15550000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd0f145693d01",
+  "week": "2022-10-16",
+  "pos": 7,
+  "rank": 3,
+  "views": null,
+  "hours": 24990000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd0f145693d01",
+  "week": "2022-10-09",
+  "pos": 6,
+  "rank": 3,
+  "views": null,
+  "hours": 23580000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd0f145693d01",
+  "week": "2022-10-02",
+  "pos": 5,
+  "rank": 4,
+  "views": null,
+  "hours": 18940000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd0f145693d01",
+  "week": "2022-09-25",
+  "pos": 4,
+  "rank": 5,
+  "views": null,
+  "hours": 15020000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd0f145693d01",
+  "week": "2022-09-18",
+  "pos": 3,
+  "rank": 9,
+  "views": null,
+  "hours": 12960000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd0f145693d01",
+  "week": "2022-09-11",
+  "pos": 2,
+  "rank": 7,
+  "views": null,
+  "hours": 9970000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "De1ff00345af1",
+  "week": "2022-11-06",
+  "pos": 9,
+  "rank": 8,
+  "views": null,
+  "hours": 9050000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3927f38d3fc9",
+  "week": "2022-10-16",
+  "pos": 2,
+  "rank": 8,
+  "views": null,
+  "hours": 7440000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dbf52a54ef9de",
+  "week": "2022-10-09",
+  "pos": 5,
+  "rank": 9,
+  "views": null,
+  "hours": 7580000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dbf52a54ef9de",
+  "week": "2022-10-02",
+  "pos": 4,
+  "rank": 6,
+  "views": null,
+  "hours": 12080000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dbf52a54ef9de",
+  "week": "2022-09-25",
+  "pos": 3,
+  "rank": 2,
+  "views": null,
+  "hours": 27440000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dbf52a54ef9de",
+  "week": "2022-09-18",
+  "pos": 2,
+  "rank": 1,
+  "views": null,
+  "hours": 62650000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dbf52a54ef9de",
+  "week": "2022-09-11",
+  "pos": 1,
+  "rank": 5,
+  "views": null,
+  "hours": 20600000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df0e986ae5153",
+  "week": "2022-08-28",
+  "pos": 3,
+  "rank": 9,
+  "views": null,
+  "hours": 8130000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df0e986ae5153",
+  "week": "2022-08-21",
+  "pos": 2,
+  "rank": 3,
+  "views": null,
+  "hours": 19770000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Df0e986ae5153",
+  "week": "2022-08-14",
+  "pos": 1,
+  "rank": 9,
+  "views": null,
+  "hours": 7060000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D316951f36857",
+  "week": "2022-08-07",
+  "pos": 4,
+  "rank": 10,
+  "views": null,
+  "hours": 7540000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D316951f36857",
+  "week": "2022-07-31",
+  "pos": 3,
+  "rank": 6,
+  "views": null,
+  "hours": 17630000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D316951f36857",
+  "week": "2022-07-24",
+  "pos": 2,
+  "rank": 3,
+  "views": null,
+  "hours": 31510000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D316951f36857",
+  "week": "2022-07-17",
+  "pos": 1,
+  "rank": 8,
+  "views": null,
+  "hours": 11170000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dd4aec26bc147",
+  "week": "2022-07-24",
+  "pos": 110,
+  "rank": 6,
+  "views": null,
+  "hours": 10130000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dc13991f345cd",
+  "week": "2022-07-10",
+  "pos": 27,
+  "rank": 9,
+  "views": null,
+  "hours": 7650000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dc13991f345cd",
+  "week": "2022-07-03",
+  "pos": 26,
+  "rank": 6,
+  "views": null,
+  "hours": 9870000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3aae04676714",
+  "week": "2022-06-26",
+  "pos": 12,
+  "rank": 8,
+  "views": null,
+  "hours": 9250000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3aae04676714",
+  "week": "2022-06-19",
+  "pos": 11,
+  "rank": 2,
+  "views": null,
+  "hours": 15000000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3aae04676714",
+  "week": "2022-06-12",
+  "pos": 10,
+  "rank": 5,
+  "views": null,
+  "hours": 14910000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3aae04676714",
+  "week": "2022-06-05",
+  "pos": 9,
+  "rank": 4,
+  "views": null,
+  "hours": 12910000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3aae04676714",
+  "week": "2022-05-29",
+  "pos": 8,
+  "rank": 7,
+  "views": null,
+  "hours": 12720000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3aae04676714",
+  "week": "2022-05-22",
+  "pos": 7,
+  "rank": 8,
+  "views": null,
+  "hours": 10850000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3aae04676714",
+  "week": "2022-05-15",
+  "pos": 6,
+  "rank": 6,
+  "views": null,
+  "hours": 10050000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3aae04676714",
+  "week": "2022-05-08",
+  "pos": 5,
+  "rank": 6,
+  "views": null,
+  "hours": 10370000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3aae04676714",
+  "week": "2022-05-01",
+  "pos": 4,
+  "rank": 10,
+  "views": null,
+  "hours": 9090000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "De616b1019a49",
+  "week": "2022-06-12",
+  "pos": 10,
+  "rank": 8,
+  "views": null,
+  "hours": 10050000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "De616b1019a49",
+  "week": "2022-06-05",
+  "pos": 9,
+  "rank": 3,
+  "views": null,
+  "hours": 14240000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "De616b1019a49",
+  "week": "2022-05-29",
+  "pos": 8,
+  "rank": 5,
+  "views": null,
+  "hours": 13130000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "De616b1019a49",
+  "week": "2022-05-22",
+  "pos": 7,
+  "rank": 9,
+  "views": null,
+  "hours": 9850000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D85bd46ec7be1",
+  "week": "2022-06-05",
+  "pos": 14,
+  "rank": 10,
+  "views": null,
+  "hours": 8270000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D85bd46ec7be1",
+  "week": "2022-05-29",
+  "pos": 13,
+  "rank": 10,
+  "views": null,
+  "hours": 9990000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D85bd46ec7be1",
+  "week": "2022-05-22",
+  "pos": 12,
+  "rank": 6,
+  "views": null,
+  "hours": 13220000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D85bd46ec7be1",
+  "week": "2022-05-15",
+  "pos": 11,
+  "rank": 3,
+  "views": null,
+  "hours": 20160000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D85bd46ec7be1",
+  "week": "2022-05-08",
+  "pos": 10,
+  "rank": 3,
+  "views": null,
+  "hours": 19100000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D85bd46ec7be1",
+  "week": "2022-05-01",
+  "pos": 9,
+  "rank": 3,
+  "views": null,
+  "hours": 19500000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D85bd46ec7be1",
+  "week": "2022-04-24",
+  "pos": 8,
+  "rank": 4,
+  "views": null,
+  "hours": 20380000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D85bd46ec7be1",
+  "week": "2022-04-17",
+  "pos": 7,
+  "rank": 2,
+  "views": null,
+  "hours": 24190000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D85bd46ec7be1",
+  "week": "2022-04-10",
+  "pos": 6,
+  "rank": 2,
+  "views": null,
+  "hours": 41460000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D85bd46ec7be1",
+  "week": "2022-04-03",
+  "pos": 5,
+  "rank": 1,
+  "views": null,
+  "hours": 32520000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D85bd46ec7be1",
+  "week": "2022-03-27",
+  "pos": 4,
+  "rank": 1,
+  "views": null,
+  "hours": 30940000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D85bd46ec7be1",
+  "week": "2022-03-20",
+  "pos": 3,
+  "rank": 1,
+  "views": null,
+  "hours": 23480000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D85bd46ec7be1",
+  "week": "2022-03-13",
+  "pos": 2,
+  "rank": 6,
+  "views": null,
+  "hours": 15900000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "831",
+  "week": "2022-05-29",
+  "pos": 9,
+  "rank": 9,
+  "views": null,
+  "hours": 11120000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "831",
+  "week": "2022-05-22",
+  "pos": 8,
+  "rank": 7,
+  "views": null,
+  "hours": 11990000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "831",
+  "week": "2022-05-15",
+  "pos": 7,
+  "rank": 9,
+  "views": null,
+  "hours": 9690000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dc58f2c6b16b0",
+  "week": "2022-05-15",
+  "pos": 2,
+  "rank": 4,
+  "views": null,
+  "hours": 16930000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "Dc58f2c6b16b0",
+  "week": "2022-05-08",
+  "pos": 1,
+  "rank": 8,
+  "views": null,
+  "hours": 9640000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3977d31f8b50",
+  "week": "2022-05-01",
+  "pos": 12,
+  "rank": 9,
+  "views": null,
+  "hours": 9580000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3977d31f8b50",
+  "week": "2022-04-24",
+  "pos": 11,
+  "rank": 7,
+  "views": null,
+  "hours": 11340000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3977d31f8b50",
+  "week": "2022-04-17",
+  "pos": 10,
+  "rank": 3,
+  "views": null,
+  "hours": 14080000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3977d31f8b50",
+  "week": "2022-04-10",
+  "pos": 9,
+  "rank": 3,
+  "views": null,
+  "hours": 22530000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3977d31f8b50",
+  "week": "2022-04-03",
+  "pos": 8,
+  "rank": 2,
+  "views": null,
+  "hours": 26210000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3977d31f8b50",
+  "week": "2022-03-27",
+  "pos": 7,
+  "rank": 2,
+  "views": null,
+  "hours": 24150000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3977d31f8b50",
+  "week": "2022-03-20",
+  "pos": 6,
+  "rank": 2,
+  "views": null,
+  "hours": 21040000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3977d31f8b50",
+  "week": "2022-03-13",
+  "pos": 5,
+  "rank": 5,
+  "views": null,
+  "hours": 17110000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3977d31f8b50",
+  "week": "2022-03-06",
+  "pos": 4,
+  "rank": 5,
+  "views": null,
+  "hours": 13720000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D3977d31f8b50",
+  "week": "2022-02-27",
+  "pos": 3,
+  "rank": 7,
+  "views": null,
+  "hours": 11850000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D849e680c4f50",
+  "week": "2022-04-17",
+  "pos": 10,
+  "rank": 10,
+  "views": null,
+  "hours": 9410000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D849e680c4f50",
+  "week": "2022-04-10",
+  "pos": 9,
+  "rank": 4,
+  "views": null,
+  "hours": 14830000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D849e680c4f50",
+  "week": "2022-04-03",
+  "pos": 8,
+  "rank": 4,
+  "views": null,
+  "hours": 15020000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D849e680c4f50",
+  "week": "2022-03-27",
+  "pos": 7,
+  "rank": 4,
+  "views": null,
+  "hours": 14480000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D849e680c4f50",
+  "week": "2022-03-20",
+  "pos": 6,
+  "rank": 6,
+  "views": null,
+  "hours": 13050000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D849e680c4f50",
+  "week": "2022-03-13",
+  "pos": 5,
+  "rank": 8,
+  "views": null,
+  "hours": 12250000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D849e680c4f50",
+  "week": "2022-03-06",
+  "pos": 4,
+  "rank": 7,
+  "views": null,
+  "hours": 10790000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D849e680c4f50",
+  "week": "2022-02-27",
+  "pos": 3,
+  "rank": 9,
+  "views": null,
+  "hours": 11020000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5bc35a5c103e",
+  "week": "2022-04-10",
+  "pos": 8,
+  "rank": 7,
+  "views": null,
+  "hours": 9040000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5bc35a5c103e",
+  "week": "2022-04-03",
+  "pos": 7,
+  "rank": 5,
+  "views": null,
+  "hours": 13510000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5bc35a5c103e",
+  "week": "2022-03-27",
+  "pos": 6,
+  "rank": 9,
+  "views": null,
+  "hours": 10430000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5bc35a5c103e",
+  "week": "2022-03-20",
+  "pos": 5,
+  "rank": 10,
+  "views": null,
+  "hours": 9180000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D5bc35a5c103e",
+  "week": "2022-03-06",
+  "pos": 3,
+  "rank": 9,
+  "views": null,
+  "hours": 10490000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "17",
+  "week": "2022-04-10",
+  "pos": 11,
+  "rank": 8,
+  "views": null,
+  "hours": 8130000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "17",
+  "week": "2022-04-03",
+  "pos": 10,
+  "rank": 7,
+  "views": null,
+  "hours": 9430000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "17",
+  "week": "2022-03-27",
+  "pos": 9,
+  "rank": 7,
+  "views": null,
+  "hours": 11380000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "17",
+  "week": "2022-03-20",
+  "pos": 8,
+  "rank": 5,
+  "views": null,
+  "hours": 13820000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "17",
+  "week": "2022-03-13",
+  "pos": 7,
+  "rank": 4,
+  "views": null,
+  "hours": 17480000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "17",
+  "week": "2022-03-06",
+  "pos": 6,
+  "rank": 3,
+  "views": null,
+  "hours": 24020000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "17",
+  "week": "2022-02-27",
+  "pos": 5,
+  "rank": 1,
+  "views": null,
+  "hours": 38860000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "17",
+  "week": "2022-02-20",
+  "pos": 4,
+  "rank": 1,
+  "views": null,
+  "hours": 62130000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "17",
+  "week": "2022-02-13",
+  "pos": 3,
+  "rank": 1,
+  "views": null,
+  "hours": 113240000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "17",
+  "week": "2022-02-06",
+  "pos": 2,
+  "rank": 1,
+  "views": null,
+  "hours": 236230000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "17",
+  "week": "2022-01-30",
+  "pos": 1,
+  "rank": 1,
+  "views": null,
+  "hours": 124790000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "13",
+  "week": "2021-12-12",
+  "pos": 4,
+  "rank": 9,
+  "views": null,
+  "hours": 9470000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "13",
+  "week": "2021-12-05",
+  "pos": 3,
+  "rank": 3,
+  "views": null,
+  "hours": 22380000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "13",
+  "week": "2021-11-28",
+  "pos": 2,
+  "rank": 2,
+  "views": null,
+  "hours": 67520000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "13",
+  "week": "2021-11-21",
+  "pos": 1,
+  "rank": 1,
+  "views": null,
+  "hours": 43480000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "823",
+  "week": "2021-10-17",
+  "pos": 18,
+  "rank": 9,
+  "views": null,
+  "hours": 10080000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "823",
+  "week": "2021-10-10",
+  "pos": 17,
+  "rank": 10,
+  "views": null,
+  "hours": 8570000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "823",
+  "week": "2021-08-22",
+  "pos": 10,
+  "rank": 8,
+  "views": null,
+  "hours": 9030000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "823",
+  "week": "2021-08-08",
+  "pos": 8,
+  "rank": 9,
+  "views": null,
+  "hours": 7960000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "823",
+  "week": "2021-08-01",
+  "pos": 7,
+  "rank": 8,
+  "views": null,
+  "hours": 7710000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "823",
+  "week": "2021-07-25",
+  "pos": 6,
+  "rank": 9,
+  "views": null,
+  "hours": 7880000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "823",
+  "week": "2021-07-18",
+  "pos": 5,
+  "rank": 9,
+  "views": null,
+  "hours": 8130000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D0512b0ef4982",
+  "week": "2021-09-05",
+  "pos": 2,
+  "rank": 3,
+  "views": null,
+  "hours": 19170000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ },
+ {
+  "id": "D0512b0ef4982",
+  "week": "2021-08-29",
+  "pos": 1,
+  "rank": 7,
+  "views": null,
+  "hours": 8430000,
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
+ }
+]

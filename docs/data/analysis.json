@@ -1,0 +1,332 @@
+{
+ "screening": {
+  "pairs": {
+   "limited": {
+    "n": 30,
+    "a": 29,
+    "b": 24,
+    "usable": 29,
+    "before_a": 18,
+    "before_b": 7,
+    "a_only": 12,
+    "b_only": 1
+   },
+   "same_origin": {
+    "n": 7,
+    "a": 7,
+    "b": 5,
+    "usable": 6,
+    "before_a": 3,
+    "before_b": 0,
+    "a_only": 3,
+    "b_only": 0
+   },
+   "unique": {
+    "n": 29,
+    "a": 28,
+    "b": 24,
+    "usable": 28,
+    "before_a": 17,
+    "before_b": 7,
+    "a_only": 11,
+    "b_only": 1
+   },
+   "unique_length": {
+    "n": 28,
+    "a": 90.0,
+    "b": 71.5,
+    "diff": 31.5,
+    "longer": 17,
+    "short_a": 15,
+    "short_b": 17,
+    "ties": 0
+   },
+   "thresholds": [
+    {
+     "minimum": 10,
+     "n": 28,
+     "a": 76.5,
+     "b": 79.0,
+     "diff": -3.5,
+     "longer": 14,
+     "short_a": 16,
+     "short_b": 16,
+     "ties": 0
+    },
+    {
+     "minimum": 20,
+     "n": 27,
+     "a": 76,
+     "b": 84,
+     "diff": -8,
+     "longer": 13,
+     "short_a": 15,
+     "short_b": 15,
+     "ties": 0
+    },
+    {
+     "minimum": 30,
+     "n": 24,
+     "a": 99.5,
+     "b": 102.0,
+     "diff": -8.5,
+     "longer": 11,
+     "short_a": 12,
+     "short_b": 12,
+     "ties": 0
+    },
+    {
+     "minimum": 50,
+     "n": 20,
+     "a": 117.0,
+     "b": 106.5,
+     "diff": -3.5,
+     "longer": 10,
+     "short_a": 9,
+     "short_b": 9,
+     "ties": 0
+    }
+   ],
+   "eight_pairs": 6,
+   "all_eight": true,
+   "regular": {
+    "n": 27,
+    "a": 26,
+    "b": 23,
+    "usable": 26,
+    "before_a": 18,
+    "before_b": 5,
+    "a_only": 13,
+    "b_only": 0
+   },
+   "regular_length": {
+    "n": 27,
+    "a": 76,
+    "b": 84,
+    "diff": -8,
+    "longer": 13,
+    "short_a": 15,
+    "short_b": 15,
+    "ties": 0
+   },
+   "all": {
+    "n": 35,
+    "a": 34,
+    "b": 29,
+    "usable": 34,
+    "before_a": 23,
+    "before_b": 11,
+    "a_only": 13,
+    "b_only": 1
+   },
+   "solo": {
+    "n": 26,
+    "a": 25,
+    "b": 21,
+    "usable": 26,
+    "before_a": 17,
+    "before_b": 7,
+    "a_only": 11,
+    "b_only": 1
+   },
+   "strict": {
+    "n": 26,
+    "a": 25,
+    "b": 21,
+    "usable": 26,
+    "before_a": 19,
+    "before_b": 8,
+    "a_only": 11,
+    "b_only": 0
+   },
+   "close": {
+    "n": 32,
+    "a": 31,
+    "b": 27,
+    "usable": 31,
+    "before_a": 21,
+    "before_b": 10,
+    "a_only": 12,
+    "b_only": 1
+   },
+   "gap": 5,
+   "length": {
+    "n": 34,
+    "a": 90.0,
+    "b": 67.0,
+    "diff": 31.5,
+    "longer": 20,
+    "short_a": 18,
+    "short_b": 22,
+    "ties": 0
+   },
+   "solo_length": {
+    "n": 25,
+    "a": 93,
+    "b": 61,
+    "diff": 30,
+    "longer": 15,
+    "short_a": 13,
+    "short_b": 15,
+    "ties": 0
+   },
+   "same_genre": {
+    "n": 6,
+    "a": 79.5,
+    "b": 114.5,
+    "diff": -38.5,
+    "longer": 1,
+    "short_a": 4,
+    "short_b": 1,
+    "ties": 0
+   },
+   "genres": [
+    {
+     "name": "개그",
+     "a": 4,
+     "b": 3
+    },
+    {
+     "name": "드라마",
+     "a": 7,
+     "b": 6
+    },
+    {
+     "name": "로맨스",
+     "a": 15,
+     "b": 8
+    },
+    {
+     "name": "무협/사극",
+     "a": 0,
+     "b": 1
+    },
+    {
+     "name": "스릴러",
+     "a": 6,
+     "b": 4
+    },
+    {
+     "name": "액션",
+     "a": 3,
+     "b": 2
+    },
+    {
+     "name": "일상",
+     "a": 0,
+     "b": 6
+    },
+    {
+     "name": "판타지",
+     "a": 0,
+     "b": 5
+    }
+   ],
+   "genre_n": 35,
+   "same_n": 7,
+   "timing": {
+    "n": 48,
+    "thresholds": [
+     {
+      "days": 1,
+      "count": 40
+     },
+     {
+      "days": 365,
+      "count": 35
+     },
+     {
+      "days": 1095,
+      "count": 30
+     },
+     {
+      "days": 1825,
+      "count": 23
+     }
+    ]
+   },
+   "solo_timing": {
+    "n": 38,
+    "thresholds": [
+     {
+      "days": 1,
+      "count": 22
+     },
+     {
+      "days": 365,
+      "count": 21
+     },
+     {
+      "days": 1095,
+      "count": 18
+     },
+     {
+      "days": 1825,
+      "count": 15
+     }
+    ]
+   },
+   "strict_timing": {
+    "n": 24,
+    "thresholds": [
+     {
+      "days": 1,
+      "count": 16
+     },
+     {
+      "days": 365,
+      "count": 15
+     },
+     {
+      "days": 1095,
+      "count": 14
+     },
+     {
+      "days": 1825,
+      "count": 12
+     }
+    ]
+   }
+  },
+  "catalog": {
+   "n": 2262,
+   "multiple": 1524,
+   "four_plus": 821,
+   "solo": 1637
+  },
+  "screened": {
+   "n": 48,
+   "multiple": 45,
+   "four_plus": 27,
+   "solo": 38
+  },
+  "solo_catalog": {
+   "n": 1637,
+   "multiple": 1098,
+   "four_plus": 567,
+   "solo": 1637
+  },
+  "solo_screened": {
+   "n": 38,
+   "multiple": 35,
+   "four_plus": 20,
+   "solo": 38
+  },
+  "prior": 40,
+  "prior_year": 35,
+  "dated": 32,
+  "prior_dated": 29,
+  "first_seasons": 69,
+  "length_known": 49,
+  "short": 22
+ },
+ "cutoff": "2026-12-06",
+ "updated": "2026-12-13",
+ "verified": 77,
+ "candidates": 318,
+ "history": 197,
+ "naver": 2700,
+ "recent": 580,
+ "published": 375,
+ "status": "PROVISIONAL"
+}

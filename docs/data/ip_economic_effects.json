@@ -1,0 +1,35 @@
+[
+ {
+  "id": "17",
+  "metric": "국내 주간 조회수",
+  "multiple": 80,
+  "unit": "약 배",
+  "before": "과거 기준 기간 미공개",
+  "after": "공개 후 약 2주 주간 평균",
+  "status": "PROVISIONAL",
+  "published": "2022-02-09",
+  "source": "https://www.webtoonscorp.com/ko/mediaDetail?seq=518"
+ },
+ {
+  "id": "17",
+  "metric": "국내 주간 거래액",
+  "multiple": 59,
+  "unit": "배",
+  "before": "과거 기준 기간 미공개",
+  "after": "공개 후, 구체적 산식 미공개",
+  "status": "PROVISIONAL",
+  "published": "2022-02-09",
+  "source": "https://www.webtoonscorp.com/ko/mediaDetail?seq=518"
+ },
+ {
+  "id": "17",
+  "metric": "영어 서비스 주간 조회수",
+  "multiple": 21,
+  "unit": "배",
+  "before": "미공개",
+  "after": "공개 후, 정확한 기간 미공개",
+  "status": "PROVISIONAL",
+  "published": "2022-02-09",
+  "source": "https://www.webtoonscorp.com/ko/mediaDetail?seq=518"
+ }
+]
