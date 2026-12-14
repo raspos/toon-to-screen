@@ -322,13 +322,13 @@
  },
  "cutoff": "2026-12-06",
  "updated": "2026-12-14",
- "verified": 77,
+ "verified": 156,
  "candidates": 318,
  "history": 197,
  "naver": 2700,
- "recent": 580,
- "published": 391,
+ "recent": 582,
+ "published": 405,
  "status": "PROVISIONAL",
- "shared_ip": 49,
- "archive_total": 126
+ "shared_ip": 53,
+ "archive_total": 209
 }

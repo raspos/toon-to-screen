@@ -180,7 +180,7 @@ function detail(r) {
       "원작 구분": originLabel(r),
       "같은 IP 웹툰": r.webtoon_title,
       "웹툰 플랫폼": r.webtoon_platform,
-      "웹툰 공개": r.webtoon_by,
+      "웹툰 공개 확인": r.webtoon_by,
       "드라마 첫 공개": r.release + (r.release_date_status === "VERIFIED" ? "" : " · " + mark({status:r.release_date_status})),
       "공개 순서": r.ip_relation === "SAME_IP"
         ? (r.webtoon_by === r.release ? "같은 날 공개" : "웹툰 먼저 공개")
@@ -191,6 +191,7 @@ function detail(r) {
       원작: r.original,
       작가: r.author,
       "원작 플랫폼": r.platform,
+      "웹툰 공개 확인": r.webtoon_by,
     }),
     "등록 회차": r.count,
     "연재 기간": r.serialPeriod,
@@ -221,6 +222,7 @@ function detail(r) {
     .filter(([, v]) => v)
     .map(([k, v]) => "<dt>" + k + "</dt><dd>" + esc(v) + "</dd>")
     .join("")}</dl>
+${r.webtoon_by ? "<small>웹툰 공개 확인은 해당 시점까지 연재 사실이 확인됐다는 뜻입니다. 첫 연재일과 다를 수 있습니다.</small>" : ""}
 ${!related && r.start ? "<small>네이버에 현재 표시되는 날짜입니다. 최초 연재 이력과 다를 수 있습니다.</small>" : ""}
 ${
   r.weekly
@@ -258,7 +260,7 @@ function archive() {
     intro(
       "Archive",
       "드라마 아카이브",
-      `웹툰 원작 ${verified.length}편(→)과 같은 IP의 웹툰이 먼저 나온 드라마 ${shared.length}편(↔)을 모았습니다.`,
+      `웹툰 원작 ${verified.length}편(→)과 첫 공개일까지 같은 IP의 웹툰이 나온 드라마 ${shared.length}편(↔)을 모았습니다.`,
     ) +
     filters(
       `<label>제목 · 작가<input type="search" name="q" placeholder="작품 검색" value="${esc(val("q"))}"></label>` +
@@ -287,7 +289,7 @@ function archive() {
     const q = searchKey(val("q"));
     const data = archiveScopes[scope].filter(
       (r) =>
-        (!q || [r.title, r.author, r.original, r.english, r.cast, r.webtoon_title, r.source_author, r.search_alias]
+        (!q || [r.title, r.drama, r.author, r.original, r.english, r.cast, r.webtoon_title, r.source_type, r.source_author, r.search_alias]
           .some((value) => searchKey(value).includes(q))) &&
         (!val("platform") || platformOf(r) === val("platform")) &&
         ["day", "genre", "format"].every(
@@ -354,7 +356,7 @@ function explore() {
       dna ? "Webtoon DNA" : "IP ranking",
       tabs[page],
       dna
-        ? "웹툰이 원작으로 확인된 드라마만 대상으로 작가 이력과 연재 분량을 살펴봤습니다."
+        ? `작가 이력과 연재 분량은 2026년 12월 13일에 선정한 네이버웹툰 ${research.pairs.all.n}쌍을 비교했습니다. 장르와 등록 회차는 현재 아카이브의 첫 시즌 기준입니다.`
         : "웹툰 원작으로 확인된 첫 시즌 기준입니다. 같은 IP의 웹툰이 있는 작품은 아카이브에서 따로 볼 수 있습니다.",
     ) +
     tab +
@@ -417,12 +419,12 @@ function method() {
   main.innerHTML = `<article>${intro("Methodology", "조사 방법과 출처", report.updated + " 기준 · 조사본")}
 <p>2006년 이후 국내 실사 드라마와 웹툰의 관계를 조사합니다. 한국영상자료원 시리즈 정보 33,203행, 방송 편성표, 제작사·플랫폼 자료와 보도를 대조했습니다. 조사 편수는 전체 시장 규모를 뜻하지 않습니다.</p>
 <h2>아카이브에 포함한 작품</h2>
-<p><a class="link" href="#archive?scope=웹툰%20원작">웹툰 원작 ${verified.length}편 →</a> 웹툰이 원작으로 확인된 드라마입니다. 작가 이력과 연재 분량, 평균 영상화 기간, IP 순위는 이 범위에서 분석합니다.</p>
+<p><a class="link" href="#archive?scope=웹툰%20원작">웹툰 원작 ${verified.length}편 →</a> 웹툰이 원작으로 확인된 드라마입니다. 후속 시즌은 따로 세고, 여러 시즌에서 공유하는 원작 웹툰은 한 편으로 셉니다.</p>
 <p><a class="link" href="#archive?scope=같은%20IP">같은 IP ${shared.length}편 ↔</a> 소설·만화·극본 등 같은 원작이나 이야기에서 출발한 웹툰이 드라마의 첫 공개일까지 나온 경우입니다. 드라마 기획에서 파생된 웹툰과 동시 기획작도 포함합니다. 작은 글씨로 원작 유형과 원작자를 표시합니다.</p>
-<p>제작 발표일 대신 드라마의 첫 방송일 또는 최초 서비스일을 기준으로 삼았습니다. 이후에 나온 웹툰이나 같은 제목만으로 관계를 판단하기 어려운 작품은 기본 목록에서 뺐습니다. 연재 연도나 월만 알 때는 그 기간 안에 웹툰이 이미 공개됐다고 판단할 수 있는 경우만 포함합니다. 작품을 누르면 두 공개 시점과 출처를 볼 수 있습니다.</p>
+<p>드라마의 첫 방송일과 온라인 공개일 중 빠른 날을 기준으로 삼았습니다. 같은 날 나온 웹툰도 포함합니다. 뒤늦게 나온 웹툰과 제목만 같은 작품은 기본 목록에서 뺐습니다. ‘웹툰 공개 확인’은 출처로 연재 사실을 확인할 수 있는 시점입니다. 연도나 월만 알 때는 그 기간의 마지막 날까지 드라마가 공개되지 않았거나 그날 처음 공개된 경우에만 포함합니다.</p>
 <h2>검증과 결측</h2><p>웹툰 원작 집계에는 공개 여부와 원작 관계가 모두 VERIFIED인 작품을 사용합니다. 같은 IP 작품은 웹툰 공개 시점과 작품 관계를 별도로 대조해 집계합니다. 작품·시즌 파일의 ip_relation 값이 SAME_IP이면 기본 목록에 포함하며, LATER_WEBTOON은 드라마보다 늦게 연재된 작품입니다. 최초 공개일의 검증 상태는 별도입니다. 장르는 편집 분류입니다. 영문명은 검색용 병기입니다. PROVISIONAL은 추가 확인이 필요한 자료, UNVERIFIED는 조사 후보입니다. 영화와 애니메이션은 제외합니다.</p>
 <p>역사 아카이브 후보 ${report.history}건을 검토했습니다. 2022년 이후 조사 ${report.recent}편 중 ${report.published}편의 공개를 확인했습니다. 미확인작은 창작으로 간주하지 않습니다. 네이버 표본 ${num(report.naver)}건은 기존 완결 목록 1~60페이지 기준입니다. 별점과 관심 수는 수집 시점 값입니다.</p>
-<h2>작가 이력 조사</h2><p>2026년 12월 12일 네이버웹툰 완결 목록 1~60페이지 ${num(report.naver)}편에서 웹소설 원작자 표기가 있는 ${num(report.naver-research.catalog.n)}편을 제외했습니다. 나머지 ${num(research.catalog.n)}편과 실제 공개가 확인된 웹툰을 작품 ID로 연결했습니다. 여러 시즌은 원작 한 편으로, 서로 다른 원작은 각각 셉니다. 연결되지 않은 작품은 영상화 미확인으로 남겼습니다.</p><p>글·그림 작가 ID가 겹치는 별도 작품을 찾고, 확인작에는 네이버의 첫 등록일과 드라마 공개일을 대조했습니다. 앞선 기록을 하나 찾으면 추가 검색을 멈췄으므로 1년 이상 앞선 건수도 하한입니다. 목록의 노출 순서, 원작 표기 누락, 활동 기간, 같은 작가의 반복 등장에 따른 편향이 있습니다.</p>
+<h2>작가 이력 조사</h2><p>작가 이력 및 연재 분량 분석은 2026년 12월 13일 조사 당시의 표본을 유지합니다. 이후 아카이브에 추가한 작품은 이 분석에 포함되지 않습니다.</p><p>2026년 12월 12일 네이버웹툰 완결 목록 1~60페이지 ${num(report.naver)}편에서 웹소설 원작자 표기가 있는 ${num(report.naver-research.catalog.n)}편을 제외했습니다. 나머지 ${num(research.catalog.n)}편과 실제 공개가 확인된 웹툰을 작품 ID로 연결했습니다. 여러 시즌은 원작 한 편으로, 서로 다른 원작은 각각 셉니다. 연결되지 않은 작품은 영상화 미확인으로 남겼습니다.</p><p>글·그림 작가 ID가 겹치는 별도 작품을 찾고, 확인작에는 네이버의 첫 등록일과 드라마 공개일을 대조했습니다. 앞선 기록을 하나 찾으면 추가 검색을 멈췄으므로 1년 이상 앞선 건수도 하한입니다. 목록의 노출 순서, 원작 표기 누락, 활동 기간, 같은 작가의 반복 등장에 따른 편향이 있습니다.</p>
 <h2>비교 작품 선정</h2><p>확인작 중 현재 첫 회 등록일이 드라마 공개일보다 365일 이상 앞선 원작만 골랐습니다. 작가 수가 같고 작가 ID가 겹치지 않는 미확인작 중 작품 번호 차이가 작은 순으로 최대 네 편을 확인했습니다. 첫 회 등록일 차이가 365일 이내인 첫 작품을 한 번씩만 사용했습니다. 작품 번호는 조회 순서를 정할 때만 썼습니다. 연재 기간과 장르는 일치 조건에 포함하지 않았습니다.</p><p>두 그룹 모두 해당 원작이 등록되기 전 다른 등록작이 있는지 확인했습니다. 날짜 누락으로 판단이 어려운 쌍은 이력 집계에서만 제외했습니다. 기록이 없다는 것은 이 목록에서 더 이른 등록작을 찾지 못했다는 뜻입니다. 첫 회는 현재 공개 목록의 1번 회차 기준이며 실제 데뷔일과 다를 수 있습니다. 드라마화 미확인작에도 영상화 사례가 섞일 수 있습니다.</p>
 <p>작가 수는 글·그림에 등록된 고유 ID 수입니다. 단체 계정이 하나로 잡힐 수 있습니다. 재등록·관련작 등 제외 행에서는 첫 등록일 해석에 주의가 필요한 살인자o난감·쌉니다 천리마마트·타인은 지옥이다, 후속·공동 원작인 지옥2·파이게임과 단체 계정 ‘네이버웹툰 작가’가 참여한 쌍을 뺐습니다. 공개 전 이력과 원작 등록 전 이력은 분모와 기준일이 다릅니다.</p>
 <h2>작품별 시청 기록</h2><p>넷플릭스 글로벌 주간 자료는 ${report.cutoff} 종료 주까지 반영했습니다. 차트에 없는 주의 시청수는 0으로 처리하지 않습니다. TV 전국 회차표는 가구 기준 확인 전의 잠정 자료입니다.</p>

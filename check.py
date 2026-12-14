@@ -21,6 +21,28 @@ def check():
     assert rows and all(r['sources'] for r in rows)
     assert len(rows)==len({(r['drama'],r['season']) for r in rows})
     assert len(rows) == len({r['id'] for r in rows})
+    assert analysis['recent'] == sum(r['day'] >= '2022' for r in rows)
+    assert analysis['published'] == sum(r['day'] >= '2022' and r['release_status'] == 'VERIFIED' for r in rows)
+    webtoons = {w['id']: w for w in load('webtoons')}
+    adaptations = load('adaptation_links')
+    pairs = {(v['season_id'], v['webtoon_id']) for v in adaptations}
+    assert len(pairs) == len(adaptations)
+    linked = {(v['season_id'], v['webtoon_id']) for v in adaptations if v['status'] == 'VERIFIED'}
+    release_events = {v['id']: v for v in load('adaptation_events') if v['event'] == 'release'}
+    series = [(d['title'], key) for d in load('dramas') for key in d['seasons']]
+    assert len(series) == len(rows) and set(series) == {(r['drama'], r['id']) for r in rows}
+    for r in rows:
+        if r['type'] != '웹툰' or r['status'] != 'VERIFIED':
+            continue
+        assert r['ips'] and not r.get('ip_relation'), r['title']
+        for ip in r['ips']:
+            assert (r['id'], ip) in linked and webtoons[ip]['adaptation'] == 'VERIFIED', r['title']
+        if r.get('webtoon_by'):
+            assert latest_date(r['webtoon_by']) <= date.fromisoformat(r['release']), r['title']
+            assert all(r[k] for k in ('original','author','platform','note')), r['title']
+            assert r['release_status'] == r['origin_status'] == 'VERIFIED', r['title']
+            assert release_events[r['id']]['date'] == r['release'], r['title']
+            assert len(set(r['sources'])) >= 2, r['title']
     reviews = load('shared_ip')
     links = {r['season_id']: r for r in reviews}
     assert len(links) == len(reviews)

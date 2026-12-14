@@ -23,11 +23,14 @@
  },
  {
   "id": "D337d340888dc",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Manager Kim by Jeong Jong-taek Toy · Webtoon | 네이버 등록 김부장 / 박만사, 남자의 이야기 / 정종택",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "SBS 드라마의 원작은 〈외모지상주의〉와 세계관을 공유하는 액션 웹툰 〈김부장〉이다.",
   "sources": [
+   "https://www.yna.co.kr/amp/view/AKR20260522031200005",
+   "https://m.comic.naver.com/webtoon/list?titleId=783053",
+   "https://www.webtoonguide.com/ko/db/content-info/407868",
    "https://en.wikipedia.org/wiki/Agent_Kim_Reactivated",
    "https://ko.wikipedia.org/wiki/2026년_대한민국의_텔레비전_드라마_목록",
    "https://assets.ctfassets.net/4cd45et68cgf/40WGcHJa9vRua31kU6Gbz5/43b15c7fbd6924392fc80e885839e39f/Netflix-s_What_We_Watched_Report_2026Jan-Jun__1_.xlsx",
@@ -35,7 +38,7 @@
    "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
@@ -68,30 +71,36 @@
  },
  {
   "id": "D15e1f1bbf236",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Amanza by Kim Bo-tong · webtoon | Kim Ji-soo-X to Star in Kakao M Original Webtoon Drama 'Amanza' ",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "김보통의 웹툰은 2013년 올레마켓 웹툰에서 연재를 시작했다. 카카오TV가 드라마로 제작했다.",
   "sources": [
+   "https://www.webtoonguide.com/ko/board/news-column/14685",
+   "https://news.nate.com/view/20201030n13849",
+   "https://www.hankyung.com/article/202010287548H",
    "https://en.wikipedia.org/wiki/Amanza",
    "https://www.hancinema.net/ji-soo-to-star-in-kakao-m-original-webtoon-drama-amanza-135123.html"
   ],
-  "release_status": "PROVISIONAL",
+  "release_status": "VERIFIED",
   "origin_status": "VERIFIED",
-  "release_date_status": "PROVISIONAL"
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D780d0cf4aeeb",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Buam-dong Boksuja Social Club by Sajatokki · South Korean television / webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "2014년부터 다음에 연재된 「부암동 복수자 소셜클럽」을 tvN 드라마로 각색했다.",
   "sources": [
+   "https://www.komacon.kr/komacon_m/news/view.asp?b_code=18&b_sq=22637&nowPage=73&s_cate=&s_fld=&s_txt=",
+   "https://www.kmas.or.kr/webzine/review/2798",
+   "https://tvn.cjenm.com/ko/tvnavengersclub/",
    "https://en.wikipedia.org/wiki/Avengers_Social_Club"
   ],
-  "release_status": "PROVISIONAL",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "Dd4aec26bc147",
@@ -111,19 +120,22 @@
  },
  {
   "id": "D291a77d774d1",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Man and Woman by Hyeono · South Korean television / webtoon | 네이버 등록 남과 여 / 혀노",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "혀노의 네이버웹툰 〈남과 여〉를 채널A에서 〈남과여〉로 방송했다.",
   "sources": [
+   "https://ichannela.com/program/clip/000000381359.do",
+   "https://www.edaily.co.kr/News/Read?mediaCodeNo=258&newsId=01210326635808344",
+   "https://www.donga.com/news/Culture/article/all/20231220/122701996/1",
+   "https://comic.naver.com/webtoon/list?titleId=632341",
    "https://en.wikipedia.org/wiki/Between_Him_and_Her",
    "https://ko.wikipedia.org/wiki/2023년_대한민국의_텔레비전_드라마_목록",
-   "https://assets.ctfassets.net/4cd45et68cgf/inuAnzotdsAEgbInGLzH5/1be323ba419b2af3a96bffa29acc31a3/What_We_Watched_A_Netflix_Engagement_Report_2023Jul-Dec.xlsx",
-   "https://comic.naver.com/webtoon/list?titleId=632341"
+   "https://assets.ctfassets.net/4cd45et68cgf/inuAnzotdsAEgbInGLzH5/1be323ba419b2af3a96bffa29acc31a3/What_We_Watched_A_Netflix_Engagement_Report_2023Jul-Dec.xlsx"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D2fcf3ad100cd",
@@ -232,11 +244,15 @@
  },
  {
   "id": "6",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Cashero by Team Befar · South Korean television / webtoon | 웹툰 후보, 원작 공식 근거 추가 확인 필요",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "넷플릭스 시리즈의 원작은 2015년 다음웹툰에서 연재를 시작한 팀비파의 동명 웹툰이다.",
   "sources": [
+   "https://www.yna.co.kr/view/AKR20240418102700005",
+   "https://www.youtube.com/watch?v=1XHOyT8scZo",
+   "https://www.kmas.or.kr/archive/writrList/detail/0000011467",
+   "https://www.webtoonguide.com/ko/db/content-info/453497",
    "https://about.netflix.com/en/news/cashero-main-trailer",
    "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv",
    "https://en.wikipedia.org/wiki/Cashero",
@@ -245,7 +261,7 @@
    "https://assets.ctfassets.net/4cd45et68cgf/40WGcHJa9vRua31kU6Gbz5/43b15c7fbd6924392fc80e885839e39f/Netflix-s_What_We_Watched_Report_2026Jan-Jun__1_.xlsx"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
@@ -291,17 +307,19 @@
  },
  {
   "id": "Db874dc6cddc8",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Clean with Passion for Now by Aengo ( 앵고 ) · South Korean television / webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "앵고가 2013년 4월부터 카카오페이지에 연재한 웹툰을 JTBC가 드라마로 제작했다.",
   "sources": [
+   "https://www.webtoonguide.com/en/board/news-column/7465",
+   "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0500&key=20181105.99099001617",
    "https://en.wikipedia.org/wiki/Clean_with_Passion_for_Now",
    "https://assets.ctfassets.net/4cd45et68cgf/inuAnzotdsAEgbInGLzH5/1be323ba419b2af3a96bffa29acc31a3/What_We_Watched_A_Netflix_Engagement_Report_2023Jul-Dec.xlsx"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D2b56455fcad2",
@@ -382,33 +400,40 @@
  },
  {
   "id": "D5c8676b58004",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Deal by Woonam 20 · South Korean streaming / webtoon | 네이버 등록 거래 / 우남20",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "우남20의 동명 네이버웹툰을 바탕으로 제작한 웨이브 오리지널 시리즈다.",
   "sources": [
+   "https://www.yna.co.kr/view/AKR20221028036500005?input=1195m",
+   "https://www.kmas.or.kr/archive/bundle/2021001605",
+   "https://jakga.app/media/86639102-dad6-47fe-bfa8-b19b0b1a208b",
+   "https://www.youtube.com/watch?v=pSL7-3fEd4s",
+   "https://series.naver.com/comic/detail.series?productNo=6079956",
+   "https://comic.naver.com/webtoon/list?titleId=764022",
    "https://en.wikipedia.org/wiki/The_Deal_(TV_series)",
-   "https://www.data.go.kr/data/15160898/fileData.do",
-   "https://comic.naver.com/webtoon/list?titleId=764022"
+   "https://www.data.go.kr/data/15160898/fileData.do"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
   "id": "D232ea7706468",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Dear X by Vanziun · Webtoon | 네이버 등록 친애하는 X / 반지운",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "티빙 시리즈의 원작은 반지운이 2019년 7월 프롤로그를 공개한 동명 웹툰이다.",
   "sources": [
+   "https://www.yna.co.kr/amp/view/AKR20251113155200005",
+   "https://m.comic.naver.com/webtoon/list?titleId=730204",
    "https://en.wikipedia.org/wiki/Dear_X_(TV_series)",
    "https://www.data.go.kr/data/15160898/fileData.do",
    "https://www.tving.com/contents/P001776344",
    "https://comic.naver.com/webtoon/list?titleId=730204"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
@@ -432,24 +457,30 @@
  },
  {
   "id": "Dd3e192078157",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Would You Like To Have Dinner Together? by Park Si-in · South Korean television / webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "박시인의 동명 웹툰을 MBC 월화드라마로 각색했다.",
   "sources": [
+   "https://slownews.kr/35730",
+   "https://www.yna.co.kr/view/AKR20200206058400005",
+   "https://enews.imbc.com/News/RetrieveNewsInfo/284025",
    "https://en.wikipedia.org/wiki/Dinner_Mate"
   ],
-  "release_status": "PROVISIONAL",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D6e88b282f9a1",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Sacred Divorce by Kang Tae-kyung · South Korean television / webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "강태경의 원작은 2019년부터 연재됐다. 드라마 방영을 앞두고 웹툰이 다시 공개됐다.",
   "sources": [
+   "https://tv.jtbc.co.kr/trailer/pr10011558/pm10066454/vo10665788/view",
+   "https://www.mk.co.kr/news/hot-issues/10658585",
+   "https://www.kmas.or.kr/archive/comics/2023004240",
    "https://en.wikipedia.org/wiki/Divorce_Attorney_Shin",
    "https://ko.wikipedia.org/wiki/2023년_대한민국의_텔레비전_드라마_목록",
    "https://assets.ctfassets.net/4cd45et68cgf/1HyknFM84ISQpeua6TjM7A/97a0a393098937a8f29c9d29c48dbfa8/What_We_Watched_A_Netflix_Engagement_Report_2023Jan-Jun.xlsx",
@@ -462,37 +493,42 @@
    "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
   "id": "D373150070162",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Dr. Brain by Hongjacga · South Korean television / webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "홍작가의 동명 웹툰을 바탕으로 제작한 애플 TV+ 한국어 시리즈다.",
   "sources": [
+   "https://apps.apple.com/kr/story/id1589397652",
+   "https://www.apple.com/kr/newsroom/2021/10/apple-tv-plus-comes-to-south-korea-with-a-lineup-of-apple-original-series-and-films/",
    "https://en.wikipedia.org/wiki/Dr._Brain_(TV_series)",
    "https://www.data.go.kr/data/15160898/fileData.do"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
   "id": "D258c58100ab9",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Endurance Doctor by Kim Tae-poong · webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "김태풍의 〈존버닥터〉는 2019년 네이버 도전만화로 시작해 2022년 카카오에서 정식 연재됐다.",
   "sources": [
+   "https://www.yna.co.kr/view/AKR20260613028400005",
+   "https://www.yna.co.kr/amp/view/AKR20260428043500005",
+   "https://www.webtoonguide.com/en/db/content-info/534940",
    "https://en.wikipedia.org/wiki/Doctor_on_the_Edge",
    "https://ko.wikipedia.org/wiki/2026년_대한민국의_텔레비전_드라마_목록",
    "https://ktena.co.kr/bbs/board.php?bo_table=drama&wr_id=48"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "845",
@@ -522,16 +558,19 @@
  },
  {
   "id": "D669ea21f6ade",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Dr. Frost by Lee Jong-beom · South Korean television / webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "OCN이 2011년 네이버에서 연재를 시작한 이종범의 웹툰을 원작으로 밝혔다.",
   "sources": [
+   "https://m.comic.naver.com/webtoon/list?titleId=293523",
+   "https://www.youtube.com/watch?v=hmJd6k7tIfU",
+   "https://www.youtube.com/watch?v=4jr-rqW_-r4",
    "https://en.wikipedia.org/wiki/Dr._Frost_(TV_series)"
   ],
-  "release_status": "PROVISIONAL",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D76bb93f7a595",
@@ -551,18 +590,21 @@
  },
  {
   "id": "D9850cfa53f4b",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Duty After School [ ko ] by Ha Il-kwon · webtoon | 네이버 등록 방과 후 전쟁활동 / 하일권 | 네이버 드라마&영화 원작웹툰 태그 및 드라마의 원작 명시 대조",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "하일권이 2012년부터 연재한 네이버웹툰을 티빙 오리지널 시리즈로 제작했다.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Duty_After_School",
+   "https://enews.imbc.com/News/RetrieveNewsInfo/372775",
+   "https://www.topstarnews.net/news/articleView.html?idxno=15316206",
+   "https://enews.imbc.com/News/RetrieveNewsInfo/377505",
    "https://comic.naver.com/webtoon/list?titleId=517773",
+   "https://en.wikipedia.org/wiki/Duty_After_School",
    "https://comic.naver.com/api/article/list/info?titleId=517773"
   ],
-  "release_status": "PROVISIONAL",
+  "release_status": "VERIFIED",
   "origin_status": "VERIFIED",
-  "release_date_status": "PROVISIONAL"
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D12e92c826d4a",
@@ -595,16 +637,19 @@
  },
  {
   "id": "D26fe9906c981",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 I Steal Peeks At Him Every Day by Yoo Hyun-sook · Webtoon / webtoon / South Korean television",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "유현숙이 2011년부터 연재한 「나는 매일 그를 훔쳐본다」를 「이웃집 꽃미남」으로 각색했다.",
   "sources": [
+   "https://www.newsis.com/view/NISX20121031_0011567977",
+   "https://tvn.cjenm.com/ko/mycuteguys/episodes/",
+   "https://www.webtoonguide.com/ko/db/producer-name/%EC%9C%A0%ED%98%84%EC%88%99",
    "https://en.wikipedia.org/wiki/Flower_Boys_Next_Door"
   ],
-  "release_status": "PROVISIONAL",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "Ddcbde2ac73b5",
@@ -657,18 +702,21 @@
  },
  {
   "id": "D5bd54c6451ec",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Do it one more time ( 한번 더 해요 ) by Hong Seung-pyo [ ko ] and Kim Hye-yeon · webtoon / South Korean television",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "미티가 글을 쓰고 구구가 그린 웹툰 「한번 더 해요」를 드라마 「고백부부」로 각색했다.",
   "sources": [
+   "https://m.go.seoul.co.kr/news/2017/10/12/20171012500073",
+   "https://www.webtoonguide.com/en/db/content-info/16100",
+   "https://comic.naver.com/webtoon/list?titleId=675393",
    "https://en.wikipedia.org/wiki/Go_Back_(TV_series)",
    "https://program.kbs.co.kr/2tv/drama/gobackbubu/pc/index.html",
    "https://assets.ctfassets.net/4cd45et68cgf/inuAnzotdsAEgbInGLzH5/1be323ba419b2af3a96bffa29acc31a3/What_We_Watched_A_Netflix_Engagement_Report_2023Jul-Dec.xlsx"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "837",
@@ -739,85 +787,101 @@
  },
  {
   "id": "D45d3c64a905f",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Hogu's Love by Yoo Hyun-sook · South Korean television / webtoon | nt lawyer ― in short, the complete opposite of Hogoo. Based on a webtoon series under the same name by Yoo Hyun-sook, ",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "유현숙이 2013년 3월부터 다음에 연재한 웹툰을 tvN 드라마로 각색했다.",
   "sources": [
+   "https://news.tf.co.kr/read/entertain/1486393.htm",
+   "https://www.yna.co.kr/amp/view/AKR20150129163100005",
+   "https://www.youtube.com/watch?v=7ecihWfEKGI",
    "https://en.wikipedia.org/wiki/Hogu's_Love",
    "https://www.koreaherald.com/article/355042"
   ],
-  "release_status": "PROVISIONAL",
+  "release_status": "VERIFIED",
   "origin_status": "VERIFIED",
-  "release_date_status": "PROVISIONAL"
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D2c3c463bf1f5",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Something About 30 by Hye-won · webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "혜원의 웹툰 〈85년생〉은 2019년에 이미 드라마 제작 계약을 맺었다. 카카오TV에서는 〈아직 낫서른〉이라는 제목으로 공개됐다.",
   "sources": [
+   "https://www.xportsnews.com/article/1393345",
+   "https://www.yna.co.kr/amp/view/AKR20210223118400005",
    "https://en.wikipedia.org/wiki/How_to_Be_Thirty"
   ],
-  "release_status": "PROVISIONAL",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "Df75fda26c328",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Friendship Contract by Laad Kwon · South Korean television / webtoon | 네이버 등록 계약우정 / 권라드",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "권라드의 웹툰이 다음에서 먼저 연재됐고 2020년 KBS2 드라마로 방송됐다.",
   "sources": [
+   "https://v.daum.net/v/20200406173902093",
+   "https://mylovekbs.kbs.co.kr/index.html?contents_id=70000000335390&sname=mylovekbs&source=mylovekbs&stype=blog",
+   "https://www.yes24.com/product/goods/89867445",
+   "https://comic.naver.com/webtoon/list?titleId=844987",
    "https://en.wikipedia.org/wiki/How_to_Buy_a_Friend",
-   "https://program.kbs.co.kr/2tv/drama/howtobuyafriend/pc/index.html",
-   "https://comic.naver.com/webtoon/list?titleId=844987"
+   "https://program.kbs.co.kr/2tv/drama/howtobuyafriend/pc/index.html"
   ],
-  "release_status": "PROVISIONAL",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D8afaf84c6f9c",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Dr. Jekyll Is Mr. Hyde by Lee Choong-ho · South Korean television / webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "2011년 2월부터 다음에 연재된 이충호의 웹툰 「지킬박사는 하이드씨」를 SBS가 드라마로 제작했다.",
   "sources": [
+   "https://ent.sbs.co.kr/news/article.do?article_id=E10005807020",
+   "https://ent.sbs.co.kr/news/article.do?article_id=E10005809002",
    "https://en.wikipedia.org/wiki/Hyde_Jekyll,_Me",
    "https://assets.ctfassets.net/4cd45et68cgf/inuAnzotdsAEgbInGLzH5/1be323ba419b2af3a96bffa29acc31a3/What_We_Watched_A_Netflix_Engagement_Report_2023Jul-Dec.xlsx"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "De88dd6155b55",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Sangsang go-yang-i by Kim Gyung · webtoon / South Korean television",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "김경이 2014년부터 연재한 고양이와 사람의 동거 이야기를 MBC에브리원이 드라마로 제작했다.",
   "sources": [
+   "https://www.yna.co.kr/view/AKR20151008075200033",
+   "https://www.hankyung.com/article/2015112577427",
+   "https://www.webtoonguide.com/ko/db/producer-name/%EA%B9%80%EA%B2%BD",
    "https://en.wikipedia.org/wiki/Imaginary_Cat"
   ],
-  "release_status": "PROVISIONAL",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D65800123b5bf",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Imitation by Park Kyung-ran · South Korean television / webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "2014년 연재를 시작한 박경란의 아이돌 웹툰을 KBS2에서 드라마로 제작했다.",
   "sources": [
+   "https://mylovekbs.kbs.co.kr/index.html?contents_id=70000000395500&sname=mylovekbs&source=mylovekbs&stype=magazine",
+   "https://www.kmas.or.kr/webzine/article/28445",
+   "https://enews.imbc.com/News/RetrieveNewsInfo/309025",
    "https://en.wikipedia.org/wiki/Imitation_(TV_series)"
   ],
-  "release_status": "PROVISIONAL",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "De2b3d0ac3a51",
@@ -838,11 +902,14 @@
  },
  {
   "id": "Df320701cd566",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Itaewon Class by Gwang Jin · South Korean television / webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "광진이 다음웹툰에서 연재한 동명 작품을 JTBC 드라마로 옮겼다. 웹툰 작가가 극본도 썼다.",
   "sources": [
+   "https://kakaoent.com/pr/detail/187",
+   "https://www.yna.co.kr/amp/view/AKR20200130152800005",
+   "https://tv.jtbc.co.kr/plan/pr10011148",
    "https://en.wikipedia.org/wiki/Itaewon_Class",
    "https://assets.ctfassets.net/4cd45et68cgf/1HyknFM84ISQpeua6TjM7A/97a0a393098937a8f29c9d29c48dbfa8/What_We_Watched_A_Netflix_Engagement_Report_2023Jan-Jun.xlsx",
    "https://assets.ctfassets.net/4cd45et68cgf/inuAnzotdsAEgbInGLzH5/1be323ba419b2af3a96bffa29acc31a3/What_We_Watched_A_Netflix_Engagement_Report_2023Jul-Dec.xlsx",
@@ -853,35 +920,41 @@
    "https://assets.ctfassets.net/4cd45et68cgf/40WGcHJa9vRua31kU6Gbz5/43b15c7fbd6924392fc80e885839e39f/Netflix-s_What_We_Watched_Report_2026Jan-Jun__1_.xlsx"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
   "id": "D46f9000e67a1",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Item by Kim Jung-seok and Min Hyung · South Korean television / webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "2017년 3월 카카오페이지에서 연재를 시작한 웹툰을 MBC가 드라마로 제작했다.",
   "sources": [
+   "https://kmas.or.kr/webzine/column/26842",
+   "https://enews.imbc.com/News/RetrieveNewsInfo/254159",
    "https://en.wikipedia.org/wiki/Item_(TV_series)"
   ],
-  "release_status": "PROVISIONAL",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D92c011c2fca5",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Jazz for Two by Keul Ra-jyu · South Korean television / web novel | 감이 높아지고 있다. '재즈처럼'은 연재 당시 조회수 TOP1을 기록한 클라쥬 작가의 동명 레진 웹툰을 원작으로 한 드라마로 글로벌 OTT 랭킹 상위권에 오르며 인기를 입증한 '소년을 위로해줘!'의 송수림 감독과 | 전자신문은 레진 웹툰, 영문 자료는 웹소설로 기재. 선행 매체 확인 전 보류",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "클라쥬가 레진코믹스에서 연재한 동명 웹툰이 원작으로, 국내 첫 방송일은 2024년 3월 27일이다.",
   "sources": [
+   "https://enews.imbc.com/News/RetrieveNewsInfo/412898",
+   "https://www.lezhin.com/ko/comic/jazz",
+   "https://jakga.app/authors/260119-5793",
+   "https://www.youtube.com/watch?v=RRF6KprQndw",
    "https://en.wikipedia.org/wiki/Jazz_for_Two",
    "https://www.data.go.kr/data/15160898/fileData.do",
    "https://m.etnews.com/20240304000231"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
@@ -906,32 +979,39 @@
  },
  {
   "id": "De95c1b9dbeca",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Jinx's Lover by Han Ji-hye and Gu Seul · South Korean television / webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "한지혜와 구슬이 다음웹툰에서 연재한 작품을 KBS2 드라마로 옮겼다.",
   "sources": [
+   "https://kmas.or.kr/archive/comics/2017028710",
+   "https://webtoon.kakao.com/content/%EC%A7%95%ED%81%AC%EC%8A%A4%EC%9D%98-%EC%97%B0%EC%9D%B8/1339",
+   "https://www.youtube.com/watch?v=98xbAO4J_64",
+   "https://www.yna.co.kr/view/AKR20220602138100052",
    "https://en.wikipedia.org/wiki/Jinxed_at_First",
    "https://ko.wikipedia.org/wiki/2022년_대한민국의_텔레비전_드라마_목록"
   ],
-  "release_status": "PROVISIONAL",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D5769d15e9ef3",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Joseon Attorney by Jung Ho Rak and Shim Jae Yong · South Korean television / webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "봄툰이 2015년부터 연재한 사극 웹툰을 MBC 금토드라마로 옮겼다.",
   "sources": [
+   "https://enews.imbc.com/News/RetrieveNewsInfo/377611",
+   "https://m.imbc.com/program/live/1005913100000100000",
+   "https://zdnet.co.kr/view/?no=20230330083956",
    "https://en.wikipedia.org/wiki/Joseon_Attorney",
    "https://ko.wikipedia.org/wiki/2023년_대한민국의_텔레비전_드라마_목록",
    "https://program.imbc.com/joseonattorney"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "4",
@@ -982,18 +1062,20 @@
  },
  {
   "id": "Da106f8b3cda2",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 National Death Penalty Vote by Uhm Se-yoon and Jung Yi-pum · South Korean television / webtoon / Webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "엄세윤과 정이품의 웹툰을 SBS 목요드라마로 각색했다.",
   "sources": [
+   "https://news.sbs.co.kr/news/endPage.do?news_id=N1007274575",
+   "https://www.kmas.or.kr/archive/bundle/2017006774",
    "https://en.wikipedia.org/wiki/The_Killing_Vote",
    "https://ko.wikipedia.org/wiki/2023년_대한민국의_텔레비전_드라마_목록",
    "https://assets.ctfassets.net/4cd45et68cgf/inuAnzotdsAEgbInGLzH5/1be323ba419b2af3a96bffa29acc31a3/What_We_Watched_A_Netflix_Engagement_Report_2023Jul-Dec.xlsx"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D13b43ab3b343",
@@ -1039,16 +1121,19 @@
  },
  {
   "id": "D7e4a2d93d988",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Last by Kang Hyung-kyu · South Korean television / webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "2011년 다음 만화속세상에서 연재된 강형규의 동명 웹툰이 원작이다.",
   "sources": [
+   "https://m.ch.yes24.com/article/details/28953",
+   "https://www.webtoonguide.com/ko/db/producer-name/%EA%B0%95%ED%98%95%EA%B7%9C",
+   "https://tv.jtbc.co.kr/trailer/pr10010370/pm10030718/vo10075487/view",
    "https://en.wikipedia.org/wiki/Last_(TV_series)"
   ],
-  "release_status": "PROVISIONAL",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "De4c30eaa3dd1",
@@ -1068,25 +1153,30 @@
  },
  {
   "id": "D9e575d234651",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Light Shop by Kang Full · webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "동명 웹툰을 그린 강풀이 디즈니+ 시리즈의 극본도 맡았다.",
   "sources": [
+   "https://kakaoent.com/pr/detail/169",
+   "https://www.kmas.or.kr/archive/bundle/2022042920",
+   "https://webtoon.kakao.com/viewer/%EC%A1%B0%EB%AA%85%EA%B0%80%EA%B2%8C-002/12664",
    "https://en.wikipedia.org/wiki/Light_Shop",
    "https://www.data.go.kr/data/15160898/fileData.do"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
   "id": "D629106ef3c86",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Love Alarm by Chon Kye-young · webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "넷플릭스가 2014년부터 다음에서 연재된 천계영의 웹툰을 원작으로 발표했다.",
   "sources": [
+   "https://about.netflix.com/ko/news/love-alarm-set-to-become-netflix-first-korean-original-series",
+   "https://www.khan.co.kr/article/201909111641001",
    "https://en.wikipedia.org/wiki/Love_Alarm",
    "https://assets.ctfassets.net/4cd45et68cgf/1HyknFM84ISQpeua6TjM7A/97a0a393098937a8f29c9d29c48dbfa8/What_We_Watched_A_Netflix_Engagement_Report_2023Jan-Jun.xlsx",
    "https://assets.ctfassets.net/4cd45et68cgf/inuAnzotdsAEgbInGLzH5/1be323ba419b2af3a96bffa29acc31a3/What_We_Watched_A_Netflix_Engagement_Report_2023Jul-Dec.xlsx",
@@ -1097,7 +1187,7 @@
    "https://assets.ctfassets.net/4cd45et68cgf/40WGcHJa9vRua31kU6Gbz5/43b15c7fbd6924392fc80e885839e39f/Netflix-s_What_We_Watched_Report_2026Jan-Jun__1_.xlsx"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
@@ -1121,33 +1211,39 @@
  },
  {
   "id": "Dca787b6b808d",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Love Revolution by 232 · webtoon | Based on a popular webtoon of the same name, “Love Revolution | 네이버 등록 연애혁명 / 232",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "232의 네이버웹툰을 드라마로 만들어 카카오TV와 네이버 시리즈온에서 공개했다.",
   "sources": [
+   "https://m.comic.naver.com/webtoon/list?titleId=570503",
+   "https://www.yna.co.kr/view/AKR20230428139200005",
+   "https://www.etoday.co.kr/news/view/1935808",
    "https://en.wikipedia.org/wiki/Love_Revolution_(web_series)",
    "https://www.soompi.com/article/1422127wpp/watch-park-ji-hoon-and-lee-ruby-begin-a-heart-fluttering-romance-in-love-revolution-teaser-and-posters",
    "https://comic.naver.com/webtoon/list?titleId=570503"
   ],
-  "release_status": "PROVISIONAL",
+  "release_status": "VERIFIED",
   "origin_status": "VERIFIED",
-  "release_date_status": "PROVISIONAL"
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "Daefdf388d0a0",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Love Song for Illusion by Vanziun · South Korean television / webtoon | 네이버 등록 환상연가 / 반지운",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "반지운의 동명 판타지 사극 웹툰을 원작으로 한 KBS 월화드라마다.",
   "sources": [
+   "https://www.yna.co.kr/amp/view/AKR20231106137300005",
+   "https://m.comic.naver.com/webtoon/list?titleId=784506",
+   "https://vod.kbs.co.kr/index.html?broadcast_complete_yn=N&local_station_code=00&program_code=T2023-0186&program_id=PS-2023106429-01-000&section_code=03&sname=vod&source=episode&stype=vod",
    "https://en.wikipedia.org/wiki/Love_Song_for_Illusion",
    "https://ko.wikipedia.org/wiki/2024년_대한민국의_텔레비전_드라마_목록",
    "https://comic.naver.com/webtoon/list?titleId=784506"
   ],
-  "release_status": "PROVISIONAL",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D2f52078ee110",
@@ -1201,16 +1297,19 @@
  },
  {
   "id": "Ddc952de9726f",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Mary Stayed Out All Night [ ko ] by Won Soo-yeon · webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "2010년 9월 드라마 캐스팅 보도에서 원수연의 동명 웹툰을 원작으로 소개했다.",
   "sources": [
+   "https://www.yna.co.kr/view/AKR20100913058500005",
+   "https://www.yes24.com/product/author/77",
+   "https://www.webtoonguide.com/ko/db/producer-name/%EC%9B%90%EC%88%98%EC%97%B0",
    "https://en.wikipedia.org/wiki/Marry_Me,_Mary!",
    "https://www.data.go.kr/data/15160898/fileData.do"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
@@ -1240,31 +1339,37 @@
  },
  {
   "id": "D234edf8ed9bf",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Meloholic by Team Getname · South Korean television / webtoon | 네이버 등록 멜로홀릭 / 팀겟네임 | 네이버 드라마&영화 원작웹툰 태그 및 드라마의 원작 명시 대조",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "팀 겟네임의 웹툰을 각색해 옥수수에서 먼저 공개했다. OCN 첫 방송은 2017년 11월 6일이다.",
   "sources": [
+   "https://www.tenasia.co.kr/article/2017092852644",
+   "https://www.kmas.or.kr/webzine/interview/2417",
+   "https://m.comic.naver.com/webtoon/list?titleId=142911",
    "https://en.wikipedia.org/wiki/Meloholic",
    "https://comic.naver.com/webtoon/list?titleId=142911",
    "https://comic.naver.com/api/article/list/info?titleId=142911"
   ],
-  "release_status": "PROVISIONAL",
+  "release_status": "VERIFIED",
   "origin_status": "VERIFIED",
-  "release_date_status": "PROVISIONAL"
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D1fbe4d1fcce3",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Memorist by Jae Hoo · South Korean television / webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "재후가 2016년 연재를 시작한 동명 웹툰을 tvN에서 드라마로 제작했다.",
   "sources": [
+   "https://www.kmib.co.kr/article/20200426500291",
+   "https://tvn.cjenm.com/ko/memorist/",
+   "https://v.daum.net/v/20200309050028076?s=print_news",
    "https://en.wikipedia.org/wiki/Memorist"
   ],
-  "release_status": "PROVISIONAL",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "871",
@@ -1308,32 +1413,38 @@
  },
  {
   "id": "Ddbe2ffe1db58",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 The Moon that Rises in the Day by Heyum · South Korean television / webtoon | 네이버 등록 낮에 뜨는 달 / 헤윰",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "헤윰이 2013년 연재를 시작한 웹툰을 ENA 드라마로 옮겼다.",
   "sources": [
+   "https://m.comic.naver.com/webtoon/list?titleId=551649",
+   "https://www.yna.co.kr/view/AKR20231215044900005",
+   "https://www.youtube.com/watch?v=98zNN0_NZT0",
    "https://en.wikipedia.org/wiki/Moon_in_the_Day",
    "https://ko.wikipedia.org/wiki/2023년_대한민국의_텔레비전_드라마_목록",
    "https://assets.ctfassets.net/4cd45et68cgf/mplcXj5ulHDfbCPCr0f0I/5dbb6ec09f03df89706476e380e9b8bd/What_We_Watched_A_Netflix_Engagement_Report_2025Jan-Jun.xlsx",
    "https://comic.naver.com/webtoon/list?titleId=551649"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "Dfb868ff6a750",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Moving by Kang Full · webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "2015년 다음 만화속세상에서 연재한 강풀의 웹툰을 디즈니+ 시리즈로 제작했다.",
   "sources": [
+   "https://www.lguplus.com/pogg/magazine/%EC%A0%84%EC%84%B8%EA%B3%84-1%EC%9C%84-%EB%AC%B4%EB%B9%99-%EC%9B%B9%ED%88%B0-%EC%9B%90%EC%9E%91-%EB%93%9C%EB%9D%BC%EB%A7%88-%ED%9D%A5%ED%96%89-%EC%88%98%ED%91%9C",
+   "https://news.bizwatch.co.kr/article/mobile/2023/09/15/0009",
+   "https://kakaoent.com/pr/detail/169",
    "https://en.wikipedia.org/wiki/Moving_(South_Korean_TV_series)",
    "https://www.data.go.kr/data/15160898/fileData.do"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
@@ -1358,16 +1469,19 @@
  },
  {
   "id": "Dd1fd29358a52",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Longing Heart by Kim Hee-ran and Kim Byung-gwan · South Korean television / webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "2015년 5월 연재를 시작해 6월에는 북큐브에도 공개됐다. 드라마는 옥수수에서 먼저 공개됐고 OCN은 2018년 1월 8일부터 방송했다.",
   "sources": [
+   "https://ent.sbs.co.kr/news/article.do?article_id=E10008647753&cooper=ent.sbs.co.kr",
+   "https://www.skbroadband.com/newsroom/4442",
+   "https://www.webtoonguide.com/en/db/content-info/456263",
    "https://en.wikipedia.org/wiki/My_First_Love_(TV_series)"
   ],
-  "release_status": "PROVISIONAL",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "875",
@@ -1391,30 +1505,38 @@
  },
  {
   "id": "D0e9a5ff09d0d",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Neighborhood Lawyer Jo Deul-ho by Hatzling (Kim Yang-soo) · South Korean television / webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "2013년부터 네이버에 연재된 해츨링의 웹툰을 바탕으로 제작한 첫 시즌이다.",
   "sources": [
+   "https://www.yna.co.kr/amp/view/AKR20160323157600033",
+   "https://m.comic.naver.com/webtoon/list?titleId=546625",
+   "https://www.webtoonguide.com/ko/db/content-info/15995",
    "https://en.wikipedia.org/wiki/My_Lawyer,_Mr._Jo",
    "https://program.kbs.co.kr/2tv/drama/chodro/pc/index.html"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D03a2a5ab9dfe",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Neighborhood Lawyer Jo Deul-ho by Hatzling (Kim Yang-soo) · South Korean television / webcomic",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "해츨링의 웹툰을 바탕으로 한 KBS 드라마의 두 번째 시즌이다.",
   "sources": [
+   "https://ani.honam.ac.kr/PDS/download/48/361104#page=176",
+   "https://www.webtoonguide.com/ko/db/content-info/15995",
+   "https://vod.kbs.co.kr/index.html?local_station_code=00&program_id=PS-2018185615-01-000&sname=vod&source=episode&stype=vod",
+   "https://www.yna.co.kr/view/AKR20190107107000005",
+   "https://comic.naver.com/webtoon/list?titleId=546625",
    "https://en.wikipedia.org/wiki/My_Lawyer,_Mr._Jo_2:_Crime_and_Punishment"
   ],
-  "release_status": "PROVISIONAL",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "Dac23d10bdb36",
@@ -1455,11 +1577,14 @@
  },
  {
   "id": "D14ccb272ff8a",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Navillera by Hun and Ji-min · South Korean television / webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "HUN이 글을 쓰고 지민이 그린 발레 웹툰을 tvN에서 드라마로 제작했다.",
   "sources": [
+   "https://journal.kci.go.kr/ccs/archive/articlePdf?artiId=ART003093603#page=6",
+   "https://www.kmib.co.kr/article/20210406500297",
+   "https://www.cjenm.com/ko/featured-contents/%EB%82%98%EB%B9%8C%EB%A0%88%EB%9D%BC/",
    "https://en.wikipedia.org/wiki/Navillera_(TV_series)",
    "https://assets.ctfassets.net/4cd45et68cgf/1HyknFM84ISQpeua6TjM7A/97a0a393098937a8f29c9d29c48dbfa8/What_We_Watched_A_Netflix_Engagement_Report_2023Jan-Jun.xlsx",
    "https://assets.ctfassets.net/4cd45et68cgf/inuAnzotdsAEgbInGLzH5/1be323ba419b2af3a96bffa29acc31a3/What_We_Watched_A_Netflix_Engagement_Report_2023Jul-Dec.xlsx",
@@ -1470,7 +1595,7 @@
    "https://assets.ctfassets.net/4cd45et68cgf/40WGcHJa9vRua31kU6Gbz5/43b15c7fbd6924392fc80e885839e39f/Netflix-s_What_We_Watched_Report_2026Jan-Jun__1_.xlsx"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
@@ -1503,16 +1628,18 @@
  },
  {
   "id": "Dd9c1918d1c9d",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Myeoneuragi by Soo Shin-ji · webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "수신지가 인스타그램과 페이스북에 연재한 작품을 카카오TV 드라마로 옮겼다.",
   "sources": [
+   "https://sports.donga.com/ent/article/all/20200426/100810033/1",
+   "https://www.yna.co.kr/view/AKR20210105056200005",
    "https://en.wikipedia.org/wiki/No,_Thank_You"
   ],
-  "release_status": "PROVISIONAL",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D4ae51f175fb2",
@@ -1529,32 +1656,38 @@
  },
  {
   "id": "D31c72c34f064",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Strangers by Jung Young-rong · South Korean television / webtoon / Webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "정영롱이 2019년 연재를 시작한 웹툰을 지니 TV와 ENA에서 드라마로 공개했다.",
   "sources": [
+   "https://enews.imbc.com/News/RetrieveNewsInfo/384381",
+   "https://www.kmas.or.kr/archive/writrList/detail/0000036087",
+   "https://news.jtbc.co.kr/article/NB12129839",
    "https://en.wikipedia.org/wiki/Not_Others",
    "https://ko.wikipedia.org/wiki/2023년_대한민국의_텔레비전_드라마_목록"
   ],
-  "release_status": "PROVISIONAL",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D632788db14e5",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 One-of-a-Kind Romance by Dooboo · Webtoon |  ㈜코퍼스코리아 제작 새 드라마 '유일무이 로맨스'(연출 김진영/극본 전현미/제작 ㈜코퍼스코리아/원작 네이버웹툰 '유일무이 로맨스' 작가 두부)는 얼떨결에 탁무이(김현진 분)의 매니저가 된 평범한 취준생 공유일( | 네이버 등록 유일무이 로맨스 / 두부",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "두부의 동명 웹툰을 원작으로 한 드라마로, 티빙에서 1·2회가 처음 공개됐다.",
   "sources": [
+   "https://bnt.kod.es/TV/article/view/bnt202610290162",
+   "https://mkbn.mk.co.kr/news/broadcasting-service/12203496",
+   "https://m.comic.naver.com/webtoon/list?titleId=709731",
    "https://en.wikipedia.org/wiki/One-of-a-Kind_Romance",
    "https://www.joynews24.com/view/1935451",
    "https://comic.naver.com/webtoon/list?titleId=709731"
   ],
-  "release_status": "PROVISIONAL",
+  "release_status": "VERIFIED",
   "origin_status": "VERIFIED",
-  "release_date_status": "PROVISIONAL"
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D2a82717ef4a2",
@@ -1573,19 +1706,22 @@
  },
  {
   "id": "D70d1b90c78b3",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Orange Marmalade by Seok Woo · South Korean television / webtoon / WEBTOON | 네이버 등록 오렌지 마말레이드 / 석우 | 네이버 드라마&영화 원작웹툰 태그 및 드라마의 원작 명시 대조",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "2011년 네이버에서 연재를 시작한 석우의 동명 웹툰이 원작이다.",
   "sources": [
+   "https://www.yna.co.kr/amp/view/AKR20150512152600033",
+   "https://vod.kbs.co.kr/index.html?broadcast_complete_yn=Y&local_station_code=00&program_code=T2015-0119&program_id=PS-2015033736-01-000&sname=vod&source=episode&stype=vod",
+   "https://www.webtoonguide.com/en/db/content-info/15925",
+   "https://comic.naver.com/webtoon/list?titleId=293520",
    "https://en.wikipedia.org/wiki/Orange_Marmalade_(TV_series)",
    "https://program.kbs.co.kr/2tv/drama/orange/pc/index.html",
-   "https://comic.naver.com/webtoon/list?titleId=293520",
    "https://comic.naver.com/api/article/list/info?titleId=293520"
   ],
-  "release_status": "PROVISIONAL",
+  "release_status": "VERIFIED",
   "origin_status": "VERIFIED",
-  "release_date_status": "PROVISIONAL"
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "817",
@@ -1608,19 +1744,21 @@
  },
  {
   "id": "D29f1ee289151",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Perfect Family by Nyangpa Joo-eun · South Korean television / webtoon | 네이버 등록 완벽한 가족 / 냥빠 / 주은",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "냥빠와 주은의 동명 웹툰을 원작으로 한 KBS 수목드라마다.",
   "sources": [
+   "https://victents.com/news/?bmode=view&idx=49408973",
+   "https://m.comic.naver.com/webtoon/list?titleId=752531",
    "https://en.wikipedia.org/wiki/Perfect_Family",
    "https://ko.wikipedia.org/wiki/2024년_대한민국의_텔레비전_드라마_목록",
    "https://program.kbs.co.kr/2tv/drama/perfectfamily/mobile/index.html",
    "https://comic.naver.com/webtoon/list?titleId=752531"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D457076fb908f",
@@ -1658,26 +1796,31 @@
  },
  {
   "id": "D3adac91c1746",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Pyramid Game by Dalgonyak · webtoon | 네이버 등록 피라미드 게임 / 달꼬냑",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "달꼬냑의 동명 네이버웹툰을 원작으로 한 티빙 시리즈다.",
   "sources": [
+   "https://cjnews.cj.net/?p=50285",
+   "https://m.comic.naver.com/webtoon/list?titleId=739127",
    "https://en.wikipedia.org/wiki/Pyramid_Game_(TV_series)",
    "https://www.data.go.kr/data/15160898/fileData.do",
    "https://comic.naver.com/webtoon/list?titleId=739127"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
   "id": "Dd87f1cce9e36",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Rugal by Rel.mae · South Korean television / webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "렐매의 투믹스 액션 웹툰을 원작으로 한 OCN 드라마다.",
   "sources": [
+   "https://www.webtoonguide.com/en/db/content-info/466214",
+   "https://ocn.cjenm.com/ko/rugal/",
+   "https://v.daum.net/v/20200309050028076?s=print_news",
    "https://en.wikipedia.org/wiki/Rugal_(TV_series)",
    "https://assets.ctfassets.net/4cd45et68cgf/1HyknFM84ISQpeua6TjM7A/97a0a393098937a8f29c9d29c48dbfa8/What_We_Watched_A_Netflix_Engagement_Report_2023Jan-Jun.xlsx",
    "https://assets.ctfassets.net/4cd45et68cgf/inuAnzotdsAEgbInGLzH5/1be323ba419b2af3a96bffa29acc31a3/What_We_Watched_A_Netflix_Engagement_Report_2023Jul-Dec.xlsx",
@@ -1688,51 +1831,61 @@
    "https://assets.ctfassets.net/4cd45et68cgf/40WGcHJa9vRua31kU6Gbz5/43b15c7fbd6924392fc80e885839e39f/Netflix-s_What_We_Watched_Report_2026Jan-Jun__1_.xlsx"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
   "id": "D085051ac067b",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 \"Out of the world\" ( 세상 밖으로 ) by Jo Geum-san · South Korean television / webcomic",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "2011년부터 연재된 조금산의 웹툰 「세상 밖으로」가 OCN 드라마 「구해줘」의 원작이다.",
   "sources": [
+   "https://enews.imbc.com/News/ViewAmp/203878",
+   "https://www.webtoonguide.com/ko/db/content-info/166947",
+   "https://www.yna.co.kr/view/AKR20170803038800005",
    "https://en.wikipedia.org/wiki/Save_Me_(South_Korean_TV_series)",
    "https://www.data.go.kr/data/15160898/fileData.do"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
   "id": "D9fe1d459ffb1",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Seasons of Blossom by Hongduck · South Korean television / webtoon | 네이버 등록 청춘 블라썸 / 홍덕 / NEMONE | 네이버 드라마&영화 원작웹툰 태그 및 드라마의 원작 명시 대조",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "홍덕과 NEMONE의 네이버웹툰을 원작으로 한 웨이브 드라마다.",
   "sources": [
+   "https://comic.naver.com/webtoon/list?mobile=y&titleId=746834",
+   "https://www.kmas.or.kr/archive/comics/2020008907",
+   "https://www.youtube.com/watch?v=Bzz0RiWtAyI",
+   "https://www.yna.co.kr/view/AKR20220706049000005",
    "https://en.wikipedia.org/wiki/Seasons_of_Blossom_(TV_series)",
    "https://comic.naver.com/webtoon/list?titleId=746834",
    "https://comic.naver.com/api/article/list/info?titleId=746834"
   ],
-  "release_status": "PROVISIONAL",
+  "release_status": "VERIFIED",
   "origin_status": "VERIFIED",
-  "release_date_status": "PROVISIONAL"
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "Db74d09353b22",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Secret Relationship by McQueen Studio · webtoon | [단독] 위아이 김준서→차선형, BL ‘비밀사이’ 출연 확정..원작 인기 이을까 (종합) 그룹 위아이의 김준서부터 배우 차선형까지 인기 웹툰 원작 BL 드라마 ‘비밀사이'의 캐스팅 라인업이 완성됐다. 8",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "맥퀸스튜디오의 웹툰 〈비밀 사이〉가 드라마와 웹소설로 확장됐다.",
   "sources": [
+   "https://kakaoent.com/pr/detail/208",
+   "https://www.webtoonguide.com/ko/db/content-info/162674",
+   "https://webtoon.kakao.com/content/%EB%B9%84%EB%B0%80-%EC%82%AC%EC%9D%B4-%EA%B0%9C%EC%A0%95%ED%8C%90/4254",
    "https://en.wikipedia.org/wiki/Secret_Relationships",
    "https://www.osen.co.kr/article/G1112453596"
   ],
-  "release_status": "PROVISIONAL",
+  "release_status": "VERIFIED",
   "origin_status": "VERIFIED",
-  "release_date_status": "PROVISIONAL"
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D4953da5ebd92",
@@ -1795,30 +1948,36 @@
  },
  {
   "id": "D8886f2b5abf9",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Shark by Woon Kim Woo-seob · Webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "카카오페이지 웹툰 〈샤크〉를 원작으로 영화 〈샤크 : 더 비기닝〉의 이야기를 잇는 티빙 시리즈다.",
   "sources": [
+   "https://kakaoent.com/pr/detail/259",
+   "https://www.webtoonguide.com/ko/db/content-info/16390",
+   "https://page.kakao.com/landing/series/list/page/landing/14396/",
    "https://en.wikipedia.org/wiki/Shark:_The_Storm"
   ],
-  "release_status": "PROVISIONAL",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D5c6087d5d08d",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 A Shoulder to Cry On by Dongmul · South Korean streaming / webtoon | ] 오메가엑스 김재한-신예찬 BL ‘소년을 위로해줘!’ 15일 공개 확정 [공식]  동명의 BL 웹툰을 원작으로 한 청춘 성장 로맨스 ‘소년을 위로해줘!’가 15일 공개를 확정했다.  ‘소년을 위로해줘!’는 허당",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "동물이 레진코믹스에 연재한 웹툰을 원작으로 한 웹드라마다.",
   "sources": [
+   "https://www.lezhin.com/ko/comic/cheerup_boy",
+   "https://ent.sbs.co.kr/news/article.do?article_id=E10010266710",
+   "https://www.webtoonguide.com/ko/db/content-info/215262",
    "https://en.wikipedia.org/wiki/A_Shoulder_to_Cry_On_(TV_series)",
    "https://sports.donga.com/article/all/20230302/118132067/1"
   ],
-  "release_status": "PROVISIONAL",
+  "release_status": "VERIFIED",
   "origin_status": "VERIFIED",
-  "release_date_status": "PROVISIONAL"
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D0e37d9e3fa99",
@@ -1947,17 +2106,20 @@
  },
  {
   "id": "D85da3570290d",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Super Daddy Yeol by Lee Sang-hoon and Jin Hyo-mi · South Korean television / webtoon | r to repair an injury,” he said. The 16-part drama is based on the eponymous webtoon and directed by Song Hyun-wook (“",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "2011년 10월 예고편을 시작으로 다음에서 연재한 이상훈과 진효미의 웹툰이 원작이다.",
   "sources": [
+   "https://www.yes24.com/product/goods/16979162",
+   "https://bandinlunis.com/front/product/detailProduct.do?prodId=3822066",
+   "https://www.youtube.com/watch?v=XA73IBPgUlA",
    "https://en.wikipedia.org/wiki/Super_Daddy_Yeol",
    "https://www.koreaherald.com/article/410422"
   ],
-  "release_status": "PROVISIONAL",
+  "release_status": "VERIFIED",
   "origin_status": "VERIFIED",
-  "release_date_status": "PROVISIONAL"
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "821",
@@ -1989,44 +2151,54 @@
  },
  {
   "id": "Da7a611c5a326",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 The Man Living in Our House by Yoo Hyun-sook · South Korean television / webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "유현숙이 2015년 3월부터 다음에 연재한 웹툰이 원작이다.",
   "sources": [
+   "https://www.etnews.com/20160609000160",
+   "https://www.webtoonguide.com/ko/db/producer-name/%EC%9C%A0%ED%98%84%EC%88%99",
+   "https://www.youtube.com/watch?v=lJc4ebcq8TM",
+   "https://cine21.com/tv/info/?tv_id=8032",
    "https://en.wikipedia.org/wiki/Sweet_Stranger_and_Me"
   ],
-  "release_status": "PROVISIONAL",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "Da3339b9b01f9",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Joseon Love Story: The Tale of Nokdu [ ko ] by Hye Jin-yang · South Korean television / webtoon / Webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "혜진양이 2014년 12월부터 연재한 「녹두전」을 KBS가 드라마로 제작했다.",
   "sources": [
+   "https://mylovekbs.kbs.co.kr/index.html?contents_id=70000000324110&sname=mylovekbs&source=mylovekbs&stype=magazine",
+   "https://m.comic.naver.com/webtoon/list?titleId=643123",
    "https://en.wikipedia.org/wiki/The_Tale_of_Nokdu",
    "https://assets.ctfassets.net/4cd45et68cgf/inuAnzotdsAEgbInGLzH5/1be323ba419b2af3a96bffa29acc31a3/What_We_Watched_A_Netflix_Engagement_Report_2023Jul-Dec.xlsx"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "Dd1a99fe907c1",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 The Deluxe Taxi ( Red Cage ) by Carlos Lee Jae-jin · South Korean television / webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "까를로스와 크크재진의 동명 웹툰을 SBS에서 드라마로 제작했다.",
   "sources": [
+   "https://www.webtoonguide.com/ko/db/content-info/465727",
+   "https://zdnet.co.kr/view/?no=20230210094033",
+   "https://www.webtoonguide.com/en/db/content-info/465727",
+   "https://www.youtube.com/watch?v=Fvmi3A2U8AY",
    "https://en.wikipedia.org/wiki/Taxi_Driver_(South_Korean_TV_series)",
    "https://assets.ctfassets.net/4cd45et68cgf/inuAnzotdsAEgbInGLzH5/1be323ba419b2af3a96bffa29acc31a3/What_We_Watched_A_Netflix_Engagement_Report_2023Jul-Dec.xlsx"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D855585133254",
@@ -2158,17 +2330,20 @@
  },
  {
   "id": "D59df32b644c4",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 We Broke Up by Ryu Chae-rin · webtoon | 네이버 등록 우리 헤어졌어요 / 류채린",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "2014년부터 네이버에 연재된 류채린의 웹툰을 웹드라마로 각색했다.",
   "sources": [
+   "https://www.yna.co.kr/view/AKR20150409051800005",
+   "https://m.comic.naver.com/webtoon/list?titleId=635989",
+   "https://www.webtoonguide.com/ko/db/producer-name/%EB%A5%98%EC%B1%84%EB%A6%B0",
    "https://en.wikipedia.org/wiki/We_Broke_Up_(web_series)",
    "https://www.data.go.kr/data/15160898/fileData.do",
    "https://comic.naver.com/webtoon/list?titleId=635989"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
@@ -2223,31 +2398,37 @@
  },
  {
   "id": "D770f3d73ca82",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Drinker City Women by Mikkang · Webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "미깡의 웹툰 〈술꾼도시처녀들〉을 티빙에서 〈술꾼도시여자들〉로 각색했다.",
   "sources": [
+   "https://www.yna.co.kr/view/AKR20221125119200005",
+   "https://www.kmas.or.kr/archive/comics/2023000864",
+   "https://cjnews.cj.net/%ED%8B%B0%EB%B9%99-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90-%EC%9D%B4%EC%84%A0%EB%B9%88-%ED%95%9C%EC%84%A0%ED%99%94-%EC%A0%95%EC%9D%80%EC%A7%80-%EC%95%8C%EC%BD%9C-%EB%8C%80%EC%9E%A5-3%EC%9D%B8%EB%B0%A9/",
    "https://en.wikipedia.org/wiki/Work_Later,_Drink_Now",
    "https://www.data.go.kr/data/15160898/fileData.do"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
   "id": "D297986c95d1d",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Your House Helper by Seung Jung-yeon · South Korean television / webcomic",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "2014년부터 올레마켓웹툰(이후 케이툰)에 연재된 승정연의 웹툰이 원작이다.",
   "sources": [
+   "https://world.kbs.co.kr/service/contents_view.htm?board_code=music_news&board_seq=277881&id=&lang=k&menu_cate=enternews&page=1241",
+   "https://www.webtoonguide.com/ko/db/producer-name/%EC%8A%B9%EC%A0%95%EC%97%B0",
+   "https://sports.khan.co.kr/article/201507291527133/amp",
    "https://en.wikipedia.org/wiki/Your_House_Helper",
    "https://program.kbs.co.kr/2tv/drama/yourhousehelper/pc/index.html"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "825",
@@ -2566,11 +2747,13 @@
  },
  {
   "id": "D3e58cc26678c",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Treat Me Carelessly by Sun Woo · South Korean television / Webtoon | 네이버 등록 함부로 대해줘 / 선우",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "선우의 동명 웹툰을 원작으로 한 KBS 로맨틱 코미디다.",
   "sources": [
+   "https://enews.imbc.com/News/RetrieveNewsInfo/417605",
+   "https://m.comic.naver.com/webtoon/list?titleId=742782",
    "https://en.wikipedia.org/wiki/Dare_to_Love_Me_(TV_series)",
    "https://ko.wikipedia.org/wiki/2024년_대한민국의_텔레비전_드라마_목록",
    "https://program.kbs.co.kr/2tv/drama/daretoloveme/mobile/index.html",
@@ -2578,8 +2761,8 @@
    "https://comic.naver.com/webtoon/list?titleId=742782"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D199567cab637",
@@ -3918,18 +4101,21 @@
  },
  {
   "id": "D848b45a941ee",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Child Shopping by Um Se-yoon Ryu Ga-myeong · South Korean television",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "엄세윤과 류가명의 웹툰 〈아이쇼핑〉을 원작으로 한 ENA 드라마다.",
   "sources": [
+   "https://kakaoent.com/pr/detail/302",
+   "https://www.webtoonguide.com/ko/db/content-info/166840",
+   "https://jakga.app/media/2bffe6ef-3c12-4f69-973b-8f7a8073b971",
    "https://en.wikipedia.org/wiki/The_Defects_(TV_series)",
    "https://ko.wikipedia.org/wiki/2025년_대한민국의_텔레비전_드라마_목록",
    "https://ktena.co.kr/bbs/board.php?bo_table=drama&wr_id=38"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "Dce38a62015d0",
@@ -4078,18 +4264,21 @@
  },
  {
   "id": "Daf34c1190bd7",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Friendly Rivalry by Song Chae-yoon and Shim Jae-young · webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "송채윤과 심재영의 동명 네이버웹툰을 원작으로 한 학원 드라마다.",
   "sources": [
+   "https://biz.chosun.com/entertainment/enter_general/2025/02/08/EBS2ZPXVA5UFLRX3OAV2RYLZNE/?outputType=amp",
+   "https://m.comic.naver.com/webtoon/list?titleId=748069",
+   "https://www.topstarnews.net/news/articleView.html?idxno=15600705",
    "https://en.wikipedia.org/wiki/Friendly_Rivalry",
    "https://www.data.go.kr/data/15160898/fileData.do",
    "https://assets.ctfassets.net/4cd45et68cgf/mplcXj5ulHDfbCPCr0f0I/5dbb6ec09f03df89706476e380e9b8bd/What_We_Watched_A_Netflix_Engagement_Report_2025Jan-Jun.xlsx",
    "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
@@ -4172,17 +4361,19 @@
  },
  {
   "id": "D0306d65893c8",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Gyeonwoo and Fairy by Ahn Soo-min · South Korean television / webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "안수민의 동명 웹툰을 원작으로 한 tvN 월화드라마다.",
   "sources": [
+   "https://mobile.newsis.com/view/NISX20250530_0003196997",
+   "https://m.comic.naver.com/webtoon/list?titleId=740034",
    "https://en.wikipedia.org/wiki/Head_over_Heels_(South_Korean_TV_series)",
    "https://www.data.go.kr/data/15160898/fileData.do",
    "https://ko.wikipedia.org/wiki/2025년_대한민국의_텔레비전_드라마_목록"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
@@ -4205,17 +4396,20 @@
  },
  {
   "id": "Da513c3ca0fbc",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Heesu in Class 2 by Lily Suzu · webtoon | 들로 이용자들과 만난다. 최근 전 세계 팬들의 뜨거운 호응을 얻고 있는 '2반 이희수'는 동명의 웹툰을 원작으로 짝사랑 상담사로 학교에서 유명한 '희수'가 자신의 진정한 사랑을 찾아가는 이야기를 그렸다. '을의 ",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "릴리의 웹툰 〈2반 이희수〉를 원작으로 한 동명 드라마가 헤븐리에서 공개됐다.",
   "sources": [
+   "https://enews.imbc.com/News/RetrieveNewsInfo/455651",
+   "https://moabom.kr/contents/contents-c-4498",
+   "https://www.lezhin.com/ko/page/1coin240126_allbl",
    "https://en.wikipedia.org/wiki/Heesu_in_Class_2",
    "https://www.starnewskorea.com/broadcast-drama/2025/04/03/2025040308181634840"
   ],
-  "release_status": "PROVISIONAL",
+  "release_status": "VERIFIED",
   "origin_status": "VERIFIED",
-  "release_date_status": "PROVISIONAL"
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "Db10b210cddd8",
@@ -4939,16 +5133,19 @@
  },
  {
   "id": "D03771b00e481",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 S Line by kkomabi · webtoon",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "꼬마비가 2011년 연재를 시작한 동명 웹툰이 웨이브 드라마로 제작됐다.",
   "sources": [
+   "https://www.yna.co.kr/view/AKR20260716172300005",
+   "https://m.comic.naver.com/webtoon/list?titleId=409628",
+   "https://enews.imbc.com/News/RetrieveNewsInfo/467885",
    "https://en.wikipedia.org/wiki/S_Line_(TV_series)",
    "https://www.data.go.kr/data/15160898/fileData.do"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
@@ -5986,17 +6183,19 @@
  },
  {
   "id": "D93501fea66b1",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Field Mouse by Ludovico · webtoon / novel",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "2017년부터 2020년까지 3부에 걸쳐 연재된 루드비코의 웹툰이 넷플릭스 시리즈의 원작이다.",
   "sources": [
+   "https://www.yna.co.kr/view/AKR20260911152900005",
+   "https://about.netflix.com/ko/news/mousetrap-premieres-august-28",
    "https://en.wikipedia.org/wiki/Mousetrap_(TV_series)",
    "https://www.data.go.kr/data/15160898/fileData.do",
    "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
@@ -6383,18 +6582,22 @@
  },
  {
   "id": "Da3924580189e",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 표기 Spellbound by Hwang In-ho · remake | 충우돌 공조 수사 로맨스물이다. 지난 2011년 개봉해 큰 사랑을 받았던 영화 '오싹한 연애'가 원작으로, 믿고 보는 배우 박은빈과 양세종이 의기투합해 뜨거운 관심을 얻고 있다. 박은빈♥양세종, '오싹한 연애' ",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "같은 IP 웹툰·원작·공개 순서",
+  "note": "황인호 감독의 2011년 동명 영화를 바탕으로 한 드라마의 웹툰판이다. 꼉과 키무가 네이버웹툰에서 2026년 7월 17일 공개했고 tvN 드라마는 이튿날 첫 방송됐다.",
   "sources": [
+   "https://www.yna.co.kr/view/AKR20260716109200005",
+   "https://m.comic.naver.com/webtoon/list?titleId=852570",
+   "https://tvn.cjenm.com/ko/Spooky-in-Love/about/",
+   "https://sports.khan.co.kr/article/202607161452003/",
    "https://en.wikipedia.org/wiki/Spooky_in_Love",
    "https://ko.wikipedia.org/wiki/2026년_대한민국의_텔레비전_드라마_목록",
    "https://www.starnewskorea.com/star/2025/11/27/2025112711014752103"
   ],
-  "release_status": "PROVISIONAL",
+  "release_status": "VERIFIED",
   "origin_status": "VERIFIED",
-  "release_date_status": "PROVISIONAL"
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D43066222f7e3",
@@ -9774,15 +9977,18 @@
  },
  {
   "id": "D996b95aac441",
-  "status": "UNVERIFIED",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 명시 또는 창작 근거 부족. 극본 미확인",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "이에프의 동명 네이버웹툰을 원작으로 한 드라마로, 훌루 재팬과 티빙에서 공개됐다.",
   "sources": [
+   "https://www.yna.co.kr/view/AKR20231117076100005",
+   "https://m.comic.naver.com/webtoon/list?titleId=753853",
+   "https://www.youtube.com/watch?v=fZmh4wv3LsA",
    "https://www.data.go.kr/data/15160898/fileData.do"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "UNVERIFIED",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
@@ -9889,15 +10095,19 @@
  },
  {
   "id": "D6858e22e3ed1",
-  "status": "UNVERIFIED",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "원작 명시 또는 창작 근거 부족. 극본 미확인",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "박수봉의 동명 웹툰은 2012년 블로그에 연재됐고 2013년 네이버웹툰에 첫 회가 게재됐다.",
   "sources": [
+   "https://news.tf.co.kr/read/entertain/2325369.htm",
+   "https://m.comic.naver.com/webtoon/list?titleId=557673",
+   "https://www.tving.com/contents/P001787477",
+   "https://www.yes24.com/product/author/157873",
    "https://www.data.go.kr/data/15160898/fileData.do"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "UNVERIFIED",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
@@ -9980,11 +10190,14 @@
  },
  {
   "id": "Dba12db846f96",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "전 시즌 모범택시 원작 표기 참조. 해당 시즌 각색 범위 미확인",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "케이툰에서 연재된 〈모범택시〉를 원작으로 한 SBS 드라마의 세 번째 시즌이다.",
   "sources": [
+   "https://www.webtoonguide.com/ko/db/content-info/465727",
+   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008340306&plink=OLDURL",
+   "https://jakga.app/media/a7ec16a0-473b-416c-8656-41b5e3e62585",
    "https://ko.wikipedia.org/wiki/2025년_대한민국의_텔레비전_드라마_목록",
    "https://assets.ctfassets.net/4cd45et68cgf/2vdDPGLKA0XX2cjF2APJFn/7f1c367b39ed73a6a588751d3c5d0252/What_We_Watched_A_Netflix_Engagement_Report_2025Jul-Dec__6_.xlsx",
    "https://en.wikipedia.org/wiki/Taxi_Driver_(South_Korean_TV_series)",
@@ -9992,8 +10205,8 @@
    "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "D6c92040b85fe",
@@ -10211,19 +10424,23 @@
  },
  {
   "id": "D813027d552fb",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "전 시즌 모범택시 원작 표기 참조. 해당 시즌 각색 범위 미확인",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "〈모범택시〉의 두 번째 드라마 시즌이다. 카카오가 시즌 2 방영에 맞춰 원작 웹툰을 다시 소개했다.",
   "sources": [
+   "https://www.webtoonguide.com/ko/db/content-info/465727",
+   "https://zdnet.co.kr/view/?no=20230210094033",
+   "https://www.webtoonguide.com/en/db/content-info/465727",
+   "https://news.sbs.co.kr/news/endPage.do?news_id=N1007068938",
    "https://ko.wikipedia.org/wiki/2023년_대한민국의_텔레비전_드라마_목록",
    "https://assets.ctfassets.net/4cd45et68cgf/6XSmoEjBjVMPRtYybT9d1E/8c0b0b2645b8712d5597b0bdbe0d64e2/What_We_Watched_A_Netflix_Engagement_Report_2024Jul-Dec.xlsx",
    "https://en.wikipedia.org/wiki/Taxi_Driver_(South_Korean_TV_series)",
    "https://assets.ctfassets.net/4cd45et68cgf/inuAnzotdsAEgbInGLzH5/1be323ba419b2af3a96bffa29acc31a3/What_We_Watched_A_Netflix_Engagement_Report_2023Jul-Dec.xlsx"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "Dd163652677c5",
@@ -10266,11 +10483,13 @@
  },
  {
   "id": "D86122580ee42",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "전 시즌 경이로운 소문 원작 표기 참조. 해당 시즌 각색 범위 미확인",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "장이의 〈경이로운 소문〉을 원작으로 하는 드라마의 두 번째 시즌으로 tvN에서 방송됐다.",
   "sources": [
+   "https://www.kmas.or.kr/webzine/article/2023070010",
+   "https://www.cnet.co.kr/view/?no=20230712103532",
    "https://ko.wikipedia.org/wiki/2023년_대한민국의_텔레비전_드라마_목록",
    "https://en.wikipedia.org/wiki/The_Uncanny_Counter",
    "https://assets.ctfassets.net/4cd45et68cgf/1HyknFM84ISQpeua6TjM7A/97a0a393098937a8f29c9d29c48dbfa8/What_We_Watched_A_Netflix_Engagement_Report_2023Jan-Jun.xlsx",
@@ -10282,9 +10501,9 @@
    "https://assets.ctfassets.net/4cd45et68cgf/40WGcHJa9vRua31kU6Gbz5/43b15c7fbd6924392fc80e885839e39f/Netflix-s_What_We_Watched_Report_2026Jan-Jun__1_.xlsx",
    "https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv"
   ],
-  "release_status": "PROVISIONAL",
-  "origin_status": "PROVISIONAL",
-  "release_date_status": "PROVISIONAL"
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED",
+  "release_date_status": "VERIFIED"
  },
  {
   "id": "Dd3995b73fb10",
@@ -10314,16 +10533,19 @@
  },
  {
   "id": "D014daf59bebd",
-  "status": "PROVISIONAL",
-  "date": "2026-12-13",
-  "scope": "원작·공개",
-  "note": "Dasepo Girls 웹툰의 TV 각색 언급. 영화와 별도",
+  "status": "VERIFIED",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "2005년부터 온라인에 연재된 B급 달궁의 만화를 수퍼액션이 TV 시리즈로 제작했다.",
   "sources": [
+   "https://www.kyeonggi.com/article/200608240197521",
+   "https://www.asiatoday.co.kr/kn/view.php?key=27171",
+   "https://www.joynews24.com/view/153361",
    "https://www.data.go.kr/data/15160898/fileData.do",
    "https://en.wikipedia.org/wiki/Dasepo_Naughty_Girls"
   ],
   "release_status": "VERIFIED",
-  "origin_status": "PROVISIONAL",
+  "origin_status": "VERIFIED",
   "release_date_status": "VERIFIED"
  },
  {
@@ -10434,6 +10656,141 @@
    "https://server.haksanpub.co.kr/bbs/board.php?bo_table=m03_03&wr_id=4993",
    "https://program.imbc.com/Concept/1005299100000100000",
    "https://m.imbc.com/program/1005299100000100000"
+  ],
+  "status": "VERIFIED",
+  "release_date_status": "VERIFIED",
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED"
+ },
+ {
+  "id": "ip-3c7f5ab37e4c",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "미깡의 〈술꾼도시처녀들〉을 각색한 티빙 시리즈의 두 번째 시즌이다.",
+  "sources": [
+   "https://www.youtube.com/watch?v=I8drEZ3ocwA",
+   "https://www.cjenm.com/ko/featured-contents/%EC%88%A0%EA%BE%BC%EB%8F%84%EC%8B%9C%EC%97%AC%EC%9E%90%EB%93%A42/",
+   "https://www.yna.co.kr/view/AKR20221125119200005",
+   "https://cjnews.cj.net/%EC%97%B0%EB%A7%90%EC%9D%84-%ED%92%8D%EC%84%B1%ED%95%98%EA%B3%A0-%EB%94%B0%EB%9C%BB%ED%95%98%EA%B2%8C-12%EC%9B%94-cj-enm-%EC%8B%A0%EA%B7%9C-%EB%93%9C%EB%9D%BC%EB%A7%88%EC%99%80-%EC%98%88%EB%8A%A5/",
+   "https://jakga.app/media/29df0239-9e11-4da5-80d8-411463f51515",
+   "https://cjnews.cj.net/%ED%8B%B0%EB%B9%99-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90-%EC%9D%B4%EC%84%A0%EB%B9%88-%ED%95%9C%EC%84%A0%ED%99%94-%EC%A0%95%EC%9D%80%EC%A7%80-%EC%95%8C%EC%BD%9C-%EB%8C%80%EC%9E%A5-3%EC%9D%B8%EB%B0%A9/"
+  ],
+  "status": "VERIFIED",
+  "release_date_status": "VERIFIED",
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED"
+ },
+ {
+  "id": "ip-07bffb739077",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "천계영의 웹툰을 원작으로 한 넷플릭스 시리즈의 두 번째 시즌이다.",
+  "sources": [
+   "https://www.mt.co.kr/entertainment/2021/02/15/2021021509368237407",
+   "https://www.khan.co.kr/article/201909111641001",
+   "https://www.rottentomatoes.com/tv/love_alarm/s02"
+  ],
+  "status": "VERIFIED",
+  "release_date_status": "VERIFIED",
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED"
+ },
+ {
+  "id": "ip-105f5d8542e2",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "수신지의 웹툰 「며느라기」를 원작으로 한 카카오TV 시리즈의 두 번째 시즌이다.",
+  "sources": [
+   "https://www.yna.co.kr/amp/view/AKR20220107084700005",
+   "https://www.kmas.or.kr/archive/etc/2025011422",
+   "https://www.kmas.or.kr/webzine/cover/2022120030",
+   "https://www.take2.co.kr/portfolio/kakaotv-myeoneuragi-sijeun1",
+   "https://oak.chosun.ac.kr/bitstream/2020.oak/18030/2/%EC%9D%B8%EC%8A%A4%ED%83%80%ED%88%B0%EC%9D%98%20%EC%8B%9C%EA%B0%81%EC%A0%81%20%EC%97%B0%EC%B6%9C%20%ED%8A%B9%EC%A7%95%20%EC%97%B0%EA%B5%AC.pdf#page=39"
+  ],
+  "status": "VERIFIED",
+  "release_date_status": "VERIFIED",
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED"
+ },
+ {
+  "id": "ip-cf6198e45cd7",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "조석의 동명 웹툰을 새 출연진으로 각색한 넷플릭스 리부트의 첫 시즌이다.",
+  "sources": [
+   "https://enews.imbc.com/News/RetrieveNewsInfo/245928",
+   "https://www.yna.co.kr/view/AKR20200629071200017",
+   "https://www.netflix.com/kr/title/81029884",
+   "https://www.rottentomatoes.com/tv/the_sound_of_your_heart_reboot/s01",
+   "https://comic.naver.com/webtoon/list?titleId=20853"
+  ],
+  "status": "VERIFIED",
+  "release_date_status": "VERIFIED",
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED"
+ },
+ {
+  "id": "ip-1228ea91c3cb",
+  "date": "2026-12-14",
+  "scope": "웹툰 원작·드라마 공개 순서",
+  "note": "조석의 웹툰을 각색한 넷플릭스 리부트의 두 번째 시즌이다.",
+  "sources": [
+   "https://host.cine21.com/db/tv/info/?tv_id=14397",
+   "https://www.chosun.com/site/data/html_dir/2018/11/13/2018111301063.html",
+   "https://enews.imbc.com/News/RetrieveNewsInfo/245928",
+   "https://www.yna.co.kr/view/AKR20200629071200017",
+   "https://www.netflix.com/kr/title/81029884",
+   "https://www.rottentomatoes.com/tv/the_sound_of_your_heart_reboot/s02",
+   "https://comic.naver.com/webtoon/list?titleId=20853"
+  ],
+  "status": "VERIFIED",
+  "release_date_status": "VERIFIED",
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED"
+ },
+ {
+  "id": "ip-ebf38d948150",
+  "date": "2026-12-14",
+  "scope": "같은 IP 웹툰·원작·공개 순서",
+  "note": "아니영의 스핀오프 웹툰 〈마을 - 아치아라의 겨울〉은 10월 1일에 연재를 시작했다. 도현정의 극본으로 만든 SBS 드라마는 10월 7일 처음 방송됐다.",
+  "sources": [
+   "https://www.yna.co.kr/view/AKR20150925038200033",
+   "https://www.chosun.com/site/data/html_dir/2015/09/25/2015092501904.html",
+   "https://programs.sbs.co.kr/programTemplate/amp/vod/village/22000144930",
+   "https://programs.sbs.co.kr/drama/village/main",
+   "https://www.webtoonguide.com/en/db/producer-name/%EC%95%84%EB%8B%88%EC%98%81",
+   "https://webtoon.kr/webtoon/52537-%EB%A7%88%EC%9D%84-%EC%95%84%EC%B9%98%EC%95%84%EB%9D%BC%EC%9D%98%20%EA%B2%A8%EC%9A%B8"
+  ],
+  "status": "VERIFIED",
+  "release_date_status": "VERIFIED",
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED"
+ },
+ {
+  "id": "ip-fd4fb29da273",
+  "date": "2026-12-14",
+  "scope": "같은 IP 웹툰·원작·공개 순서",
+  "note": "김민수가 글과 그림을 맡은 드라마 연계 웹툰으로, 버프툰에서 2021년 4월 22일 프롤로그를 공개하고 24일 본편 연재를 시작했다. 드라마는 4월 30일 OCN과 tvN에서 첫 방송됐다.",
+  "sources": [
+   "https://about.ncsoft.com/news/article/bufftoon-news-210422",
+   "https://www.yna.co.kr/view/AKR20210422065100005",
+   "https://www.youtube.com/watch?v=RRJYz7n593w",
+   "https://ocn.cjenm.com/ko/darkhole/"
+  ],
+  "status": "VERIFIED",
+  "release_date_status": "VERIFIED",
+  "release_status": "VERIFIED",
+  "origin_status": "VERIFIED"
+ },
+ {
+  "id": "ip-cf3b50af499d",
+  "date": "2026-12-14",
+  "scope": "같은 IP 웹툰·원작·공개 순서",
+  "note": "한경찰의 프리퀄 웹툰은 두 주인공의 고등학생 시절을 다룬다. 네이버웹툰에서 2021년 11월 6일 첫 화를 공개했고 이나은이 쓴 SBS 드라마는 12월 6일 첫 방송됐다.",
+  "sources": [
+   "https://m.comic.naver.com/webtoon/list?titleId=784129",
+   "https://www.etnews.com/20211108000010",
+   "https://programs.sbs.co.kr/drama/ourbelovedsummer/clip/70306/OC458553832"
   ],
   "status": "VERIFIED",
   "release_date_status": "VERIFIED",

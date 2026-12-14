@@ -91,6 +91,25 @@
   "checked": "2026-12-14"
  },
  {
+  "season_id": "Da3924580189e",
+  "drama": "오싹한 연애",
+  "release": "2026-07-18",
+  "ip_relation": "SAME_IP",
+  "source_type": "영화",
+  "source_author": "황인호",
+  "webtoon_title": "오싹한 연애",
+  "webtoon_platform": "네이버웹툰",
+  "webtoon_by": "2026-07-17",
+  "ip_note": "황인호 감독의 2011년 동명 영화를 바탕으로 한 드라마의 웹툰판이다. 꼉과 키무가 네이버웹툰에서 2026년 7월 17일 공개했고 tvN 드라마는 이튿날 첫 방송됐다.",
+  "sources": [
+   "https://www.yna.co.kr/view/AKR20260716109200005",
+   "https://m.comic.naver.com/webtoon/list?titleId=852570",
+   "https://tvn.cjenm.com/ko/Spooky-in-Love/about/",
+   "https://sports.khan.co.kr/article/202607161452003/"
+  ],
+  "checked": "2026-12-14"
+ },
+ {
   "season_id": "D054c2b483b42",
   "drama": "신입사원 강회장",
   "release": "2026-05-30",
@@ -793,6 +812,24 @@
   "checked": "2026-12-14"
  },
  {
+  "season_id": "ip-cf3b50af499d",
+  "drama": "그 해 우리는",
+  "release": "2021-12-06",
+  "ip_relation": "SAME_IP",
+  "source_type": "창작 극본",
+  "source_author": "이나은",
+  "webtoon_title": "그 해 우리는 - 초여름이 좋아!",
+  "webtoon_platform": "네이버웹툰",
+  "webtoon_by": "2021-11-06",
+  "ip_note": "한경찰의 프리퀄 웹툰은 두 주인공의 고등학생 시절을 다룬다. 네이버웹툰에서 2021년 11월 6일 첫 화를 공개했고 이나은이 쓴 SBS 드라마는 12월 6일 첫 방송됐다.",
+  "sources": [
+   "https://m.comic.naver.com/webtoon/list?titleId=784129",
+   "https://www.etnews.com/20211108000010",
+   "https://programs.sbs.co.kr/drama/ourbelovedsummer/clip/70306/OC458553832"
+  ],
+  "checked": "2026-12-14"
+ },
+ {
   "season_id": "ip-2a8075e18a86",
   "drama": "옷소매 붉은 끝동",
   "release": "2021-11-12",
@@ -846,6 +883,25 @@
    "https://www.yes24.com/product/goods/4148001",
    "https://www.yna.co.kr/view/AKR20210421046900005",
    "https://en.wikipedia.org/wiki/So_I_Married_the_Anti-fan"
+  ],
+  "checked": "2026-12-14"
+ },
+ {
+  "season_id": "ip-fd4fb29da273",
+  "drama": "다크홀",
+  "release": "2021-04-30",
+  "ip_relation": "SAME_IP",
+  "source_type": "창작 극본",
+  "source_author": "정이도",
+  "webtoon_title": "다크홀 : 또 다른 생존자",
+  "webtoon_platform": "버프툰",
+  "webtoon_by": "2021-04-22",
+  "ip_note": "김민수가 글과 그림을 맡은 드라마 연계 웹툰으로, 버프툰에서 2021년 4월 22일 프롤로그를 공개하고 24일 본편 연재를 시작했다. 드라마는 4월 30일 OCN과 tvN에서 첫 방송됐다.",
+  "sources": [
+   "https://about.ncsoft.com/news/article/bufftoon-news-210422",
+   "https://www.yna.co.kr/view/AKR20210422065100005",
+   "https://www.youtube.com/watch?v=RRJYz7n593w",
+   "https://ocn.cjenm.com/ko/darkhole/"
   ],
   "checked": "2026-12-14"
  },
@@ -941,6 +997,27 @@
    "https://tvn.cjenm.com/ko/secretarykim/",
    "https://tvn.cjenm.com/ko/secretarykim/episodes/",
    "https://ani.honam.ac.kr/PDS/download/48/361104#page=172"
+  ],
+  "checked": "2026-12-14"
+ },
+ {
+  "season_id": "ip-ebf38d948150",
+  "drama": "마을-아치아라의 비밀",
+  "release": "2015-10-07",
+  "ip_relation": "SAME_IP",
+  "source_type": "창작 극본",
+  "source_author": "도현정",
+  "webtoon_title": "마을 - 아치아라의 겨울",
+  "webtoon_platform": "올레마켓 웹툰",
+  "webtoon_by": "2015-10-01",
+  "ip_note": "아니영의 스핀오프 웹툰 〈마을 - 아치아라의 겨울〉은 10월 1일에 연재를 시작했다. 도현정의 극본으로 만든 SBS 드라마는 10월 7일 처음 방송됐다.",
+  "sources": [
+   "https://www.yna.co.kr/view/AKR20150925038200033",
+   "https://www.chosun.com/site/data/html_dir/2015/09/25/2015092501904.html",
+   "https://programs.sbs.co.kr/programTemplate/amp/vod/village/22000144930",
+   "https://programs.sbs.co.kr/drama/village/main",
+   "https://www.webtoonguide.com/en/db/producer-name/%EC%95%84%EB%8B%88%EC%98%81",
+   "https://webtoon.kr/webtoon/52537-%EB%A7%88%EC%9D%84-%EC%95%84%EC%B9%98%EC%95%84%EB%9D%BC%EC%9D%98%20%EA%B2%A8%EC%9A%B8"
   ],
   "checked": "2026-12-14"
  }
